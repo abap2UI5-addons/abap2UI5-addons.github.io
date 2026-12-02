@@ -1,0 +1,80 @@
+{
+  "repo": "business-api",
+  "title": "business-api",
+  "tagline": "Class-based access to the SAP logistics BAPIs for Standard ABAP.",
+  "summary": "business-api wraps the SAP logistics BAPIs in classes: one class per business object - sales order, delivery, handling unit, goods movement, transfer order, production order, notification and more - across SD, MM, LE-WM, EWM, PP, PM, QM and CA. Every action is a static method with the same contract: iv_commit in, ev_is_error and et_bapiret out, and no exception leaves a method. Experimental and not yet verified on a system: the classes pass the syntax check, the method contract check and the unit tests without an SAP system, so no BAPI call, parameter name or field name has been confirmed by an activation or a run yet - do not use it productively. It is not an abap2UI5 addon and does not need abap2UI5.",
+  "useWhen": "Consider it when ABAP code has to post or read a logistics document through a BAPI - sales order, delivery, handling unit, goods movement, transfer order, EWM warehouse task, production order, notification - and a class with static methods (iv_commit in, ev_is_error and et_bapiret out) would replace the function module call; it is experimental and not yet verified on a system, Standard ABAP only.",
+  "entryPoints": [
+    "zabaputil_cl_bus_sd_order",
+    "zabaputil_cl_bus_sd_delivery",
+    "zabaputil_cl_bus_sd_shipment",
+    "zabaputil_cl_bus_sd_hu",
+    "zabaputil_cl_bus_sd_serial",
+    "zabaputil_cl_bus_mm_material",
+    "zabaputil_cl_bus_mm_goodsmvt",
+    "zabaputil_cl_bus_mm_inventory",
+    "zabaputil_cl_bus_mm_po",
+    "zabaputil_cl_bus_mm_preq",
+    "zabaputil_cl_bus_wm_to",
+    "zabaputil_cl_bus_wm_tr",
+    "zabaputil_cl_bus_wm_su",
+    "zabaputil_cl_bus_ewm_wt",
+    "zabaputil_cl_bus_ewm_who",
+    "zabaputil_cl_bus_ewm_hu",
+    "zabaputil_cl_bus_ewm_stock",
+    "zabaputil_cl_bus_ewm_bin",
+    "zabaputil_cl_bus_ewm_dlv",
+    "zabaputil_cl_bus_ewm_pi",
+    "zabaputil_cl_bus_ewm_resource",
+    "zabaputil_cl_bus_ewm_cust",
+    "zabaputil_cl_bus_ewm_mfg",
+    "zabaputil_cl_bus_pp_order",
+    "zabaputil_cl_bus_pp_confirm",
+    "zabaputil_cl_bus_pm_notif",
+    "zabaputil_cl_bus_pm_measure",
+    "zabaputil_cl_bus_pm_equipment",
+    "zabaputil_cl_bus_qm_notif",
+    "zabaputil_cl_bus_qm_insp_lot",
+    "zabaputil_cl_bus_ca_status",
+    "zabaputil_cl_bus_ca_classif",
+    "zabaputil_cl_bus_ca_user",
+    "zabaputil_cl_bus_ca_output",
+    "zabaputil_cl_bus_ca_partner",
+    "zabaputil_cl_bus_ca_org",
+    "zabaputil_cl_bus_ca_timeseg",
+    "zabaputil_cl_bus_ca_bapi"
+  ],
+  "dependsOn": [],
+  "features": [
+    "One class per business object, every action a static method with the same contract: iv_commit in, ev_is_error and et_bapiret out",
+    "No exception leaves a method - classic exceptions and runtime errors come back as BAPIRET2 messages",
+    "SD, MM, LE-WM, EWM, PP, PM, QM and CA in one repository; the EWM classes reach /SCWM/ dynamically, so everything activates in systems without EWM",
+    "18 and 40 character material numbers on ECC and S/4HANA alike",
+    "List reads by ranges (read_list), in packages for more than 500 single values"
+  ],
+  "requirements": [
+    "S/4HANA on-premise and private cloud, or ECC 6.0 - from NetWeaver 7.40 SP08 on main, from 7.02 on the branch 702",
+    "Standard ABAP only - the wrapped BAPIs are not released for ABAP Cloud",
+    "Experimental: not yet verified on a system; expect activation errors and wrong field names",
+    "No abap2UI5 needed"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap-util/business-api",
+    "notes": [
+      "Install with abapGit: branch main for NetWeaver 7.40 SP08 and higher and S/4HANA; branch 702 for NetWeaver 7.02 to 7.31",
+      "For a second installation under another name, run the workflow build_rename; it pushes the branch rename_<name>"
+    ]
+  },
+  "usage": "zabaputil_cl_bus_mm_goodsmvt=>transfer_storage_location(\n  EXPORTING iv_matnr      = lv_matnr\n            iv_werks      = '1000'\n            iv_lgort_from = '0001'\n            iv_lgort_to   = '0002'\n            iv_menge      = 5\n            iv_meins      = 'ST'\n            iv_commit     = abap_true\n  IMPORTING ev_mblnr      = DATA(lv_mblnr)\n            ev_is_error   = DATA(lv_is_error)\n            et_bapiret    = DATA(lt_bapiret) ).",
+  "links": [
+    {
+      "text": "abap-util/technical-api",
+      "href": "https://github.com/abap-util/technical-api"
+    }
+  ],
+  "screenshot": "",
+  "status": "experimental",
+  "license": "MIT",
+  "cloud": false,
+  "nw702": true
+}

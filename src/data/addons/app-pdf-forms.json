@@ -1,0 +1,59 @@
+{
+  "repo": "app-pdf-forms",
+  "title": "PDF Form Editor",
+  "tagline": "Draw a PDF form in the browser and export it as an ABAP class.",
+  "summary": "A form editor for PDF documents, as an abap2UI5 app. A form is a class: its public attributes are what the form can print, and the layout is the text one method returns, written by the editor. Start from a sample or import the source of a class of your own, build the form in the list of elements or on the canvas, and export the class together with the call that prints it. The engine that prints the forms is plain ABAP and a repository of its own, abap-util/abap-pdf; printing does not need the editor. The editor also runs without a system, transpiled to JavaScript, as a static page in the browser.",
+  "useWhen": "Install it when the user wants to design a PDF form (a delivery note, an invoice, a label with barcodes) in the browser and get it as an ABAP class, instead of writing the layout by hand; the code that prints a form calls abap-util/abap-pdf, not this editor.",
+  "entryPoints": [],
+  "dependsOn": [
+    "abap2UI5-addons/custom-controls",
+    "abap-util/abap-pdf"
+  ],
+  "features": [
+    "The editor app z2ui5_cl_pdf_editor: the elements of the form, the properties of the selected one, the printout",
+    "A canvas to draw an absolute form on - the control PdfDesigner of custom-controls",
+    "Import the source of a class, maintain its DATA and TYPES in the code editor, Check what the form names that the class does not have",
+    "Export: the class to create or replace, how a program prints it, and the same for a release before 7.40",
+    "Eighteen sample forms to start from (z2ui5_cl_pdf_samples)",
+    "The editor without a system: a static site with the ABAP transpiled to JavaScript"
+  ],
+  "requirements": [
+    "abap2UI5 from main - the editor needs the framework that serves the controls of custom-controls, which no release has yet; on 7.02 the branch 702",
+    "abap2UI5-addons/custom-controls - the canvas of an absolute form is its control PdfDesigner",
+    "abap-util/abap-pdf - the PDF engine, the form and the barcodes the editor runs on (zabaputil_cl_util_pdf*)",
+    "ABAP Cloud and Standard ABAP from 7.50 on: the branch main; every older release down to NetWeaver 7.02: the branch 702",
+    "No authorization check: add the check your system needs before the editor leaves a sandbox"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/app-pdf-forms",
+    "notes": [
+      "Install with abapGit in this order: 1. abap2UI5 from main, 2. custom-controls, 3. abap-pdf, 4. this repository - main, or the branch 702 on releases before 7.50 (the others from their 702 branches as well)",
+      "Start the editor with ?app_start=z2ui5_cl_pdf_editor",
+      "To print a form from ABAP only abap-pdf is needed: zabaputil_cl_util_pdf_form=>print( lo_form )"
+    ]
+  },
+  "usage": "?app_start=z2ui5_cl_pdf_editor",
+  "links": [
+    {
+      "text": "abap-util/abap-pdf",
+      "href": "https://github.com/abap-util/abap-pdf"
+    },
+    {
+      "text": "abap2UI5-addons/custom-controls",
+      "href": "https://github.com/abap2UI5-addons/custom-controls"
+    },
+    {
+      "text": "pdfme (the Designer the canvas is)",
+      "href": "https://pdfme.com"
+    },
+    {
+      "text": "abap2UI5",
+      "href": "https://github.com/abap2UI5/abap2UI5"
+    }
+  ],
+  "screenshot": "",
+  "status": "unknown",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}

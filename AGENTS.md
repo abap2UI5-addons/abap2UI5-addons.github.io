@@ -24,8 +24,8 @@ build does not depend on them.
 | `src/data/agents.ts` | The catalogue as an agent reads it: one record per addon in catalogue order, a projection of `catalog.ts` and the fact files and nothing else. Both endpoints below read it |
 | `src/pages/addons.json.ts` | `/addons.json`, for a program: `{ schema, url, addons }`, every record with `repo`, `org`, `github`, `site`, `group`, `title`, `tagline`, `summary`, `useWhen`, `entryPoints`, `dependsOn`, `requirements`, `install`, `usage`, `cloud`, `nw702`, `readme` |
 | `src/pages/llms.txt.ts` | `/llms.txt`, for a model, in the llms.txt convention: what an addon is and how it is installed, then a section per group with a link line per addon - when to use it, its entry points, what to install first. The overview's head names both (`rel="alternate"`) |
-| `src/pages/404.astro`, `public/moved.js` | The 404 page of the whole domain - GitHub Pages serves it for every path no project site claims - and its one script, which forwards the old addresses of renamed addons (`/office-addin/`, `/embed-control/`) to their new ones, with path, query and fragment. A rename is one line in `MOVED` |
-| `scripts/stats.mjs` | Writes `src/data/stats.json` (stars, last push) from the GitHub API, every page of each organization (100 a page, up to five, `test/stats.test.mjs`); run by the workflow, never fails |
+| `src/pages/404.astro`, `public/moved.js` | The 404 page of the whole domain - GitHub Pages serves it for every path no project site claims - and its one script, which forwards the old addresses of renamed addons (`/office-addin/`, `/sql-console/`) and of superseded ones (`/popups/` to the page `/legacy-popups/` here) to their new ones, with path, query and fragment. A rename is one line in `MOVED`; the test refuses a target the catalogue does not have |
+| `scripts/stats.mjs` | Writes `src/data/stats.json` (stars, last push) from the GitHub API, every page of each organization of the catalogue (abap2UI5-addons, abap2UI5, abap-util) (100 a page, up to five, `test/stats.test.mjs`); run by the workflow, never fails |
 | `src/layouts/Page.astro` | The document: head, the Content-Security-Policy, the top line (the wordmark, Home and Addons as tabs), the one-line foot |
 | `src/styles/global.css` | The one stylesheet; the entry page's, plus the addon page |
 | `public/shots/` | Optional: `<repo>.png` (or jpg, webp, gif) is shown on that addon's page. Empty today: the README images sit on GitHub's asset host and have to be saved here by hand |
@@ -58,8 +58,8 @@ npm run check    # build + test, what CI runs
   it writes a dialog by hand. Three optional fields of the fact file feed
   them. `useWhen` is one sentence to that agent: when to reach for the addon
   instead of writing it. `entryPoints` are the classes and interfaces app
-  code calls, lower case, each one a file under the addon's `src/` and named
-  in its README - no samples, no internals; empty for what is installed and
+  code calls, lower case, each one a file under the repository's `src/` (on
+  its default branch) and named in its README - no samples, no internals; empty for what is installed and
   opened rather than called. `dependsOn` is `<org>/<repo>` of every other
   repository whose ABAP objects the addon needs to compile - read off its
   `abaplint.jsonc` dependencies, its `.github/deps.json` and the classes its
@@ -94,9 +94,29 @@ npm run check    # build + test, what CI runs
   a repository's project site at `/<repo>/` in front of anything this site
   puts there. The tile leads to that site. Its facts JSON stays: the search
   feed reads it, and the addon site's home page was generated from it. The
-  entries without `site` - the apps of the organisation not set up yet and the
-  developer tools of the abap2UI5 organization, listed here so the overview is
-  the one place for everything around the framework - keep their page here.
+  entries without `site` - the apps of the organisation not set up yet, the
+  developer tools of the abap2UI5 organization and the libraries of the
+  abap-util organization, listed here so the overview is the one place for
+  everything around the framework, and the superseded `legacy-*`
+  repositories - keep their page here. Before `site` is written, the address
+  is opened: it has to answer, and with the addon's own site, not with a page
+  of this one.
+- **Another organization is `org` on the entry.** `abap2UI5` for the
+  framework's developer tools, `abap-util` for the plain ABAP libraries
+  (technical-api, abap-pdf, business-api - group "ABAP utilities"). Those
+  need no abap2UI5: their page and their line in `/llms.txt` say so, their
+  entry points are `zabaputil_(cl|if)_...`, and an addon that needs one names
+  it in `dependsOn` as `abap-util/<repo>`, after the addons it needs.
+- **A superseded addon stays, in the last group.** When an addon is replaced
+  (popups, layout-management and range-filter by ui-toolkit; se16n,
+  table-maintenance and table-content-loader by app-system-cockpit) its
+  repository is renamed `legacy-<name>` and no longer developed. The entry
+  moves to the group "Superseded" under the new repository name, without
+  `site`, with `status: archived`, a `label` on the tile that names the
+  successor, a summary that starts with it, and a `useWhen` that tells an
+  agent which addon and which class names took over - the `entryPoints` stay,
+  because the old class names are what such an agent has in front of it. The
+  old address forwards (`MOVED`); the test holds the group to this.
 - **One script.** The policy is `script-src 'self'`; the one script is the
   overview's search box (`public/filter.js`, below), which narrows the tiles
   of the page. No menu of the groups; the family's search on

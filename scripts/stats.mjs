@@ -1,5 +1,5 @@
-// Fetches the stars and the last push of every repository of the two
-// organizations from the GitHub API and writes src/data/stats.json, which the
+// Fetches the stars and the last push of every repository of the three
+// organizations of the catalogue from the GitHub API and writes src/data/stats.json, which the
 // build reads. The pages workflow runs it before the build (and once a day,
 // so the figures stay fresh). It never fails the build: when the API cannot
 // be reached it writes an empty object and the pages show no stars.
@@ -13,7 +13,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const OUT = path.join(import.meta.dirname, "..", "src", "data", "stats.json");
-const ORGS = ["abap2UI5-addons", "abap2UI5"];
+const ORGS = ["abap2UI5-addons", "abap2UI5", "abap-util"];
 export const PER_PAGE = 100;
 export const MAX_PAGES = 5;
 

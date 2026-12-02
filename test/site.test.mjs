@@ -13,7 +13,10 @@ const home = fs.readFileSync(path.join(DIST, "index.html"), "utf8");
 const facts = fs.readdirSync(path.join(import.meta.dirname, "..", "src", "data", "addons")).filter((f) => f.endsWith(".json")).map((f) => f.replace(/\.json$/, ""));
 const catalog = fs.readFileSync(path.join(import.meta.dirname, "..", "src", "data", "catalog.ts"), "utf8");
 const own = [...catalog.matchAll(/repo: "([^"]+)", site: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
-const hosts = ["abap2ui5.github.io", "abap2ui5-addons.github.io", "github.com/abap2UI5"];
+const hosts = ["abap2ui5.github.io", "abap2ui5-addons.github.io", "github.com/abap2UI5", "github.com/abap-util"];
+// the organizations of the catalogue: the addons, the framework's own tools, the plain ABAP libraries
+const ORG = "(?:abap2UI5(?:-addons)?|abap-util)";
+const orgIn = (repo) => new RegExp(`repo: "${repo}"[^}]*org: "([^"]+)"`).exec(catalog)?.[1] ?? "abap2UI5-addons";
 const pages = facts.filter((r) => !own.some(([o]) => o === r));
 
 function noScript(html, name, { search = false } = {}) {
@@ -82,7 +85,7 @@ test("every addon page is built in the same shape", () => {
     assert.ok(fs.existsSync(file), `${r}/ is built`);
     const html = fs.readFileSync(file, "utf8");
     for (const id of ["what", "requirements", "install", "usage", "links"]) assert.match(html, new RegExp(`<section class="part" id="${id}"`), `${r}: #${id}`);
-    assert.match(html, new RegExp(`https://github.com/abap2UI5(-addons)?/${r}"`), `${r}: links its repository`);
+    assert.match(html, new RegExp(`https://github.com/${orgIn(r)}/${r}"`), `${r}: links its repository`);
     assert.match(html, /<a href="\/">Addons &amp; Tools<\/a>[\s\S]*<span aria-current="page">[^<]+<\/span>/, `${r}: leads back to the overview, the addon current`);
     assert.match(html, /<link rel="canonical" href="https:\/\/abap2ui5-addons\.github\.io\/[a-zA-Z0-9-]+\/">/, `${r}: canonical`);
     noScript(html, r);
@@ -140,6 +143,17 @@ test("the old addresses of renamed addons land on the 404 page, which forwards t
   assert.equal(movedTo("/office-addin/guide/install"), "/embed-excel/guide/install");
   assert.equal(movedTo("/embed-control"), "/embed-ui5-control/");
   assert.equal(movedTo("/embed-controls/"), null, "a path that only starts like one");
+  assert.equal(movedTo("/sql-console/guide/"), "/app-sql-console/guide/");
+  assert.equal(movedTo("/rfc-connector"), "/connector-rfc/");
+  assert.equal(movedTo("/popups/"), "/legacy-popups/", "a superseded addon: its page here");
+  assert.equal(movedTo("/popups-more/"), null);
+  // every target is a page of this site or a site the catalogue names
+  const { MOVED } = await import(path.join(DIST, "moved.js"));
+  for (const [from, to] of MOVED) {
+    const repo = to.slice(1);
+    assert.ok(facts.includes(repo), `${from} forwards to ${to}, which the catalogue does not have`);
+    assert.ok(!facts.includes(from.slice(1)), `${from} is still an address of the catalogue`);
+  }
 });
 
 // What an agent that builds an app reads: addons.json (a program) and
@@ -157,8 +171,10 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
       assert.ok(Array.isArray(a[key]), `${r}: ${key} is a list`);
       assert.equal(new Set(a[key]).size, a[key].length, `${r}: ${key} names nothing twice`);
     }
-    // a class or an interface of the z2ui5 namespace, in lower case
-    for (const c of a.entryPoints ?? []) assert.match(c, /^z2ui5_(cl|if)_[a-z0-9_]+$/, `${r}: entry point ${c}`);
+    // a class or an interface of the z2ui5 namespace - of zabaputil for a
+    // library of abap-util -, in lower case
+    const ns = orgIn(r) === "abap-util" ? "zabaputil" : "z2ui5";
+    for (const c of a.entryPoints ?? []) assert.match(c, new RegExp(`^${ns}_(cl|if)_[a-z0-9_]+$`), `${r}: entry point ${c}`);
     const deps = a.dependsOn ?? [];
     deps.forEach((d, i) => {
       assert.match(d, /^[A-Za-z0-9][A-Za-z0-9-]*\/[A-Za-z0-9._-]+$/, `${r}: dependsOn ${d} is <org>/<repo>`);
@@ -166,9 +182,9 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
       assert.notEqual(d, "abap2UI5/abap2UI5", `${r}: the core is not named, every addon needs it`);
       assert.notEqual(repo, r, `${r} does not depend on itself`);
       // a repository of the project is one of the catalogue, under the organization the catalogue gives it
-      if (org === "abap2UI5-addons" || org === "abap2UI5") {
+      if (org === "abap2UI5-addons" || org === "abap2UI5" || org === "abap-util") {
         assert.ok(facts.includes(repo), `${r}: dependsOn ${d} is not in the catalogue`);
-        const listedOrg = new RegExp(`repo: "${repo}"[^}]*org: "abap2UI5"`).test(catalog) ? "abap2UI5" : "abap2UI5-addons";
+        const listedOrg = orgIn(repo);
         assert.equal(org, listedOrg, `${r}: ${repo} is a repository of ${listedOrg}`);
         // the list is complete and in install order: what a dependency needs comes before it
         for (const dd of fact(repo).dependsOn ?? []) {
@@ -178,8 +194,21 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
     });
   }
   // the case the fields were made for
-  assert.deepEqual(fact("popups").dependsOn, ["abap2UI5-addons/layout-management"]);
-  assert.ok(fact("popups").entryPoints.includes("z2ui5_cl_popup_to_confirm"));
+  assert.deepEqual(fact("ui-toolkit").dependsOn, []);
+  assert.ok(fact("ui-toolkit").entryPoints.includes("z2ui5_cl_utk_pop_confirm"));
+  assert.deepEqual(fact("app-system-cockpit").dependsOn, ["abap2UI5-addons/ui-toolkit"]);
+  // an addon on a library of abap-util names it, after the addons it needs
+  assert.deepEqual(fact("app-pdf-forms").dependsOn, ["abap2UI5-addons/custom-controls", "abap-util/abap-pdf"]);
+  // superseded: still findable by the old class names, and the sentence to the agent names the successor
+  assert.deepEqual(fact("legacy-popups").dependsOn, ["abap2UI5-addons/legacy-layout-management"]);
+  assert.ok(fact("legacy-popups").entryPoints.includes("z2ui5_cl_popup_to_confirm"));
+  const superseded = [...catalog.matchAll(/repo: "(legacy-[^"]+)"/g)].map((m) => m[1]);
+  assert.ok(superseded.length >= 6, "the superseded repositories stay listed");
+  for (const r of superseded) {
+    assert.match(fact(r).useWhen, /abap2UI5-addons\/(ui-toolkit|app-system-cockpit)/, `${r}: useWhen names the successor`);
+    assert.ok(new RegExp(`id: "superseded"[\\s\\S]*repo: "${r}"`).test(catalog), `${r} is in the group Superseded`);
+    assert.ok(!new RegExp(`repo: "${r}", site:`).test(catalog), `${r} has no site of its own any more`);
+  }
 });
 
 test("addons.json: every addon once, in catalogue order, with the facts of its file", () => {
@@ -192,7 +221,8 @@ test("addons.json: every addon once, in catalogue order, with the facts of its f
   for (const a of feed.addons) {
     assert.deepEqual(Object.keys(a), keys, `${a.repo}: the fields, in this order`);
     const f = fact(a.repo);
-    assert.match(a.org, /^abap2UI5(-addons)?$/, `${a.repo}: org`);
+    assert.match(a.org, new RegExp(`^${ORG}$`), `${a.repo}: org`);
+    assert.equal(a.org, orgIn(a.repo), `${a.repo}: the organization the catalogue gives it`);
     assert.equal(a.github, `https://github.com/${a.org}/${a.repo}`);
     assert.equal(a.readme, `https://raw.githubusercontent.com/${a.org}/${a.repo}/HEAD/README.md`);
     const ownSite = own.find(([r]) => r === a.repo);
@@ -229,16 +259,16 @@ test("llms.txt: the convention, every addon with what to call and what to instal
   const listed = [];
   for (const r of order) {
     const a = fact(r);
-    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/abap2UI5(-addons)?/${r}/HEAD/README\\.md\\): `).test(l));
+    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/${orgIn(r)}/${r}/HEAD/README\\.md\\): `).test(l));
     assert.equal(mine.length, 1, `${r}: one link line`);
     listed.push(lines.indexOf(mine[0]));
     assert.ok(mine[0].includes(`[${a.title}]`) && mine[0].includes(a.useWhen), `${r}: its title and when to use it`);
     for (const c of a.entryPoints ?? []) assert.ok(mine[0].includes(`\`${c}\``), `${r}: names ${c}`);
     for (const d of a.dependsOn ?? []) assert.ok(mine[0].includes(d), `${r}: names ${d}`);
-    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/abap2UI5(-addons)?/${r}$`), `${r}: its repository`);
+    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/${orgIn(r)}/${r}$`), `${r}: its repository`);
   }
   const blocks = order.filter((r) => new RegExp(`id: "building-blocks"[\\s\\S]*?repo: "${r}"[\\s\\S]*?id: "embed"`).test(catalog));
-  assert.ok(blocks.length >= 5, "the building blocks of the catalogue");
+  assert.ok(blocks.length >= 4, "the building blocks of the catalogue");
   const at = (r) => listed[order.indexOf(r)];
   for (const r of order) if (!blocks.includes(r)) assert.ok(at(r) > Math.max(...blocks.map(at)), `${r} comes after the building blocks`);
   for (const part of [blocks, order.filter((r) => !blocks.includes(r))]) assert.deepEqual([...part].sort((a, b) => at(a) - at(b)), part, "catalogue order");

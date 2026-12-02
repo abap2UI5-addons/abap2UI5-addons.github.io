@@ -18,18 +18,21 @@ export function getStaticPaths() {
 const { repo } = Astro.params;
 const a = load(repo);
 const base = import.meta.env.BASE_URL;
-const github = `https://github.com/${orgOf(entries.find((e) => e.repo === repo)!)}/${a.repo}`;
+const org = orgOf(entries.find((e) => e.repo === repo)!);
+const github = `https://github.com/${org}/${a.repo}`;
+// the libraries of abap-util are plain ABAP: nothing of abap2UI5 to install first
+const plain = org === "abap-util";
 // the screenshot, when it was fetched into public/shots/<repo>.<ext>
 const shot = ["png", "jpg", "webp", "gif"].map((x) => `shots/${a.repo}.${x}`).find((p) => fs.existsSync(`public/${p}`));
 ---
-<Page title={`${a.title} — abap2UI5 addon`} description={a.tagline} image={shot ? `${base}${shot}` : undefined} trail={a.repo}>
+<Page title={plain ? `${a.title} — ABAP library` : `${a.title} — abap2UI5 addon`} description={a.tagline} image={shot ? `${base}${shot}` : undefined} trail={a.repo}>
 
 <section class="hero hero-addon">
   <div class="wrap">
     <div>
       <h1>{a.title}</h1>
       <p class="lede">{a.tagline}</p>
-      <p class="chips"><Badges addon={a} org={orgOf(entries.find((e) => e.repo === repo)!)} />{a.license !== "unknown" && <span class="badge where">{a.license} license</span>}</p>
+      <p class="chips"><Badges addon={a} org={org} />{a.license !== "unknown" && <span class="badge where">{a.license} license</span>}</p>
       <div class="cta">
         <a class="btn btn-primary" href={github} target="_blank" rel="noopener">Repository on GitHub</a>
         <a class="btn btn-outline" href="#install">Install with abapGit</a>
@@ -56,7 +59,7 @@ const shot = ["png", "jpg", "webp", "gif"].map((x) => `shots/${a.repo}.${x}`).fi
 
   <section class="part" id="install">
     <h2>Installation</h2>
-    <p>Pull the repository with abapGit into a package of your own. abap2UI5 itself has to be installed first.</p>
+    <p>Pull the repository with abapGit into a package of your own. {plain ? "It is plain ABAP and does not need abap2UI5." : "abap2UI5 itself has to be installed first."}</p>
     <p class="address"><code>{a.install.abapgit_url}</code></p>
     {a.install.notes.length > 0 && <ol class="plain">{a.install.notes.map((n) => <li>{n}</li>)}</ol>}
   </section>

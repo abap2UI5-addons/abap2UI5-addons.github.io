@@ -1,0 +1,50 @@
+{
+  "repo": "embed-teams",
+  "title": "Teams App",
+  "tagline": "abap2UI5 apps as a tab in Microsoft Teams.",
+  "summary": "A Teams app that shows an abap2UI5 app as a tab - the real abap2UI5 UI5 frontend, served by your SAP system - as a personal app and as a tab in a channel or a chat. The UI5 theme follows the Teams theme, and the app gets the Teams context as startup parameters. The app stays an ABAP class; the Teams app is an app package, one small host page, a configuration page and nothing else. Status: proof of concept - CI proves the host page against a stand-in for TeamsJS, nobody has run it in a real Teams tenant yet.",
+  "useWhen": "Install it when an abap2UI5 app has to be opened inside Microsoft Teams as a personal app or as a tab of a channel or chat; a system setup with a host page and an app package, the app stays an ABAP class and reads the Teams context from its startup parameters.",
+  "entryPoints": [],
+  "dependsOn": [],
+  "features": [
+    "The BSP application Z2UI5_TM: the tab page, the configuration page, the logon page and the embed control",
+    "The UI5 theme follows the Teams theme (default, dark, contrast), also when the user switches it",
+    "The Teams context as startup parameters: teams_host, teams_client, teams_theme, teams_locale, teams_frame, teams_page, teams_upn",
+    "The app package generator (npm run manifest) and the demo app Z2UI5_CL_TM_DEMO",
+    "Without a BSP: the pages served by an approuter or a reverse proxy on the same origin (documented, not tested by CI)"
+  ],
+  "requirements": [
+    "abap2UI5 1.145.0 or later",
+    "UI5 1.71 or later on the system; the Horizon themes need UI5 1.102 or later",
+    "HTTPS with a certificate the users' devices trust, and the SAP host reachable from the users' devices",
+    "A logon that reaches the Teams iframe: a SAML redirect does not work inside the iframe, so the tab signs in in a window of Teams",
+    "Teams: the new Teams on Windows and Mac, Teams on the web, on iOS and Android; custom apps have to be allowed in the tenant",
+    "For npm run manifest: Node.js 22 and npm ci in a clone of the repository"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/embed-teams",
+    "notes": [
+      "Pull the repository with abapGit into a package of its own on the system that runs abap2UI5 - branch main, or on NetWeaver 7.02 - 7.40 the branch 702",
+      "SICF: check that /sap/bc/ui5_ui5/sap/z2ui5_tm is active, and read the Authentication section of the README for its logon settings",
+      "Try it in a browser first: https://<sap-host>/sap/bc/ui5_ui5/sap/z2ui5_tm/index.html?app=Z2UI5_CL_TM_DEMO",
+      "Set the headers that let Teams frame the pages (Content-Security-Policy), write the app package and deploy it",
+      "ABAP Cloud has no BSP applications: pull only src/01 there and serve the pages without a BSP"
+    ]
+  },
+  "usage": "DATA(params) = client->get( )-t_comp_params.\nLOOP AT params REFERENCE INTO DATA(entry).\n  IF to_lower( entry->n ) = `teams_theme`.\n    theme = entry->v.\n  ENDIF.\nENDLOOP.",
+  "links": [
+    {
+      "text": "abap2UI5-addons/embed-ui5-control",
+      "href": "https://github.com/abap2UI5-addons/embed-ui5-control"
+    },
+    {
+      "text": "abap2UI5",
+      "href": "https://github.com/abap2UI5/abap2UI5"
+    }
+  ],
+  "screenshot": "",
+  "status": "experimental",
+  "license": "MIT",
+  "cloud": false,
+  "nw702": true
+}

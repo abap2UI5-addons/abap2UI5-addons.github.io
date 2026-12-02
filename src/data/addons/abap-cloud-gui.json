@@ -9,21 +9,23 @@
     "z2ui5_cl_cgui_selscreen",
     "z2ui5_cl_cgui_list",
     "z2ui5_cl_cgui_alv",
-    "z2ui5_cl_cgui_tree",
-    "z2ui5_cl_cgui_context"
+    "z2ui5_cl_cgui_tree"
   ],
-  "dependsOn": [],
+  "dependsOn": [
+    "abap2UI5-addons/ui-toolkit"
+  ],
   "features": [
     "Selection screen with parameters, select-options, blocks, checkboxes, radio buttons and F4",
     "WRITE lists with ULINE, SKIP, colors, hotspots and HIDE; ALV grid and ALV tree",
     "Event blocks as methods: initialization, start_of_selection, at_line_selection",
     "Messages with classic semantics, message popover, application log and popups",
-    "Selection variants and ALV layouts stored in Z2UI5_T_19 and Z2UI5_T_18",
+    "Selection variants and ALV layouts, kept in the stores of ui-toolkit (table Z2UI5_UTK1)",
     "Command field, transaction catalog, Fiori launchpad intents and dynpro stand-ins",
     "report2UI5 converter rewrites classic reports into report classes, also in the browser"
   ],
   "requirements": [
-    "abap2UI5 (nothing else needed)",
+    "abap2UI5",
+    "abap2UI5-addons/ui-toolkit - its utilities, its popups and its stores of the selection variants and the ALV layouts (table Z2UI5_UTK1)",
     "ABAP Cloud (BTP ABAP Environment, S/4HANA Cloud) or Standard ABAP 7.50 or higher",
     "NetWeaver 7.02 - 7.40 with the branch 702 or the downported copy of a release (abap-cloud-gui-X.Y.Z-702.zip)",
     "UI5 1.71 is the floor, as for abap2UI5 itself"
@@ -31,14 +33,18 @@
   "install": {
     "abapgit_url": "https://github.com/abap2UI5-addons/abap-cloud-gui",
     "notes": [
-      "Install with abapGit in this order: abap2UI5, then this repository",
-      "Contains classes, two interfaces and the tables Z2UI5_T_19 and Z2UI5_T_18; nothing else to set up",
+      "Install with abapGit in this order: 1. abap2UI5, 2. abap2UI5-addons/ui-toolkit, 3. this repository",
+      "Contains classes and interfaces; nothing else to set up",
       "Pin a release tag vX.Y.Z or import the zip of its GitHub release; branch main is the newest CI-proven state",
-      "Start a sample like any abap2UI5 app, e.g. ?app_start=z2ui5_cl_cgui_sample_05"
+      "Start a sample like any abap2UI5 app, e.g. ?app_start=z2ui5_cl_cgui_app_smp_05"
     ]
   },
   "usage": "METHOD selection_screen.\n  screen->radiobutton( val = p_disp   text = `Display` group = `MODE` user_command = `MODE`\n      )->radiobutton( val = p_create text = `Create`  group = `MODE`\n      )->parameter( val = p_matnr text = `Material`    modif_id = `DIS`\n      )->parameter( val = p_name  text = `Description` modif_id = `CRE` ).\nENDMETHOD.\n\nMETHOD at_selection_screen_output.\n  DATA(lt_screen) = screen->loop_at_screen( ).\n  LOOP AT lt_screen INTO DATA(ls_screen).\n    CASE ls_screen-group1.\n      WHEN `DIS`. ls_screen-active = p_disp.\n      WHEN `CRE`. ls_screen-active = p_create.\n    ENDCASE.\n    screen->modify_screen( ls_screen ).\n  ENDLOOP.\nENDMETHOD.",
   "links": [
+    {
+      "text": "abap2UI5-addons/ui-toolkit",
+      "href": "https://github.com/abap2UI5-addons/ui-toolkit"
+    },
     {
       "text": "Try the report converter in the browser",
       "href": "https://abap2ui5-addons.github.io/abap-cloud-gui/playground"

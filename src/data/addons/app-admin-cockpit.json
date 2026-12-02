@@ -1,5 +1,5 @@
 {
-  "repo": "admin-cockpit",
+  "repo": "app-admin-cockpit",
   "title": "Admin Cockpit",
   "tagline": "Usage, errors, performance and a security traffic light at a glance.",
   "summary": "An abap2UI5 app for administrators and IT leads that shows usage and errors per app, response times with their phases, the draft table and a security traffic light of the installation. The Installation & Security and Drafts & Housekeeping tabs need no logging at all; the usage, error and performance tabs fill once a one-line hook in your HTTP handler or the monitor hook of abap2UI5 records the roundtrips. It steps through what a user did session by session, replays failed events with the headless frontend, records requests and responses, raises alerts and purges its own tables. Privacy mode is on by default: no user names are stored.",
@@ -16,18 +16,17 @@
     "Privacy by default: users counted under a daily SHA-256 pseudonym"
   ],
   "requirements": [
-    "ABAP Cloud or Standard ABAP 7.50 or higher, released APIs only; the 7.02 downport is linted in CI",
+    "ABAP Cloud or Standard ABAP 7.50 or higher, released APIs only; on NetWeaver 7.02 - 7.40 the branch 702 - pull abap2UI5 from its 702 branch as well",
     "UI5 1.71 or later (OpenUI5 and SAPUI5)",
-    "abap2UI5 1.146.0 or later; branch main needs 1.147.0 or later (the monitor hook z2ui5_if_ui5_monitor), otherwise branch standalone",
+    "abap2UI5 1.147.0 or later, the first release with the monitor hook z2ui5_if_ui5_monitor",
     "Optional: abap2UI5-addons/abap-agent-runtime for the Agents tab",
     "Optional: abap2UI5/headless-frontend for Reproduce",
     "Optional: abap2UI5-addons/lock-manager for its monitor on the Live tab"
   ],
   "install": {
-    "abapgit_url": "https://github.com/abap2UI5-addons/admin-cockpit",
+    "abapgit_url": "https://github.com/abap2UI5-addons/app-admin-cockpit",
     "notes": [
       "Install abap2UI5 first, then this repository with abapGit into a package of its own (for example Z2UI5_COCKPIT, folder logic PREFIX)",
-      "Branch main for abap2UI5 1.147.0 or later (with z2ui5_if_ui5_monitor); branch standalone for abap2UI5 1.146.0, without the monitor hook",
       "Start ?app_start=z2ui5_cl_cockpit_app and claim the administrator role: the first user who presses the button becomes the administrator",
       "Hook the cockpit into your own HTTP handler: replace z2ui5_cl_ui5_http_handler=>run( server ) with z2ui5_cl_cockpit_wire=>run( server ) once every object is active",
       "Or switch the monitor hook on in your user exit: cs_config-check_monitor_active = abap_true in set_config_http_post",

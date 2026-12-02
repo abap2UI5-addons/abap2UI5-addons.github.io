@@ -1,0 +1,58 @@
+{
+  "repo": "legacy-se16n",
+  "title": "SE16N",
+  "tagline": "Browse and filter table content: the classic SE16N in the browser.",
+  "summary": "Superseded by app-system-cockpit and no longer developed. se16n is an abap2UI5 app that shows the content of any table: enter a table name, narrow the selection with select-options for every field, pick a saved layout and see the result as a table whose columns you can rearrange and save as a layout. It runs on ABAP Cloud, where there is no SE16N, as well as on premise. The selection comes from the range-filter addon and the result table and its layouts from layout-management. It is a developer tool without authorization checks of its own, so add your own before using it beyond a development system.",
+  "useWhen": "Do not install it for a new system: se16n is superseded by abap2UI5-addons/app-system-cockpit and no longer developed - z2ui5_cl_se16_app_01 here is z2ui5_cl_asc_app_select there, z2ui5_cl_se16_app_02 is z2ui5_cl_asc_app_display.",
+  "entryPoints": [],
+  "dependsOn": [
+    "abap2UI5-addons/legacy-layout-management",
+    "abap2UI5-addons/legacy-range-filter"
+  ],
+  "features": [
+    "Table name input with select-options for all fields and saved variants",
+    "Choose Layout picks a layout saved earlier for the table",
+    "Result table of at most 100 rows; layout popup for columns, order, labels, sorting",
+    "Runs on ABAP Cloud and on premise",
+    "Compact example of how range-filter and layout-management fit together"
+  ],
+  "requirements": [
+    "abap2UI5",
+    "abap2UI5-addons/legacy-layout-management",
+    "abap2UI5-addons/legacy-range-filter",
+    "ABAP Cloud (S/4 Public Cloud, BTP ABAP Environment), S/4 Private Cloud or On-Premise, or NetWeaver 7.50 or higher",
+    "NetWeaver 7.02 - 7.40: the branch 702, downported automatically from main on every push - pull abap2UI5, layout-management and range-filter from their 702 branches as well"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/legacy-se16n",
+    "notes": [
+      "Install with abapGit in this order: 1. abap2UI5, 2. layout-management, 3. range-filter, 4. this repository (branch main)",
+      "Start with ?app_start=z2ui5_cl_se16_app_01",
+      "Add authorization checks (e.g. S_TABU_DIS / S_TABU_NAM) before opening it to other users"
+    ]
+  },
+  "usage": "?app_start=z2ui5_cl_se16_app_01",
+  "links": [
+    {
+      "text": "abap2UI5-addons/app-system-cockpit (the successor)",
+      "href": "https://github.com/abap2UI5-addons/app-system-cockpit"
+    },
+    {
+      "text": "abap2UI5-addons/legacy-range-filter",
+      "href": "https://github.com/abap2UI5-addons/legacy-range-filter"
+    },
+    {
+      "text": "abap2UI5-addons/legacy-layout-management",
+      "href": "https://github.com/abap2UI5-addons/legacy-layout-management"
+    },
+    {
+      "text": "abap2UI5",
+      "href": "https://github.com/abap2UI5/abap2UI5"
+    }
+  ],
+  "screenshot": "https://github.com/user-attachments/assets/903c6a3b-a4bb-4c52-85c7-c63cc680580a",
+  "status": "archived",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}

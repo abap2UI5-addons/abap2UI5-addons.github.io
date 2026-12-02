@@ -1,9 +1,9 @@
 {
-  "repo": "fork-abapToC",
+  "repo": "legacy-fork-abapToC",
   "title": "Transport of Copies",
   "tagline": "Create, release and import Transports of Copies with one click.",
   "summary": "A fork of Kaszub09/abapToC with an abap2UI5 front end. It brings the transaction ZTOC and the app zcl_zabap_toc_ui5, from which a developer creates, releases and imports Transports of Copies from one list, one click per transport or as a mass action on all selected ones. The Transport of Copies logic is the upstream one; changes to it belong upstream first.",
-  "useWhen": "Install it when the user wants to create, release and import Transports of Copies from one list; it is a finished app, nothing to call from app code.",
+  "useWhen": "Before installing it, look at the Transport of Copies tool of abap2UI5-addons/app-system-cockpit (z2ui5_cl_asc_app_toc), which is this fork's abap2UI5 app ported onto ui-toolkit; this repository is the fork of abapToC itself, with the transaction ZTOC and an abap2UI5 front end for it.",
   "entryPoints": [],
   "dependsOn": [],
   "features": [
@@ -19,7 +19,7 @@
     "abap2UI5 for the browser front end"
   ],
   "install": {
-    "abapgit_url": "https://github.com/abap2UI5-addons/fork-abapToC",
+    "abapgit_url": "https://github.com/abap2UI5-addons/legacy-fork-abapToC",
     "notes": [
       "Install with abapGit in this order: abap2UI5, then this repository (branch main)",
       "Import or transport the project to the target system",
@@ -30,6 +30,10 @@
   },
   "usage": "?app_start=zcl_zabap_toc_ui5",
   "links": [
+    {
+      "text": "abap2UI5-addons/app-system-cockpit (its Transport of Copies tool is a port of this app)",
+      "href": "https://github.com/abap2UI5-addons/app-system-cockpit"
+    },
     {
       "text": "Kaszub09/abapToC (upstream)",
       "href": "https://github.com/Kaszub09/abapToC"

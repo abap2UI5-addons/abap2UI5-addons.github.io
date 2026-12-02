@@ -1,0 +1,53 @@
+{
+  "repo": "app-sql-console",
+  "title": "SQL Console",
+  "tagline": "Type a query, see the result as a table, keep the history.",
+  "summary": "sql-console is an abap2UI5 app that runs an SQL query entered in the browser and shows the result as a table with search, filter, .xlsx export and a per-user query history. The Open SQL console (src/01) uses released APIs only and passes the ABAP Cloud check of CI; the native SQL console (src/02) runs statements through ADBC on Standard ABAP. Use it when you want a quick look at the data of a system without starting Eclipse or SAP GUI. It is a developer tool without authorization checks of its own, so read the Security section before using it beyond a development system.",
+  "useWhen": "Install it when the user wants to run an SQL query in the browser and see the result as a table, instead of writing a query app.",
+  "entryPoints": [],
+  "dependsOn": [
+    "abap2UI5-addons/ui-toolkit"
+  ],
+  "features": [
+    "ABAP SQL console (z2ui5_cl_sql_app_01) with Max Rows and a result table",
+    "Native SQL console via ADBC (z2ui5_cl_sql_native_console) on Standard ABAP",
+    "Search, range filter and .xlsx export of the result, written in the backend",
+    "Per-user query history to reload or clear queries and results",
+    "Association path expressions mapped to joins in the native console"
+  ],
+  "requirements": [
+    "abap2UI5",
+    "abap2UI5-addons/ui-toolkit - the popups and the utilities (context, .xlsx export, the history store)",
+    "ABAP Cloud or Standard ABAP on NetWeaver 7.50 or higher",
+    "Native SQL console (ADBC) needs Standard ABAP 7.54 or higher; on ABAP Cloud use the Open SQL console",
+    "NetWeaver 7.02 - 7.40: the branch 702, with the Open SQL console only - pull abap2UI5 and ui-toolkit from their 702 branches as well"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/app-sql-console",
+    "notes": [
+      "Install with abapGit in this order: 1. abap2UI5, 2. abap2UI5-addons/ui-toolkit, 3. this repository - branch main, or 702 on NetWeaver 7.02 - 7.40",
+      "Start with ?app_start=z2ui5_cl_sql_app_01 (Open SQL) or ?app_start=z2ui5_cl_sql_native_console (native, Standard ABAP only)",
+      "Add your own authorization checks before using it beyond a development system"
+    ]
+  },
+  "usage": "?app_start=z2ui5_cl_sql_app_01",
+  "links": [
+    {
+      "text": "abap2UI5-addons/ui-toolkit",
+      "href": "https://github.com/abap2UI5-addons/ui-toolkit"
+    },
+    {
+      "text": "ZTOAD (query translation credits)",
+      "href": "https://github.com/marianfoo/ztoad"
+    },
+    {
+      "text": "abap2UI5",
+      "href": "https://github.com/abap2UI5/abap2UI5"
+    }
+  ],
+  "screenshot": "https://github.com/abap2UI5-addons/app-sql-console/assets/102328295/0be2bb38-d68a-475c-910a-b341757e5862",
+  "status": "unknown",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}
