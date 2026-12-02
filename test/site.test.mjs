@@ -124,19 +124,29 @@ test("the namespaces page lists every repository and no object is in two of them
   // linked from the abap2UI5 documentation (resources/addons), not from the overview
 });
 
-test("the old addresses of renamed addons land on the 404 page, which forwards them", async () => {
+test("the addresses that are gone land on the 404 page, which forwards them to the repository", async () => {
   const page = fs.readFileSync(path.join(DIST, "404.html"), "utf8");
   assert.match(page, /<script type="module" src="\/moved\.js"><\/script>/, "the forwarder");
   assert.match(page, /<meta name="robots" content="noindex">/);
-  assert.match(page, /href="\/embed-excel\/"/, "a link for a reader without script");
+  assert.match(page, /href="https:\/\/github\.com\/abap2UI5-addons\/embed-excel"/, "a link for a reader without script");
   const { movedTo } = await import(path.join(DIST, "moved.js"));
-  assert.equal(movedTo("/office-addin/guide/install"), "/embed-excel/guide/install");
-  assert.equal(movedTo("/embed-control"), "/embed-ui5-control/");
+  const addons = "https://github.com/abap2UI5-addons/";
+  // the site an addon published, whatever page of it
+  assert.equal(movedTo("/rap-ext/"), addons + "rap-ext");
+  assert.equal(movedTo("/lock-manager/guide"), addons + "lock-manager");
+  assert.equal(movedTo("/linter/"), "https://github.com/abap2UI5/linter");
+  // the names of before the renames, and of what was merged into another addon
+  assert.equal(movedTo("/office-addin/guide/install"), addons + "embed-excel");
+  assert.equal(movedTo("/embed-control"), addons + "embed-ui5-control");
   assert.equal(movedTo("/embed-controls/"), null, "a path that only starts like one");
-  // renamed, and merged into another addon: the rest of the path goes along
-  assert.equal(movedTo("/http-connector/guide"), "/connector-http/guide");
-  assert.equal(movedTo("/popups/"), "/ui-toolkit/");
-  assert.equal(movedTo("/se16n"), "/app-system-cockpit/");
+  assert.equal(movedTo("/http-connector/guide"), addons + "connector-http");
+  assert.equal(movedTo("/popups/"), addons + "ui-toolkit");
+  assert.equal(movedTo("/se16n"), addons + "app-system-cockpit");
+  // every addon of the catalogue forwards to its repository - but for the ones with a site that stays
+  for (const e of listed) {
+    const stays = e.site?.startsWith(`https://abap2ui5-addons.github.io/${e.repo}/`);
+    assert.equal(movedTo(`/${e.repo}/`), stays ? null : githubOf(e), `/${e.repo}/`);
+  }
 });
 
 // What an agent that builds an app reads: addons.json (a program) and
