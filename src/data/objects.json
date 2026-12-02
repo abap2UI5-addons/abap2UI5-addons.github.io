@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-04T13:28:49.002Z",
+ "generated": "2026-12-02T12:33:45.881Z",
  "repos": [
   {
    "org": "abap2UI5",
@@ -8,123 +8,103 @@
    "objects": [
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_AJSON",
-     "path": "src/00/01/z2ui5_cl_ajson.clas.xml"
+     "name": "Z2UI5_CL_UI5_AJS",
+     "path": "src/00/01/z2ui5_cl_ui5_ajs.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_AJSON_FILTER_LIB",
-     "path": "src/00/01/z2ui5_cl_ajson_filter_lib.clas.xml"
+     "name": "Z2UI5_CL_UI5_AJS_RILIB",
+     "path": "src/00/01/z2ui5_cl_ui5_ajs_rilib.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_AJSON_MAPPING",
-     "path": "src/00/01/z2ui5_cl_ajson_mapping.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_AJSON_REFINITLIB",
-     "path": "src/00/01/z2ui5_cl_ajson_refinitlib.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_AJSON_UTILITIES",
-     "path": "src/00/01/z2ui5_cl_ajson_utilities.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_AJSON_ERROR",
-     "path": "src/00/01/z2ui5_cx_ajson_error.clas.xml"
+     "name": "Z2UI5_CX_UI5_AJS_ERROR",
+     "path": "src/00/01/z2ui5_cx_ui5_ajs_error.clas.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_AJSON",
-     "path": "src/00/01/z2ui5_if_ajson.intf.xml"
+     "name": "Z2UI5_IF_UI5_AJS",
+     "path": "src/00/01/z2ui5_if_ui5_ajs.intf.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_AJSON_FILTER",
-     "path": "src/00/01/z2ui5_if_ajson_filter.intf.xml"
+     "name": "Z2UI5_IF_UI5_AJS_FILTER",
+     "path": "src/00/01/z2ui5_if_ui5_ajs_filter.intf.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_AJSON_ITERATOR",
-     "path": "src/00/01/z2ui5_if_ajson_iterator.intf.xml"
+     "name": "Z2UI5_IF_UI5_AJS_MAP",
+     "path": "src/00/01/z2ui5_if_ui5_ajs_map.intf.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_AJSON_MAPPING",
-     "path": "src/00/01/z2ui5_if_ajson_mapping.intf.xml"
+     "name": "Z2UI5_IF_UI5_AJS_RINIT",
+     "path": "src/00/01/z2ui5_if_ui5_ajs_rinit.intf.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_AJSON_REFINIT",
-     "path": "src/00/01/z2ui5_if_ajson_refinit.intf.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_AJSON_TYPES",
-     "path": "src/00/01/z2ui5_if_ajson_types.intf.xml"
+     "name": "Z2UI5_IF_UI5_AJS_TYPES",
+     "path": "src/00/01/z2ui5_if_ui5_ajs_types.intf.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_AUNIT",
-     "path": "src/00/02/z2ui5_cl_srt_aunit.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_AUNIT",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_aunit.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_CLASSDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_classdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_CLASS",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_class.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_COMPLEXDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_complexdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_COMPLEX",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_complex.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_DATADESCR",
-     "path": "src/00/02/z2ui5_cl_srt_datadescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_DATA",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_data.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_ELEMDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_elemdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_ELEM",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_elem.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_INTFDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_intfdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_INTF",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_intf.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_OBJECTDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_objectdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_OBJECT",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_object.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_REFDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_refdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_REF",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_ref.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_STRUCTDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_structdescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_STRUCT",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_struct.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_TABLEDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_tabledescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_TABLE",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_table.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SRT_TYPEDESCR",
-     "path": "src/00/02/z2ui5_cl_srt_typedescr.clas.xml"
+     "name": "Z2UI5_CL_UI5_SRT_TYPE",
+     "path": "src/00/02/z2ui5_cl_ui5_srt_type.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CX_SRT",
-     "path": "src/00/02/z2ui5_cx_srt.clas.xml"
+     "name": "Z2UI5_CX_UI5_SRT",
+     "path": "src/00/02/z2ui5_cx_ui5_srt.clas.xml"
     },
     {
      "type": "CLAS",
@@ -189,6 +169,11 @@
     },
     {
      "type": "CLAS",
+     "name": "Z2UI5_CL_UI5_HTTP_GET",
+     "path": "src/01/02/z2ui5_cl_ui5_http_get.clas.xml"
+    },
+    {
+     "type": "CLAS",
      "name": "Z2UI5_CL_UI5_SERIALIZER",
      "path": "src/01/02/z2ui5_cl_ui5_serializer.clas.xml"
     },
@@ -204,8 +189,28 @@
     },
     {
      "type": "CLAS",
+     "name": "Z2UI5_CL_UI5_SRV_MDL_OUT",
+     "path": "src/01/02/z2ui5_cl_ui5_srv_mdl_out.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UI5_SRV_MESSAGE",
+     "path": "src/01/02/z2ui5_cl_ui5_srv_message.clas.xml"
+    },
+    {
+     "type": "CLAS",
      "name": "Z2UI5_CL_UI5_SRV_MODEL",
      "path": "src/01/02/z2ui5_cl_ui5_srv_model.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UI5_SRV_MODEL_DB",
+     "path": "src/01/02/z2ui5_cl_ui5_srv_model_db.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UI5_SRV_MODEL_IN",
+     "path": "src/01/02/z2ui5_cl_ui5_srv_model_in.clas.xml"
     },
     {
      "type": "CLAS",
@@ -229,348 +234,28 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_ABAPSRC_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_abapsrc_js.clas.xml"
+     "name": "Z2UI5_CL_UI5F_BUNDLE",
+     "path": "src/01/03/z2ui5_cl_ui5f_bundle.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_APP_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_app_js.clas.xml"
+     "name": "Z2UI5_CL_UI5F_CC",
+     "path": "src/01/03/z2ui5_cl_ui5f_cc.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_APP_XML",
-     "path": "src/01/03/z2ui5_cl_ui5f_app_xml.clas.xml"
+     "name": "Z2UI5_CL_UI5F_DEVTOOLS",
+     "path": "src/01/03/z2ui5_cl_ui5f_devtools.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_APPSTATE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_appstate_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_BINDCALL_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_bindcall_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_BINDINGS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_bindings_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_BROWSER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_browser_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CAMPIC_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_campic_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CAMSEL_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_camsel_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CLIPBRD_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_clipbrd_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_COMP_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_comp_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CONSOLE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_console_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CONTEXT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_context_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_CTRLCALL_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_ctrlcall_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DEVTOOLS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_devtools_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DIFF_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_diff_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DIRTY_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_dirty_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DTFORMAT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_dtformat_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DTOOLS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_dtools_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_DTOOLS_XML",
-     "path": "src/01/03/z2ui5_cl_ui5f_dtools_xml.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_ENV_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_env_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_ERRVIEW_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_errview_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_EXCEL_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_excel_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_FORMAT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_format_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_FRONTACT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_frontact_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_GEOLOC_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_geoloc_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_HELP_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_help_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_HTMLFRM_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_htmlfrm_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_INDEX_HTML",
-     "path": "src/01/03/z2ui5_cl_ui5f_index_html.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_INPUTEXT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_inputext_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_INSPECT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_inspect_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_JOURNEY_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_journey_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_LAUNCHPD_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_launchpd_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_LIB_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_lib_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_LIVEEDIT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_liveedit_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_LOG_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_log_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_MANIFEST",
-     "path": "src/01/03/z2ui5_cl_ui5f_manifest.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_MODELS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_models_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_MSGMGR_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_msgmgr_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_MULTIINP_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_multiinp_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_NATSCAN_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_natscan_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_OFFLINE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_offline_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_PERSIST_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_persist_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_PICKER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_picker_js.clas.xml"
+     "name": "Z2UI5_CL_UI5F_PAGE",
+     "path": "src/01/03/z2ui5_cl_ui5f_page.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_UI5F_PRELOAD",
      "path": "src/01/03/z2ui5_cl_ui5f_preload.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_RECORDER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_recorder_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_REPORT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_report_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_ROOTSLOT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_rootslot_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_ROUTER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_router_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SCRFOCUS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_scrfocus_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SERVER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_server_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SESSION_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_session_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SHORTCUT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_shortcut_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SLOTS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_slots_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SLOTXML_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_slotxml_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_SMARTINP_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_smartinp_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_STORAGE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_storage_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_STYLE_CSS",
-     "path": "src/01/03/z2ui5_cl_ui5f_style_css.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_TABS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_tabs_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_TREE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_tree_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_UITABLE_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_uitable_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_UPLDSET_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_upldset_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_UPLOADER_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_uploader_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_VARIANTS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_variants_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_VIEW1_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_view1_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_VIEWOPS_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_viewops_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_VIEWSLOT_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_viewslot_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_WEBSOCK_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_websock_js.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5F_WINDOW_JS",
-     "path": "src/01/03/z2ui5_cl_ui5f_window_js.clas.xml"
     },
     {
      "type": "CLAS",
@@ -589,33 +274,8 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM_CLAUDE",
-     "path": "src/01/05/z2ui5_cl_ui5_llm_claude.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM_GUIDE",
-     "path": "src/01/05/z2ui5_cl_ui5_llm_guide.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM_HTTP",
-     "path": "src/01/05/z2ui5_cl_ui5_llm_http.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM_LOCAL",
-     "path": "src/01/05/z2ui5_cl_ui5_llm_local.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM_OPENAI",
-     "path": "src/01/05/z2ui5_cl_ui5_llm_openai.clas.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_UI5_LLM_HTTP",
-     "path": "src/01/05/z2ui5_if_ui5_llm_http.intf.xml"
+     "name": "Z2UI5_CL_UI5_HEADLESS",
+     "path": "src/02/z2ui5_cl_ui5_headless.clas.xml"
     },
     {
      "type": "CLAS",
@@ -624,18 +284,13 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_UI5_LLM",
-     "path": "src/02/z2ui5_cl_ui5_llm.clas.xml"
+     "name": "Z2UI5_CL_UI5_TEST",
+     "path": "src/02/z2ui5_cl_ui5_test.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_UI5_VIEW_BUILDER",
      "path": "src/02/z2ui5_cl_ui5_view_builder.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_UI5_LLM",
-     "path": "src/02/z2ui5_cx_ui5_llm.clas.xml"
     },
     {
      "type": "INTF",
@@ -654,308 +309,230 @@
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_UI5_LLM",
-     "path": "src/02/z2ui5_if_ui5_llm.intf.xml"
-    },
-    {
-     "type": "INTF",
      "name": "Z2UI5_IF_UI5_MONITOR",
      "path": "src/02/z2ui5_if_ui5_monitor.intf.xml"
     },
     {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_DATA",
-     "path": "src/99/02/z2ui5_cl_pop_data.clas.xml"
+     "type": "SICF",
+     "name": "Z2UI5          ABA643B150C02B2E28E7A7E17",
+     "path": "src/03/01/z2ui5          aba643b150c02b2e28e7a7e17.sicf.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_POP_DEMO_OUTPUT",
-     "path": "src/99/02/z2ui5_cl_pop_demo_output.clas.xml"
+     "name": "Z2UI5_CL_UI5_ICF_HANDLER",
+     "path": "src/03/01/z2ui5_cl_ui5_icf_handler.clas.xml"
     },
     {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_ERROR",
-     "path": "src/99/02/z2ui5_cl_pop_error.clas.xml"
+     "type": "SICF",
+     "name": "Z2UI5          0EC96042F38E7E75CEADD96A5",
+     "path": "src/03/02/z2ui5          0ec96042f38e7e75ceadd96a5.sicf.xml"
     },
     {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_FILE_DL",
-     "path": "src/99/02/z2ui5_cl_pop_file_dl.clas.xml"
+     "type": "SICF",
+     "name": "Z2UI5          CC3E0011031E2F3F4BE478DC5",
+     "path": "src/03/02/z2ui5          cc3e0011031e2f3f4be478dc5.sicf.xml"
     },
     {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_FILE_UL",
-     "path": "src/99/02/z2ui5_cl_pop_file_ul.clas.xml"
+     "type": "VIEW",
+     "name": "Z2UI5.WAPA.VIEW_-MAIN",
+     "path": "src/03/02/z2ui5.wapa.view_-main.view.xml"
     },
     {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_GET_RANGE",
-     "path": "src/99/02/z2ui5_cl_pop_get_range.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_GET_RANGE_M",
-     "path": "src/99/02/z2ui5_cl_pop_get_range_m.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_HTML",
-     "path": "src/99/02/z2ui5_cl_pop_html.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_IMAGE_EDITOR",
-     "path": "src/99/02/z2ui5_cl_pop_image_editor.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_INPUT_VAL",
-     "path": "src/99/02/z2ui5_cl_pop_input_val.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_MESSAGES",
-     "path": "src/99/02/z2ui5_cl_pop_messages.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_PDF",
-     "path": "src/99/02/z2ui5_cl_pop_pdf.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_TABLE",
-     "path": "src/99/02/z2ui5_cl_pop_table.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_TEXTEDIT",
-     "path": "src/99/02/z2ui5_cl_pop_textedit.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_TO_CONFIRM",
-     "path": "src/99/02/z2ui5_cl_pop_to_confirm.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_TO_INFORM",
-     "path": "src/99/02/z2ui5_cl_pop_to_inform.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POP_TO_SELECT",
-     "path": "src/99/02/z2ui5_cl_pop_to_select.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_HTTP_HANDLER",
-     "path": "src/99/z2ui5_cl_http_handler.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_XML_VIEW",
-     "path": "src/99/z2ui5_cl_xml_view.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_XML_VIEW_CC",
-     "path": "src/99/z2ui5_cl_xml_view_cc.clas.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_EXIT",
-     "path": "src/99/z2ui5_if_exit.intf.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_TYPES",
-     "path": "src/99/z2ui5_if_types.intf.xml"
+     "type": "WAPA",
+     "name": "Z2UI5",
+     "path": "src/03/02/z2ui5.wapa.xml"
     }
    ]
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "se16n",
+   "repo": "app-system-cockpit",
    "branch": "main",
    "objects": [
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SE16_APP_01",
-     "path": "src/z2ui5_cl_se16_app_01.clas.xml"
+     "name": "Z2UI5_CL_ASC_AUTH",
+     "path": "src/00/z2ui5_cl_asc_auth.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SE16_APP_02",
-     "path": "src/z2ui5_cl_se16_app_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SE16_CONTEXT",
-     "path": "src/z2ui5_cl_se16_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_SE16_ERROR",
-     "path": "src/z2ui5_cx_se16_error.clas.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "table-maintenance",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TM_001",
-     "path": "src/z2ui5_cl_tm_001.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TM_CONTEXT",
-     "path": "src/z2ui5_cl_tm_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TM_POP",
-     "path": "src/z2ui5_cl_tm_pop.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_TM_ERROR",
-     "path": "src/z2ui5_cx_tm_error.clas.xml"
+     "name": "Z2UI5_CL_ASC_SEL",
+     "path": "src/00/z2ui5_cl_asc_sel.clas.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_TM_001",
-     "path": "src/z2ui5_if_tm_001.intf.xml"
+     "name": "Z2UI5_IF_ASC_AUTH",
+     "path": "src/00/z2ui5_if_asc_auth.intf.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_CLUSTER",
+     "path": "src/01/z2ui5_cl_asc_app_cluster.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_DISPLAY",
+     "path": "src/01/z2ui5_cl_asc_app_display.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_MAINT",
+     "path": "src/01/z2ui5_cl_asc_app_maint.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_SELECT",
+     "path": "src/01/z2ui5_cl_asc_app_select.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_START",
+     "path": "src/01/z2ui5_cl_asc_app_start.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_POP_EDIT",
+     "path": "src/01/z2ui5_cl_asc_pop_edit.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_FILE",
+     "path": "src/02/z2ui5_cl_asc_file.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_FILE_XLSX",
+     "path": "src/02/z2ui5_cl_asc_file_xlsx.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_LOG",
+     "path": "src/03/z2ui5_cl_asc_app_log.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_TOC",
+     "path": "src/04/z2ui5_cl_asc_app_toc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_TOC_DESCR",
+     "path": "src/04/z2ui5_cl_asc_toc_descr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_JOB",
+     "path": "src/05/z2ui5_cl_asc_app_job.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_CHDOC",
+     "path": "src/06/z2ui5_cl_asc_app_chdoc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_NUMRANGE",
+     "path": "src/07/z2ui5_cl_asc_app_numrange.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_LOCK",
+     "path": "src/08/z2ui5_cl_asc_app_lock.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_TRANSFER",
+     "path": "src/09/z2ui5_cl_asc_app_transfer.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_TRANSFER",
+     "path": "src/09/z2ui5_cl_asc_transfer.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_MASS_TR",
+     "path": "src/10/z2ui5_cl_asc_app_mass_tr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_MASS_TR",
+     "path": "src/10/z2ui5_cl_asc_mass_tr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_ASC_APP_BDS",
+     "path": "src/11/z2ui5_cl_asc_app_bds.clas.xml"
     }
    ]
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "sql-console",
+   "repo": "app-sql-console",
    "branch": "main",
    "objects": [
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_APP_01",
-     "path": "src/abap/z2ui5_cl_sql_app_01.clas.xml"
+     "path": "src/01/z2ui5_cl_sql_app_01.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SQL_CONTEXT",
-     "path": "src/abap/z2ui5_cl_sql_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SQL_DB",
-     "path": "src/abap/z2ui5_cl_sql_db.clas.xml"
+     "name": "Z2UI5_CL_SQL_EXPORT",
+     "path": "src/01/z2ui5_cl_sql_export.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_HISTORY_API",
-     "path": "src/abap/z2ui5_cl_sql_history_api.clas.xml"
+     "path": "src/01/z2ui5_cl_sql_history_api.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_QUERY",
-     "path": "src/abap/z2ui5_cl_sql_query.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_SQL_ERROR",
-     "path": "src/abap/z2ui5_cx_sql_error.clas.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_T_33",
-     "path": "src/abap/z2ui5_t_33.tabl.xml",
-     "text": "sql console - history and draft"
+     "path": "src/01/z2ui5_cl_sql_query.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_ASSOC_PROCESSOR",
-     "path": "src/native/z2ui5_cl_sql_assoc_processor.clas.xml"
+     "path": "src/02/z2ui5_cl_sql_assoc_processor.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_NATIVE_CONSOLE",
-     "path": "src/native/z2ui5_cl_sql_native_console.clas.xml"
+     "path": "src/02/z2ui5_cl_sql_native_console.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_SQL_NATIVE_CONSOLE_ST",
-     "path": "src/native/z2ui5_cl_sql_native_console_st.clas.xml"
+     "path": "src/02/z2ui5_cl_sql_native_console_st.clas.xml"
     },
     {
      "type": "INTF",
      "name": "Z2UI5_IF_SQL_ASSOC_PROCESSOR",
-     "path": "src/native/z2ui5_if_sql_assoc_processor.intf.xml"
+     "path": "src/02/z2ui5_if_sql_assoc_processor.intf.xml"
     },
     {
      "type": "TABL",
      "name": "Z2UI5_T_32",
-     "path": "src/native/z2ui5_t_32.tabl.xml",
+     "path": "src/02/z2ui5_t_32.tabl.xml",
      "text": "Native SQL Console History"
     }
    ]
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "table-content-loader",
+   "repo": "app-pdf-forms",
    "branch": "main",
    "objects": [
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_XLSX_API",
-     "path": "src/01/z2ui5_cl_tcl_xlsx_api.clas.xml"
+     "name": "Z2UI5_CL_PDF_EDITOR",
+     "path": "src/z2ui5_cl_pdf_editor.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_00",
-     "path": "src/z2ui5_cl_tcl_app_00.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_01",
-     "path": "src/z2ui5_cl_tcl_app_01.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_02",
-     "path": "src/z2ui5_cl_tcl_app_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_03",
-     "path": "src/z2ui5_cl_tcl_app_03.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_04",
-     "path": "src/z2ui5_cl_tcl_app_04.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_05",
-     "path": "src/z2ui5_cl_tcl_app_05.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_APP_06",
-     "path": "src/z2ui5_cl_tcl_app_06.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_TCL_CONTEXT",
-     "path": "src/z2ui5_cl_tcl_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_TCL_ERROR",
-     "path": "src/z2ui5_cx_tcl_error.clas.xml"
+     "name": "Z2UI5_CL_PDF_SAMPLES",
+     "path": "src/z2ui5_cl_pdf_samples.clas.xml"
     }
    ]
   },
@@ -964,36 +541,6 @@
    "repo": "abap-cloud-gui",
    "branch": "main",
    "objects": [
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_CHANGED",
-     "path": "src/01/z2ui5_cgui_var_changed.dtel.xml"
-    },
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_DATA",
-     "path": "src/01/z2ui5_cgui_var_data.dtel.xml"
-    },
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_NAME",
-     "path": "src/01/z2ui5_cgui_var_name.dtel.xml"
-    },
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_OWNER",
-     "path": "src/01/z2ui5_cgui_var_owner.dtel.xml"
-    },
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_PROTECTED",
-     "path": "src/01/z2ui5_cgui_var_protected.dtel.xml"
-    },
-    {
-     "type": "DTEL",
-     "name": "Z2UI5_CGUI_VAR_SHARED",
-     "path": "src/01/z2ui5_cgui_var_shared.dtel.xml"
-    },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_ALV",
@@ -1021,6 +568,11 @@
     },
     {
      "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_CLASSIC",
+     "path": "src/01/z2ui5_cl_cgui_classic.clas.xml"
+    },
+    {
+     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_COLUMN_TREE",
      "path": "src/01/z2ui5_cl_cgui_column_tree.clas.xml"
     },
@@ -1036,11 +588,6 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_CONTEXT",
-     "path": "src/01/z2ui5_cl_cgui_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_DEMO_OUTPUT",
      "path": "src/01/z2ui5_cl_cgui_demo_output.clas.xml"
     },
@@ -1053,11 +600,6 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_EASY_SPLIT",
      "path": "src/01/z2ui5_cl_cgui_easy_split.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_FILE",
-     "path": "src/01/z2ui5_cl_cgui_file.clas.xml"
     },
     {
      "type": "CLAS",
@@ -1078,11 +620,6 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_LAYOUT",
      "path": "src/01/z2ui5_cl_cgui_layout.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_LAYOUT_DB",
-     "path": "src/01/z2ui5_cl_cgui_layout_db.clas.xml"
     },
     {
      "type": "CLAS",
@@ -1126,11 +663,6 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_RANGE",
-     "path": "src/01/z2ui5_cl_cgui_range.clas.xml"
-    },
-    {
-     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_REPORT",
      "path": "src/01/z2ui5_cl_cgui_report.clas.xml"
     },
@@ -1171,11 +703,6 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SELECT",
-     "path": "src/01/z2ui5_cl_cgui_select.clas.xml"
-    },
-    {
-     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_SELSCREEN",
      "path": "src/01/z2ui5_cl_cgui_selscreen.clas.xml"
     },
@@ -1196,11 +723,6 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_TRANSPORT",
-     "path": "src/01/z2ui5_cl_cgui_transport.clas.xml"
-    },
-    {
-     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_TREE",
      "path": "src/01/z2ui5_cl_cgui_tree.clas.xml"
     },
@@ -1211,18 +733,8 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_VARIANT_DB",
-     "path": "src/01/z2ui5_cl_cgui_variant_db.clas.xml"
-    },
-    {
-     "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_VIEW",
      "path": "src/01/z2ui5_cl_cgui_view.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_CGUI_ERROR",
-     "path": "src/01/z2ui5_cx_cgui_error.clas.xml"
     },
     {
      "type": "CLAS",
@@ -1266,11 +778,6 @@
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_CGUI_LAYOUTS",
-     "path": "src/01/z2ui5_if_cgui_layouts.intf.xml"
-    },
-    {
-     "type": "INTF",
      "name": "Z2UI5_IF_CGUI_LOG",
      "path": "src/01/z2ui5_if_cgui_log.intf.xml"
     },
@@ -1283,78 +790,6 @@
      "type": "INTF",
      "name": "Z2UI5_IF_CGUI_TREE_EVENTS",
      "path": "src/01/z2ui5_if_cgui_tree_events.intf.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_CGUI_VARIANTS",
-     "path": "src/01/z2ui5_if_cgui_variants.intf.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_T_18",
-     "path": "src/01/z2ui5_t_18.tabl.xml",
-     "text": "cloud gui - ALV layouts on the server"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_T_19",
-     "path": "src/01/z2ui5_t_19.tabl.xml",
-     "text": "cloud gui - selection variants on the server"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_01",
-     "path": "src/02/z2ui5_cl_cgui_sample_01.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_02",
-     "path": "src/02/z2ui5_cl_cgui_sample_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_03",
-     "path": "src/02/z2ui5_cl_cgui_sample_03.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_04",
-     "path": "src/02/z2ui5_cl_cgui_sample_04.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_05",
-     "path": "src/02/z2ui5_cl_cgui_sample_05.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_06",
-     "path": "src/02/z2ui5_cl_cgui_sample_06.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_07",
-     "path": "src/02/z2ui5_cl_cgui_sample_07.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_08",
-     "path": "src/02/z2ui5_cl_cgui_sample_08.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_09",
-     "path": "src/02/z2ui5_cl_cgui_sample_09.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_10",
-     "path": "src/02/z2ui5_cl_cgui_sample_10.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CGUI_SAMPLE_11",
-     "path": "src/02/z2ui5_cl_cgui_sample_11.clas.xml"
     },
     {
      "type": "CLAS",
@@ -1525,400 +960,763 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_CGUI_R2C_53",
      "path": "src/03/z2ui5_cl_cgui_r2c_53.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_R2C_54",
+     "path": "src/03/z2ui5_cl_cgui_r2c_54.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_01",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_01.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_02",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_02.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_03",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_03.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_04",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_04.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_05",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_05.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_06",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_06.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_07",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_07.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_08",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_08.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_09",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_09.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_10",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_10.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CGUI_APP_SMP_11",
+     "path": "src/99/z2ui5_cl_cgui_app_smp_11.clas.xml"
     }
    ]
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "range-filter",
+   "repo": "ui-toolkit",
    "branch": "main",
    "objects": [
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_SAMPLE_01",
-     "path": "src/00/z2ui5_cl_sel_sample_01.clas.xml"
+     "name": "Z2UI5_CL_UTK_AJS",
+     "path": "src/00/01/z2ui5_cl_utk_ajs.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_SAMPLE_02",
-     "path": "src/00/z2ui5_cl_sel_sample_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_CONTEXT",
-     "path": "src/01/z2ui5_cl_sel_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_MULTISEL",
-     "path": "src/01/z2ui5_cl_sel_multisel.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_MULTISEL_POP",
-     "path": "src/01/z2ui5_cl_sel_multisel_pop.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_VAR_DB",
-     "path": "src/01/z2ui5_cl_sel_var_db.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_VAR_POP_READ",
-     "path": "src/01/z2ui5_cl_sel_var_pop_read.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_SEL_VAR_POP_SAVE",
-     "path": "src/01/z2ui5_cl_sel_var_pop_save.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_SEL_ERROR",
-     "path": "src/01/z2ui5_cx_sel_error.clas.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_T_13",
-     "path": "src/01/z2ui5_t_13.tabl.xml",
-     "text": "variant headers"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "popups",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_CONTEXT",
-     "path": "src/00/z2ui5_cl_popup_context.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CX_POPUP_ERROR",
-     "path": "src/00/z2ui5_cx_popup_error.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_01",
-     "path": "src/02/z2ui5_cl_popup_sample_01.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_02",
-     "path": "src/02/z2ui5_cl_popup_sample_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_03",
-     "path": "src/02/z2ui5_cl_popup_sample_03.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_04",
-     "path": "src/02/z2ui5_cl_popup_sample_04.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_05",
-     "path": "src/02/z2ui5_cl_popup_sample_05.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_06",
-     "path": "src/02/z2ui5_cl_popup_sample_06.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_07",
-     "path": "src/02/z2ui5_cl_popup_sample_07.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_08",
-     "path": "src/02/z2ui5_cl_popup_sample_08.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_09",
-     "path": "src/02/z2ui5_cl_popup_sample_09.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_10",
-     "path": "src/02/z2ui5_cl_popup_sample_10.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_11",
-     "path": "src/02/z2ui5_cl_popup_sample_11.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_12",
-     "path": "src/02/z2ui5_cl_popup_sample_12.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_13",
-     "path": "src/02/z2ui5_cl_popup_sample_13.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_14",
-     "path": "src/02/z2ui5_cl_popup_sample_14.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_15",
-     "path": "src/02/z2ui5_cl_popup_sample_15.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_16",
-     "path": "src/02/z2ui5_cl_popup_sample_16.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_17",
-     "path": "src/02/z2ui5_cl_popup_sample_17.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_18",
-     "path": "src/02/z2ui5_cl_popup_sample_18.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SAMPLE_19",
-     "path": "src/02/z2ui5_cl_popup_sample_19.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SHLP",
-     "path": "src/03/z2ui5_cl_popup_shlp.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_VALUE_HELP",
-     "path": "src/03/z2ui5_cl_popup_value_help.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_DATA",
-     "path": "src/z2ui5_cl_popup_data.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_DEMO_OUT",
-     "path": "src/z2ui5_cl_popup_demo_out.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_ERROR",
-     "path": "src/z2ui5_cl_popup_error.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_FILE_DL",
-     "path": "src/z2ui5_cl_popup_file_dl.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_FILE_UL",
-     "path": "src/z2ui5_cl_popup_file_ul.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_GET_RANGE",
-     "path": "src/z2ui5_cl_popup_get_range.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_GET_RANGES",
-     "path": "src/z2ui5_cl_popup_get_ranges.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_GET_VALUES",
-     "path": "src/z2ui5_cl_popup_get_values.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_HTML",
-     "path": "src/z2ui5_cl_popup_html.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_IMAGE_EDIT",
-     "path": "src/z2ui5_cl_popup_image_edit.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_INPUT_VAL",
-     "path": "src/z2ui5_cl_popup_input_val.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_JS_LOADER",
-     "path": "src/z2ui5_cl_popup_js_loader.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_MESSAGES",
-     "path": "src/z2ui5_cl_popup_messages.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_PDF",
-     "path": "src/z2ui5_cl_popup_pdf.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_SHOW_TR",
-     "path": "src/z2ui5_cl_popup_show_tr.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TABLE",
-     "path": "src/z2ui5_cl_popup_table.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TEXTEDIT",
-     "path": "src/z2ui5_cl_popup_textedit.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TO_CONFIRM",
-     "path": "src/z2ui5_cl_popup_to_confirm.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TO_DECIDE",
-     "path": "src/z2ui5_cl_popup_to_decide.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TO_INFORM",
-     "path": "src/z2ui5_cl_popup_to_inform.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_POPUP_TO_SELECT",
-     "path": "src/z2ui5_cl_popup_to_select.clas.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "layout-management",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_01",
-     "path": "src/01/z2ui5_cl_layo_sample_01.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_02",
-     "path": "src/01/z2ui5_cl_layo_sample_02.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_03",
-     "path": "src/01/z2ui5_cl_layo_sample_03.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_04",
-     "path": "src/01/z2ui5_cl_layo_sample_04.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_05",
-     "path": "src/01/z2ui5_cl_layo_sample_05.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_SAMPLE_06",
-     "path": "src/01/z2ui5_cl_layo_sample_06.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_AUTH",
-     "path": "src/03/z2ui5_cl_layo_auth.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_MANAGER",
-     "path": "src/03/z2ui5_cl_layo_manager.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_POP",
-     "path": "src/03/z2ui5_cl_layo_pop.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_POP_W_SEL",
-     "path": "src/03/z2ui5_cl_layo_pop_w_sel.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_XML_BUILDER",
-     "path": "src/03/z2ui5_cl_layo_xml_builder.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LAYO_XML_TREE",
-     "path": "src/03/z2ui5_cl_layo_xml_tree.clas.xml"
+     "name": "Z2UI5_CX_UTK_AJS_ERROR",
+     "path": "src/00/01/z2ui5_cx_utk_ajs_error.clas.xml"
     },
     {
      "type": "INTF",
-     "name": "Z2UI5_IF_LAYO_AUTH",
-     "path": "src/03/z2ui5_if_layo_auth.intf.xml"
+     "name": "Z2UI5_IF_UTK_AJS",
+     "path": "src/00/01/z2ui5_if_utk_ajs.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_AJS_FILTER",
+     "path": "src/00/01/z2ui5_if_utk_ajs_filter.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_AJS_MAP",
+     "path": "src/00/01/z2ui5_if_utk_ajs_map.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_AJS_RINIT",
+     "path": "src/00/01/z2ui5_if_utk_ajs_rinit.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_AJS_TYPES",
+     "path": "src/00/01/z2ui5_if_utk_ajs_types.intf.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_AUNIT",
+     "path": "src/00/02/z2ui5_cl_utk_srt_aunit.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_CLASS",
+     "path": "src/00/02/z2ui5_cl_utk_srt_class.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_COMPLEX",
+     "path": "src/00/02/z2ui5_cl_utk_srt_complex.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_DATA",
+     "path": "src/00/02/z2ui5_cl_utk_srt_data.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_ELEM",
+     "path": "src/00/02/z2ui5_cl_utk_srt_elem.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_INTF",
+     "path": "src/00/02/z2ui5_cl_utk_srt_intf.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_OBJECT",
+     "path": "src/00/02/z2ui5_cl_utk_srt_object.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_REF",
+     "path": "src/00/02/z2ui5_cl_utk_srt_ref.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_STRUCT",
+     "path": "src/00/02/z2ui5_cl_utk_srt_struct.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_TABLE",
+     "path": "src/00/02/z2ui5_cl_utk_srt_table.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_SRT_TYPE",
+     "path": "src/00/02/z2ui5_cl_utk_srt_type.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CX_UTK_SRT",
+     "path": "src/00/02/z2ui5_cx_utk_srt.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_UTIL_AI",
+     "path": "src/00/z2ui5_cl_utk_util_ai.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_UTIL_CONTEXT",
+     "path": "src/00/z2ui5_cl_utk_util_context.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_UTIL_DB",
+     "path": "src/00/z2ui5_cl_utk_util_db.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_UTIL_HTTP",
+     "path": "src/00/z2ui5_cl_utk_util_http.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_UTIL_XLSX",
+     "path": "src/00/z2ui5_cl_utk_util_xlsx.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CX_UTK_UTIL_ERROR",
+     "path": "src/00/z2ui5_cx_utk_util_error.clas.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_T_11",
-     "path": "src/03/z2ui5_t_11.tabl.xml",
-     "text": "Table Layout Header"
+     "name": "Z2UI5_UTK4",
+     "path": "src/00/z2ui5_utk4.tabl.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_ATT_GOS",
+     "path": "src/01/z2ui5_cl_utk_pop_att_gos.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_ATTACH",
+     "path": "src/01/z2ui5_cl_utk_pop_attach.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_CALC",
+     "path": "src/01/z2ui5_cl_utk_pop_calc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_CHAT",
+     "path": "src/01/z2ui5_cl_utk_pop_chat.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_CONFIRM",
+     "path": "src/01/z2ui5_cl_utk_pop_confirm.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_DATA",
+     "path": "src/01/z2ui5_cl_utk_pop_data.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_DECIDE",
+     "path": "src/01/z2ui5_cl_utk_pop_decide.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_DEMO_OUT",
+     "path": "src/01/z2ui5_cl_utk_pop_demo_out.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_DTELSRCH",
+     "path": "src/01/z2ui5_cl_utk_pop_dtelsrch.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_ERROR",
+     "path": "src/01/z2ui5_cl_utk_pop_error.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_FILE_DL",
+     "path": "src/01/z2ui5_cl_utk_pop_file_dl.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_FILE_UL",
+     "path": "src/01/z2ui5_cl_utk_pop_file_ul.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_FILTER",
+     "path": "src/01/z2ui5_cl_utk_pop_filter.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_HTML",
+     "path": "src/01/z2ui5_cl_utk_pop_html.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_IMG_EDIT",
+     "path": "src/01/z2ui5_cl_utk_pop_img_edit.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_INFORM",
+     "path": "src/01/z2ui5_cl_utk_pop_inform.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_INPUT",
+     "path": "src/01/z2ui5_cl_utk_pop_input.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_JOB",
+     "path": "src/01/z2ui5_cl_utk_pop_job.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_LOG",
+     "path": "src/01/z2ui5_cl_utk_pop_log.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_MAIL",
+     "path": "src/01/z2ui5_cl_utk_pop_mail.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_MESSAGES",
+     "path": "src/01/z2ui5_cl_utk_pop_messages.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_MONTH",
+     "path": "src/01/z2ui5_cl_utk_pop_month.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_MSG_SRCH",
+     "path": "src/01/z2ui5_cl_utk_pop_msg_srch.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_PDF",
+     "path": "src/01/z2ui5_cl_utk_pop_pdf.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_POPOVER",
+     "path": "src/01/z2ui5_cl_utk_pop_popover.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_PRINT",
+     "path": "src/01/z2ui5_cl_utk_pop_print.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_RANGE",
+     "path": "src/01/z2ui5_cl_utk_pop_range.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_SELECT",
+     "path": "src/01/z2ui5_cl_utk_pop_select.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_SHLP",
+     "path": "src/01/z2ui5_cl_utk_pop_shlp.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_SHOW_TR",
+     "path": "src/01/z2ui5_cl_utk_pop_show_tr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_TABLE",
+     "path": "src/01/z2ui5_cl_utk_pop_table.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_TEXTEDIT",
+     "path": "src/01/z2ui5_cl_utk_pop_textedit.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_VAL_HELP",
+     "path": "src/01/z2ui5_cl_utk_pop_val_help.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_POP_VALUES",
+     "path": "src/01/z2ui5_cl_utk_pop_values.clas.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_POP_CHAT",
+     "path": "src/01/z2ui5_if_utk_pop_chat.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_POP_STORE",
+     "path": "src/01/z2ui5_if_utk_pop_store.intf.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_AUTH",
+     "path": "src/02/z2ui5_cl_utk_layo_auth.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_BUILDER",
+     "path": "src/02/z2ui5_cl_utk_layo_builder.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_DB",
+     "path": "src/02/z2ui5_cl_utk_layo_db.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_MANAGER",
+     "path": "src/02/z2ui5_cl_utk_layo_manager.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_POP",
+     "path": "src/02/z2ui5_cl_utk_layo_pop.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_POP_SEL",
+     "path": "src/02/z2ui5_cl_utk_layo_pop_sel.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_STORE",
+     "path": "src/02/z2ui5_cl_utk_layo_store.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_LAYO_TREE",
+     "path": "src/02/z2ui5_cl_utk_layo_tree.clas.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_LAYO_AUTH",
+     "path": "src/02/z2ui5_if_utk_layo_auth.intf.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_T_12",
-     "path": "src/03/z2ui5_t_12.tabl.xml",
-     "text": "Table Layouts Settings"
+     "name": "Z2UI5_UTK1",
+     "path": "src/02/z2ui5_utk1.tabl.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_XML_S_GENERICTAG",
-     "path": "src/03/z2ui5_xml_s_generictag.tabl.xml"
+     "name": "Z2UI5_UTK_S_BUTTON",
+     "path": "src/02/z2ui5_utk_s_button.tabl.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_XML_S_ICON",
-     "path": "src/03/z2ui5_xml_s_icon.tabl.xml"
+     "name": "Z2UI5_UTK_S_GENERICTAG",
+     "path": "src/02/z2ui5_utk_s_generictag.tabl.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_XML_S_PROGRESSIND",
-     "path": "src/03/z2ui5_xml_s_progressind.tabl.xml"
+     "name": "Z2UI5_UTK_S_ICON",
+     "path": "src/02/z2ui5_utk_s_icon.tabl.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_XML_S_RADIALCHART",
-     "path": "src/03/z2ui5_xml_s_radialchart.tabl.xml"
+     "name": "Z2UI5_UTK_S_INPUT",
+     "path": "src/02/z2ui5_utk_s_input.tabl.xml"
     },
     {
      "type": "TABL",
-     "name": "Z2UI5_XML_S_STATUSIND",
-     "path": "src/03/z2ui5_xml_s_statusind.tabl.xml"
+     "name": "Z2UI5_UTK_S_LAYO_POS",
+     "path": "src/02/z2ui5_utk_s_layo_pos.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_UTK_S_PROGRESSIND",
+     "path": "src/02/z2ui5_utk_s_progressind.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_UTK_S_RADIALCHART",
+     "path": "src/02/z2ui5_utk_s_radialchart.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_UTK_S_STATUSIND",
+     "path": "src/02/z2ui5_utk_s_statusind.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_UTK_S_SWITCH",
+     "path": "src/02/z2ui5_utk_s_switch.tabl.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_DB",
+     "path": "src/03/z2ui5_cl_utk_var_db.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_FILTER",
+     "path": "src/03/z2ui5_cl_utk_var_filter.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_POP_EDIT",
+     "path": "src/03/z2ui5_cl_utk_var_pop_edit.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_POP_KEYS",
+     "path": "src/03/z2ui5_cl_utk_var_pop_keys.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_POP_READ",
+     "path": "src/03/z2ui5_cl_utk_var_pop_read.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_POP_SAVE",
+     "path": "src/03/z2ui5_cl_utk_var_pop_save.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_SEL",
+     "path": "src/03/z2ui5_cl_utk_var_sel.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_VAR_STORE",
+     "path": "src/03/z2ui5_cl_utk_var_store.clas.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_UTK_VAR_SOURCE",
+     "path": "src/03/z2ui5_if_utk_var_source.intf.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_UTK_S_VAR_HEAD",
+     "path": "src/03/z2ui5_utk_s_var_head.tabl.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_00",
+     "path": "src/99/z2ui5_cl_utk_app_smp_00.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_01",
+     "path": "src/99/z2ui5_cl_utk_app_smp_01.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_02",
+     "path": "src/99/z2ui5_cl_utk_app_smp_02.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_03",
+     "path": "src/99/z2ui5_cl_utk_app_smp_03.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_04",
+     "path": "src/99/z2ui5_cl_utk_app_smp_04.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_05",
+     "path": "src/99/z2ui5_cl_utk_app_smp_05.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_06",
+     "path": "src/99/z2ui5_cl_utk_app_smp_06.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_07",
+     "path": "src/99/z2ui5_cl_utk_app_smp_07.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_08",
+     "path": "src/99/z2ui5_cl_utk_app_smp_08.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_09",
+     "path": "src/99/z2ui5_cl_utk_app_smp_09.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_10",
+     "path": "src/99/z2ui5_cl_utk_app_smp_10.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_11",
+     "path": "src/99/z2ui5_cl_utk_app_smp_11.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_12",
+     "path": "src/99/z2ui5_cl_utk_app_smp_12.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_13",
+     "path": "src/99/z2ui5_cl_utk_app_smp_13.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_15",
+     "path": "src/99/z2ui5_cl_utk_app_smp_15.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_16",
+     "path": "src/99/z2ui5_cl_utk_app_smp_16.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_17",
+     "path": "src/99/z2ui5_cl_utk_app_smp_17.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_18",
+     "path": "src/99/z2ui5_cl_utk_app_smp_18.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_20",
+     "path": "src/99/z2ui5_cl_utk_app_smp_20.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_22",
+     "path": "src/99/z2ui5_cl_utk_app_smp_22.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_23",
+     "path": "src/99/z2ui5_cl_utk_app_smp_23.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_24",
+     "path": "src/99/z2ui5_cl_utk_app_smp_24.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_25",
+     "path": "src/99/z2ui5_cl_utk_app_smp_25.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_26",
+     "path": "src/99/z2ui5_cl_utk_app_smp_26.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_27",
+     "path": "src/99/z2ui5_cl_utk_app_smp_27.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_28",
+     "path": "src/99/z2ui5_cl_utk_app_smp_28.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_29",
+     "path": "src/99/z2ui5_cl_utk_app_smp_29.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_30",
+     "path": "src/99/z2ui5_cl_utk_app_smp_30.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_31",
+     "path": "src/99/z2ui5_cl_utk_app_smp_31.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_32",
+     "path": "src/99/z2ui5_cl_utk_app_smp_32.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_33",
+     "path": "src/99/z2ui5_cl_utk_app_smp_33.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_34",
+     "path": "src/99/z2ui5_cl_utk_app_smp_34.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_35",
+     "path": "src/99/z2ui5_cl_utk_app_smp_35.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_36",
+     "path": "src/99/z2ui5_cl_utk_app_smp_36.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_37",
+     "path": "src/99/z2ui5_cl_utk_app_smp_37.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_41",
+     "path": "src/99/z2ui5_cl_utk_app_smp_41.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_42",
+     "path": "src/99/z2ui5_cl_utk_app_smp_42.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_43",
+     "path": "src/99/z2ui5_cl_utk_app_smp_43.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_44",
+     "path": "src/99/z2ui5_cl_utk_app_smp_44.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_45",
+     "path": "src/99/z2ui5_cl_utk_app_smp_45.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_46",
+     "path": "src/99/z2ui5_cl_utk_app_smp_46.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_47",
+     "path": "src/99/z2ui5_cl_utk_app_smp_47.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_48",
+     "path": "src/99/z2ui5_cl_utk_app_smp_48.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_51",
+     "path": "src/99/z2ui5_cl_utk_app_smp_51.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_52",
+     "path": "src/99/z2ui5_cl_utk_app_smp_52.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_53",
+     "path": "src/99/z2ui5_cl_utk_app_smp_53.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_UTK_APP_SMP_54",
+     "path": "src/99/z2ui5_cl_utk_app_smp_54.clas.xml"
     }
    ]
   },
@@ -1986,6 +1784,11 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_RAP_OVERVIEW_PAGE",
      "path": "src/z2ui5_cl_rap_overview_page.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_RAP_PLATFORM",
+     "path": "src/z2ui5_cl_rap_platform.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2126,19 +1929,364 @@
      "path": "src/00/z2ui5_cl_cci_sample_12.clas.xml"
     },
     {
-     "type": "SICF",
-     "name": "Z2UI5_CCI      001108D002800838E37BDE4C3",
-     "path": "src/01/z2ui5_cci      001108d002800838e37bde4c3.sicf.xml"
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_13",
+     "path": "src/00/z2ui5_cl_cci_sample_13.clas.xml"
     },
     {
-     "type": "SICF",
-     "name": "Z2UI5_CCI      E9D59E6D81BECBC8DFD57AEB7",
-     "path": "src/01/z2ui5_cci      e9d59e6d81becbc8dfd57aeb7.sicf.xml"
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_14",
+     "path": "src/00/z2ui5_cl_cci_sample_14.clas.xml"
     },
     {
-     "type": "WAPA",
-     "name": "Z2UI5_CCI",
-     "path": "src/01/z2ui5_cci.wapa.xml"
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_15",
+     "path": "src/00/z2ui5_cl_cci_sample_15.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_16",
+     "path": "src/00/z2ui5_cl_cci_sample_16.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_17",
+     "path": "src/00/z2ui5_cl_cci_sample_17.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_18",
+     "path": "src/00/z2ui5_cl_cci_sample_18.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_19",
+     "path": "src/00/z2ui5_cl_cci_sample_19.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_20",
+     "path": "src/00/z2ui5_cl_cci_sample_20.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_21",
+     "path": "src/00/z2ui5_cl_cci_sample_21.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_22",
+     "path": "src/00/z2ui5_cl_cci_sample_22.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_23",
+     "path": "src/00/z2ui5_cl_cci_sample_23.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SAMPLE_24",
+     "path": "src/00/z2ui5_cl_cci_sample_24.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_BUNDLE",
+     "path": "src/01/z2ui5_cl_cci_bundle.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_BUNDLE_CC",
+     "path": "src/01/z2ui5_cl_cci_bundle_cc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_ANIMATE",
+     "path": "src/01/z2ui5_cl_cci_lib_animate.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_BWIP",
+     "path": "src/01/z2ui5_cl_cci_lib_bwip.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_BWIP_2",
+     "path": "src/01/z2ui5_cl_cci_lib_bwip_2.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHART",
+     "path": "src/01/z2ui5_cl_cci_lib_chart.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTAC",
+     "path": "src/01/z2ui5_cl_cci_lib_chartac.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTAN",
+     "path": "src/01/z2ui5_cl_cci_lib_chartan.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTDF",
+     "path": "src/01/z2ui5_cl_cci_lib_chartdf.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTDL",
+     "path": "src/01/z2ui5_cl_cci_lib_chartdl.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTVN",
+     "path": "src/01/z2ui5_cl_cci_lib_chartvn.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_CHARTWC",
+     "path": "src/01/z2ui5_cl_cci_lib_chartwc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_DRIVER",
+     "path": "src/01/z2ui5_cl_cci_lib_driver.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_DRIVERCS",
+     "path": "src/01/z2ui5_cl_cci_lib_drivercs.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_FA",
+     "path": "src/01/z2ui5_cl_cci_lib_fa.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_GAUGES",
+     "path": "src/01/z2ui5_cl_cci_lib_gauges.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_GRID",
+     "path": "src/01/z2ui5_cl_cci_lib_grid.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_GRIDCSS",
+     "path": "src/01/z2ui5_cl_cci_lib_gridcss.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_MARKED",
+     "path": "src/01/z2ui5_cl_cci_lib_marked.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_10",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_10.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_2",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_2.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_3",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_3.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_4",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_4.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_5",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_5.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_6",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_6.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_7",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_7.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_8",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_8.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PDFME_9",
+     "path": "src/01/z2ui5_cl_cci_lib_pdfme_9.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_PURIFY",
+     "path": "src/01/z2ui5_cl_cci_lib_purify.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_CKB",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ckb.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_CS",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_cs.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_DA",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_da.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_DE",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_de.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_ES",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_es.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_FA",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_fa.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_FR",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_fr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_HE",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_he.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_HU",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_hu.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_IT",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_it.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_JA",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ja.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_KM",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_km.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_KO",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ko.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_LV",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_lv.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_NL",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_nl.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_PL",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_pl.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_PT_BR",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_pt_br.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_RO",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ro.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_RU",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ru.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_SE",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_se.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_TR",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_tr.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_UK",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_uk.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_UR",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_ur.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SL_ZH_CN",
+     "path": "src/01/z2ui5_cl_cci_lib_sl_zh_cn.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SUN",
+     "path": "src/01/z2ui5_cl_cci_lib_sun.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SUN_2",
+     "path": "src/01/z2ui5_cl_cci_lib_sun_2.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_SUNCSS",
+     "path": "src/01/z2ui5_cl_cci_lib_suncss.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_ZXING",
+     "path": "src/01/z2ui5_cl_cci_lib_zxing.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_ZXINGW",
+     "path": "src/01/z2ui5_cl_cci_lib_zxingw.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_LIB_ZXINGW_2",
+     "path": "src/01/z2ui5_cl_cci_lib_zxingw_2.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2157,13 +2305,18 @@
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CCI_BARCODE_SCANNER",
-     "path": "src/z2ui5_cl_cci_barcode_scanner.clas.xml"
+     "name": "Z2UI5_CL_CCI_BARCODE_SCAN",
+     "path": "src/z2ui5_cl_cci_barcode_scan.clas.xml"
     },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_CCI_CHARTJS",
      "path": "src/z2ui5_cl_cci_chartjs.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_CLOCK",
+     "path": "src/z2ui5_cl_cci_clock.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2177,8 +2330,33 @@
     },
     {
      "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_FLOOR_PLAN",
+     "path": "src/z2ui5_cl_cci_floor_plan.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_FLOOR_ROUTE",
+     "path": "src/z2ui5_cl_cci_floor_route.clas.xml"
+    },
+    {
+     "type": "CLAS",
      "name": "Z2UI5_CL_CCI_FONT_AWESOME",
      "path": "src/z2ui5_cl_cci_font_awesome.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_GAUGE",
+     "path": "src/z2ui5_cl_cci_gauge.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_GRIDSTACK",
+     "path": "src/z2ui5_cl_cci_gridstack.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_HEATMAP",
+     "path": "src/z2ui5_cl_cci_heatmap.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2187,18 +2365,43 @@
     },
     {
      "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_KEY_PRESS",
+     "path": "src/z2ui5_cl_cci_key_press.clas.xml"
+    },
+    {
+     "type": "CLAS",
      "name": "Z2UI5_CL_CCI_MARKDOWN",
      "path": "src/z2ui5_cl_cci_markdown.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CCI_RICH_TEXT_EDITOR",
-     "path": "src/z2ui5_cl_cci_rich_text_editor.clas.xml"
+     "name": "Z2UI5_CL_CCI_NET_STATUS",
+     "path": "src/z2ui5_cl_cci_net_status.clas.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CCI_SIGNATURE_PAD",
-     "path": "src/z2ui5_cl_cci_signature_pad.clas.xml"
+     "name": "Z2UI5_CL_CCI_PDF_DESIGNER",
+     "path": "src/z2ui5_cl_cci_pdf_designer.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_RICH_TEXT",
+     "path": "src/z2ui5_cl_cci_rich_text.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SCAN_INPUT",
+     "path": "src/z2ui5_cl_cci_scan_input.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SIGNATURE",
+     "path": "src/z2ui5_cl_cci_signature.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCI_SPEECH",
+     "path": "src/z2ui5_cl_cci_speech.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2209,174 +2412,11 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_CCI_VALIDATOR",
      "path": "src/z2ui5_cl_cci_validator.clas.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "custom-controls-customer",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_CCC_SAMPLE_00",
-     "path": "src/00/z2ui5_cl_ccc_sample_00.clas.xml"
-    },
-    {
-     "type": "SICF",
-     "name": "Z2UI5_CCC      4E1B211B6BFB61040291EEB86",
-     "path": "src/01/z2ui5_ccc      4e1b211b6bfb61040291eeb86.sicf.xml"
-    },
-    {
-     "type": "SICF",
-     "name": "Z2UI5_CCC      8D302F135405E74F3CCD28274",
-     "path": "src/01/z2ui5_ccc      8d302f135405e74f3ccd28274.sicf.xml"
-    },
-    {
-     "type": "WAPA",
-     "name": "Z2UI5_CCC",
-     "path": "src/01/z2ui5_ccc.wapa.xml"
     },
     {
      "type": "CLAS",
-     "name": "Z2UI5_CL_CCC",
-     "path": "src/z2ui5_cl_ccc.clas.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "rfc-connector",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_RFC_CONNECTOR_HANDLER",
-     "path": "src/01/z2ui5_cl_rfc_connector_handler.clas.xml"
-    },
-    {
-     "type": "SICF",
-     "name": "Z2UI5_RFC      8F398733D64F0CFDC20F68254",
-     "path": "src/01/z2ui5_rfc      8f398733d64f0cfdc20f68254.sicf.xml"
-    },
-    {
-     "type": "FUGR",
-     "name": "Z2UI5_FG_RFC_CONNECTOR",
-     "path": "src/02/z2ui5_fg_rfc_connector.fugr.xml"
-    },
-    {
-     "type": "SUSH",
-     "name": "Z2UI5_FM_RFC_CONECTOR         RF",
-     "path": "src/02/z2ui5_fm_rfc_conector         rf.sush.xml"
-    },
-    {
-     "type": "SUSH",
-     "name": "Z2UI5_FM_RFC_CONNECTOR        RF",
-     "path": "src/02/z2ui5_fm_rfc_connector        rf.sush.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_S_RFC_CONFIG",
-     "path": "src/z2ui5_s_rfc_config.tabl.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_S_RFC_REQ",
-     "path": "src/z2ui5_s_rfc_req.tabl.xml"
-    },
-    {
-     "type": "TABL",
-     "name": "Z2UI5_S_RFC_RES",
-     "path": "src/z2ui5_s_rfc_res.tabl.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "http-connector",
-   "branch": "standard",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_HTTP_CON_HANDLER",
-     "path": "src/01/z2ui5_cl_http_con_handler.clas.xml"
-    },
-    {
-     "type": "SICF",
-     "name": "Z2UI5_HTTP     3D24FB6DBAC5514D216DC25FB",
-     "path": "src/01/z2ui5_http     3d24fb6dbac5514d216dc25fb.sicf.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_HTTP_CON_SERVER",
-     "path": "src/02/z2ui5_cl_http_con_server.clas.xml"
-    },
-    {
-     "type": "SICF",
-     "name": "Z2UI5_HTTP_SRV 8FF0DAC3706EB2CF5397C4DAA",
-     "path": "src/02/z2ui5_http_srv 8ff0dac3706eb2cf5397c4daa.sicf.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "launchpad-kpi",
-   "branch": "standard",
-   "objects": [
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LP_KPI_DPC",
-     "path": "src/1/z2ui5_cl_lp_kpi_dpc.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LP_KPI_DPC_EXT",
-     "path": "src/1/z2ui5_cl_lp_kpi_dpc_ext.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LP_KPI_MPC",
-     "path": "src/1/z2ui5_cl_lp_kpi_mpc.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LP_KPI_MPC_EXT",
-     "path": "src/1/z2ui5_cl_lp_kpi_mpc_ext.clas.xml"
-    },
-    {
-     "type": "IWPR",
-     "name": "Z2UI5_PROXY_KPI",
-     "path": "src/1/z2ui5_proxy_kpi.iwpr.xml"
-    },
-    {
-     "type": "IWMO",
-     "name": "Z2UI5_PROXY_KPI_MDL             0001",
-     "path": "src/1/z2ui5_proxy_kpi_mdl             0001.iwmo.xml"
-    },
-    {
-     "type": "IWOM",
-     "name": "Z2UI5_PROXY_KPI_MDL_0001_BE",
-     "path": "src/1/z2ui5_proxy_kpi_mdl_0001_be.iwom.xml"
-    },
-    {
-     "type": "IWSV",
-     "name": "Z2UI5_PROXY_KPI_SRV                0001",
-     "path": "src/1/z2ui5_proxy_kpi_srv                0001.iwsv.xml"
-    },
-    {
-     "type": "IWSG",
-     "name": "Z2UI5_PROXY_KPI_SRV_0001",
-     "path": "src/1/z2ui5_proxy_kpi_srv_0001.iwsg.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "Z2UI5_CL_LP_KPI_HELLO_WORLD",
-     "path": "src/z2ui5_cl_lp_kpi_hello_world.clas.xml"
-    },
-    {
-     "type": "INTF",
-     "name": "Z2UI5_IF_LP_KPI",
-     "path": "src/z2ui5_if_lp_kpi.intf.xml"
+     "name": "Z2UI5_CL_CCI_WAKE_LOCK",
+     "path": "src/z2ui5_cl_cci_wake_lock.clas.xml"
     }
    ]
   },
@@ -2409,9 +2449,239 @@
   },
   {
    "org": "abap2UI5-addons",
+   "repo": "embed-teams",
+   "branch": "main",
+   "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_TM_DEMO",
+     "path": "src/01/z2ui5_cl_tm_demo.clas.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_TM       68232B88F54249B6EA803A651",
+     "path": "src/02/z2ui5_tm       68232b88f54249b6ea803a651.sicf.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_TM       708B7EBFB0F0228641A8EDBE8",
+     "path": "src/02/z2ui5_tm       708b7ebfb0f0228641a8edbe8.sicf.xml"
+    },
+    {
+     "type": "WAPA",
+     "name": "Z2UI5_TM",
+     "path": "src/02/z2ui5_tm.wapa.xml"
+    }
+   ]
+  },
+  {
+   "org": "abap2UI5-addons",
+   "repo": "connector-rfc",
+   "branch": "main",
+   "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_RFC_CONNECTOR_HANDLER",
+     "path": "src/01/z2ui5_cl_rfc_connector_handler.clas.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_RFC      8F398733D64F0CFDC20F68254",
+     "path": "src/01/z2ui5_rfc      8f398733d64f0cfdc20f68254.sicf.xml"
+    },
+    {
+     "type": "FUGR",
+     "name": "Z2UI5_FG_RFC_CONNECTOR",
+     "path": "src/02/z2ui5_fg_rfc_connector.fugr.xml"
+    },
+    {
+     "type": "SUSH",
+     "name": "Z2UI5_FM_RFC_CONNECTOR        RF",
+     "path": "src/02/z2ui5_fm_rfc_connector        rf.sush.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_S_RFC_CONFIG",
+     "path": "src/z2ui5_s_rfc_config.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_S_RFC_REQ",
+     "path": "src/z2ui5_s_rfc_req.tabl.xml"
+    },
+    {
+     "type": "TABL",
+     "name": "Z2UI5_S_RFC_RES",
+     "path": "src/z2ui5_s_rfc_res.tabl.xml"
+    }
+   ]
+  },
+  {
+   "org": "abap2UI5-addons",
+   "repo": "connector-http",
+   "branch": "standard",
+   "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_HTTP_CON_HANDLER",
+     "path": "src/01/z2ui5_cl_http_con_handler.clas.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_HTTP     3D24FB6DBAC5514D216DC25FB",
+     "path": "src/01/z2ui5_http     3d24fb6dbac5514d216dc25fb.sicf.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_HTTP_CON_SERVER",
+     "path": "src/02/z2ui5_cl_http_con_server.clas.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_HTTP_SRV 8FF0DAC3706EB2CF5397C4DAA",
+     "path": "src/02/z2ui5_http_srv 8ff0dac3706eb2cf5397c4daa.sicf.xml"
+    }
+   ]
+  },
+  {
+   "org": "abap2UI5-addons",
+   "repo": "connector-launchpad-kpi",
+   "branch": "standard",
+   "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_LP_KPI_DPC",
+     "path": "src/01/z2ui5_cl_lp_kpi_dpc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_LP_KPI_DPC_EXT",
+     "path": "src/01/z2ui5_cl_lp_kpi_dpc_ext.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_LP_KPI_MPC",
+     "path": "src/01/z2ui5_cl_lp_kpi_mpc.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_LP_KPI_MPC_EXT",
+     "path": "src/01/z2ui5_cl_lp_kpi_mpc_ext.clas.xml"
+    },
+    {
+     "type": "IWPR",
+     "name": "Z2UI5_PROXY_KPI",
+     "path": "src/01/z2ui5_proxy_kpi.iwpr.xml"
+    },
+    {
+     "type": "IWMO",
+     "name": "Z2UI5_PROXY_KPI_MDL             0001",
+     "path": "src/01/z2ui5_proxy_kpi_mdl             0001.iwmo.xml"
+    },
+    {
+     "type": "IWOM",
+     "name": "Z2UI5_PROXY_KPI_MDL_0001_BE",
+     "path": "src/01/z2ui5_proxy_kpi_mdl_0001_be.iwom.xml"
+    },
+    {
+     "type": "IWSV",
+     "name": "Z2UI5_PROXY_KPI_SRV                0001",
+     "path": "src/01/z2ui5_proxy_kpi_srv                0001.iwsv.xml"
+    },
+    {
+     "type": "IWSG",
+     "name": "Z2UI5_PROXY_KPI_SRV_0001",
+     "path": "src/01/z2ui5_proxy_kpi_srv_0001.iwsg.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_LP_KPI_HELLO_WORLD",
+     "path": "src/z2ui5_cl_lp_kpi_hello_world.clas.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_LP_KPI",
+     "path": "src/z2ui5_if_lp_kpi.intf.xml"
+    }
+   ]
+  },
+  {
+   "org": "abap2UI5-addons",
+   "repo": "custom-controls-customer",
+   "branch": "main",
+   "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCC_SAMPLE_00",
+     "path": "src/00/z2ui5_cl_ccc_sample_00.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCC_SAMPLE_01",
+     "path": "src/00/z2ui5_cl_ccc_sample_01.clas.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_CCC      4E1B211B6BFB61040291EEB86",
+     "path": "src/01/z2ui5_ccc      4e1b211b6bfb61040291eeb86.sicf.xml"
+    },
+    {
+     "type": "SICF",
+     "name": "Z2UI5_CCC      8D302F135405E74F3CCD28274",
+     "path": "src/01/z2ui5_ccc      8d302f135405e74f3ccd28274.sicf.xml"
+    },
+    {
+     "type": "WAPA",
+     "name": "Z2UI5_CCC",
+     "path": "src/01/z2ui5_ccc.wapa.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_CCC",
+     "path": "src/z2ui5_cl_ccc.clas.xml"
+    }
+   ]
+  },
+  {
+   "org": "abap2UI5-addons",
    "repo": "abap-agent-runtime",
    "branch": "main",
    "objects": [
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_AGENT_AJS",
+     "path": "src/00/z2ui5_cl_agent_ajs.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CX_AGENT_AJS_ERROR",
+     "path": "src/00/z2ui5_cx_agent_ajs_error.clas.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_AGENT_AJS",
+     "path": "src/00/z2ui5_if_agent_ajs.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_AGENT_AJS_FILTER",
+     "path": "src/00/z2ui5_if_agent_ajs_filter.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_AGENT_AJS_MAP",
+     "path": "src/00/z2ui5_if_agent_ajs_map.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_AGENT_AJS_RINIT",
+     "path": "src/00/z2ui5_if_agent_ajs_rinit.intf.xml"
+    },
+    {
+     "type": "INTF",
+     "name": "Z2UI5_IF_AGENT_AJS_TYPES",
+     "path": "src/00/z2ui5_if_agent_ajs_types.intf.xml"
+    },
     {
      "type": "CLAS",
      "name": "Z2UI5_CL_AGENT_ASSIST",
@@ -2446,6 +2716,11 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_AGENT_LLM_DOUBLE",
      "path": "src/01/z2ui5_cl_agent_llm_double.clas.xml"
+    },
+    {
+     "type": "CLAS",
+     "name": "Z2UI5_CL_AGENT_LLM_OPENAI",
+     "path": "src/01/z2ui5_cl_agent_llm_openai.clas.xml"
     },
     {
      "type": "CLAS",
@@ -2668,7 +2943,7 @@
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "admin-cockpit",
+   "repo": "app-admin-cockpit",
    "branch": "main",
    "objects": [
     {
@@ -2804,63 +3079,6 @@
      "type": "CLAS",
      "name": "Z2UI5_CL_COCKPIT_MONITOR",
      "path": "src/02/z2ui5_cl_cockpit_monitor.clas.xml"
-    }
-   ]
-  },
-  {
-   "org": "abap2UI5-addons",
-   "repo": "fork-abapToC",
-   "branch": "main",
-   "objects": [
-    {
-     "type": "FUGR",
-     "name": "ZABAP_TOC",
-     "path": "src/zabap_toc.fugr.xml"
-    },
-    {
-     "type": "FUGR",
-     "name": "ZABAP_TOC_DESCRIPTION",
-     "path": "src/zabap_toc_description.fugr.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCL_ZABAP_TOC",
-     "path": "src/zcl_zabap_toc.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCL_ZABAP_TOC_DESCRIPTION",
-     "path": "src/zcl_zabap_toc_description.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCL_ZABAP_TOC_REPORT",
-     "path": "src/zcl_zabap_toc_report.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCL_ZABAP_TOC_UI5",
-     "path": "src/zcl_zabap_toc_ui5.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCX_ZABAP_EXCEPTION",
-     "path": "src/zcx_zabap_exception.clas.xml"
-    },
-    {
-     "type": "CLAS",
-     "name": "ZCX_ZABAP_USER_CANCEL",
-     "path": "src/zcx_zabap_user_cancel.clas.xml"
-    },
-    {
-     "type": "PROG",
-     "name": "ZTOC",
-     "path": "src/ztoc.prog.xml"
-    },
-    {
-     "type": "TRAN",
-     "name": "ZTOC",
-     "path": "src/ztoc.tran.xml"
     }
    ]
   },

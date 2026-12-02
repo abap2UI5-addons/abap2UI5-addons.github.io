@@ -52,7 +52,7 @@ test("the overview is the greeting and a tile per addon", () => {
   for (const r of pages) assert.match(home, new RegExp(`<a class="tile inside" href="/${r}/">`), `a tile for ${r}, in the same tab`);
   assert.doesNotMatch(home, /<a class="tile[^"]*"[^>]*target="_blank"/, "no tile leaves in a new tab");
   assert.ok((home.match(/class="badge beta"/g) || []).length >= 3, "the beta addons say so");
-  assert.ok((home.match(/class="badge cloud"/g) || []).length >= 8, "the ABAP Cloud addons say so");
+  assert.ok((home.match(/class="badge cloud"/g) || []).length >= 6, "the ABAP Cloud addons say so");
   for (const [r, site] of own) {
     // the site of its own leaves this site: the arrow out, rel="external", same tab
     assert.match(home, new RegExp(`<a class="tile" href="${site.replace(/[./]/g, "\\$&")}" rel="external">`), `${r} leads to its own site, marked as leaving`);
@@ -118,7 +118,7 @@ test("the namespaces page lists every repository and no object is in two of them
   noScript(html, "namespaces");
   localOnly(html, "namespaces");
   const data = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "..", "src", "data", "objects.json"), "utf8"));
-  assert.ok(data.repos.length >= 20, `${data.repos.length} repositories`);
+  assert.ok(data.repos.length >= 15, `${data.repos.length} repositories`);
   for (const r of data.repos) assert.match(html, new RegExp(`<summary>${r.repo} `), `${r.repo} is listed`);
   // the same object in two repositories: installed together, the second
   // overwrites the first
@@ -140,6 +140,10 @@ test("the old addresses of renamed addons land on the 404 page, which forwards t
   assert.equal(movedTo("/office-addin/guide/install"), "/embed-excel/guide/install");
   assert.equal(movedTo("/embed-control"), "/embed-ui5-control/");
   assert.equal(movedTo("/embed-controls/"), null, "a path that only starts like one");
+  // renamed, and merged into another addon: the rest of the path goes along
+  assert.equal(movedTo("/http-connector/guide"), "/connector-http/guide");
+  assert.equal(movedTo("/popups/"), "/ui-toolkit/");
+  assert.equal(movedTo("/se16n"), "/app-system-cockpit/");
 });
 
 // What an agent that builds an app reads: addons.json (a program) and
@@ -178,8 +182,8 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
     });
   }
   // the case the fields were made for
-  assert.deepEqual(fact("popups").dependsOn, ["abap2UI5-addons/layout-management"]);
-  assert.ok(fact("popups").entryPoints.includes("z2ui5_cl_popup_to_confirm"));
+  assert.deepEqual(fact("app-system-cockpit").dependsOn, ["abap2UI5-addons/ui-toolkit"]);
+  assert.ok(fact("ui-toolkit").entryPoints.includes("z2ui5_cl_utk_pop_confirm"));
 });
 
 test("addons.json: every addon once, in catalogue order, with the facts of its file", () => {
@@ -238,7 +242,7 @@ test("llms.txt: the convention, every addon with what to call and what to instal
     assert.match(mine[0], new RegExp(`Repository: https://github\\.com/abap2UI5(-addons)?/${r}$`), `${r}: its repository`);
   }
   const blocks = order.filter((r) => new RegExp(`id: "building-blocks"[\\s\\S]*?repo: "${r}"[\\s\\S]*?id: "embed"`).test(catalog));
-  assert.ok(blocks.length >= 5, "the building blocks of the catalogue");
+  assert.ok(blocks.length >= 4, "the building blocks of the catalogue");
   const at = (r) => listed[order.indexOf(r)];
   for (const r of order) if (!blocks.includes(r)) assert.ok(at(r) > Math.max(...blocks.map(at)), `${r} comes after the building blocks`);
   for (const part of [blocks, order.filter((r) => !blocks.includes(r))]) assert.deepEqual([...part].sort((a, b) => at(a) - at(b)), part, "catalogue order");

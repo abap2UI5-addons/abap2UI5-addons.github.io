@@ -1,0 +1,55 @@
+{
+  "repo": "app-system-cockpit",
+  "title": "System Cockpit",
+  "tagline": "SAP GUI admin tools in the browser - tables, table transfer, mass transport, application log, transports of copies, jobs, change documents, number ranges, locks and business documents.",
+  "summary": "The system cockpit brings admin tools of SAP GUI into the browser, each an app of its own that can be started alone or embedded into an app of yours: display and maintain tables, the application log, transports of copies, background jobs, change documents, number ranges, lock entries and business documents (OAOR). An authorization hook decides who may use which tool; the start page shows only the tools that work on the system. For tables: choose a table and select its rows with select-options and saved selection variants, then display them (the classic SE16) or maintain them (the classic SM30): the maintenance lets you add, edit, copy and delete entries, with value helps from check tables, fixed values and search helps, and records the changes on a transport request. Both apps export the rows as XLSX, CSV or JSON; the maintenance imports such a file. The table transfer moves whole tables between systems: it exports the tables you name into one package and imports a package into the logon client, per table as insert, update or replacement. It reads the table's structure at runtime, so nothing has to be generated per table. It is for developers and admins who maintain customizing and Z tables, on ABAP Cloud as well as on Standard ABAP, including systems without SM30.",
+  "useWhen": "Install it when users need the admin tools of SAP GUI in the browser - display and maintain any table (SE16, SM30), table transfer, application log, transports of copies, jobs, change documents, number ranges and locks - instead of writing such an app; opened, not called.",
+  "entryPoints": [],
+  "dependsOn": [
+    "abap2UI5-addons/ui-toolkit"
+  ],
+  "features": [
+    "A start page with a tile per tool - only the tools that run on the system and that the user may use",
+    "Application log (SLG1) with the messages of a log, or the messages of all logs condensed with their count, on ABAP Cloud too",
+    "Transports of copies: create, release and import with one click (a port of abapToC)",
+    "Background jobs (SM37) with their job logs, change documents, number ranges (SNRO), lock entries (SM12) and business documents (OAOR)",
+    "An authorization hook, z2ui5_if_asc_auth, with defaults by transaction",
+    "Generic maintenance screen built from the table structure at runtime",
+    "Edit entries in a popup with value help from check tables, fixed values and search helps",
+    "Add, copy and delete entries, multi-edit mode for several rows",
+    "Record changes on a transport request",
+    "Select-options, selection variants and column layouts from ui-toolkit",
+    "Export as XLSX, CSV or JSON; import into the maintenance",
+    "Table transfer: any number of tables as one package into another system - with a test run, a backup and a typed confirmation",
+    "Mass transport: all entries of the tables of a selection (/ABC/TAB*) on one transport request, after a test run",
+    "Several tables on one page: the view cluster z2ui5_cl_asc_app_cluster, one transport for all",
+    "Embeddable into an app of your own through the public attributes of z2ui5_cl_asc_app_maint"
+  ],
+  "requirements": [
+    "abap2UI5",
+    "Standard ABAP on SAP NetWeaver AS ABAP 7.50 or higher (branch main); 7.02 - 7.40: the branch 702, with abap2UI5 and ui-toolkit from their 702 branches",
+    "ABAP Cloud: yes - the tables, the table transfer, the application log and the change documents; the mass transport, transports of copies, jobs, number ranges, locks and business documents need Standard ABAP",
+    "abap2UI5-addons/ui-toolkit (select-options, layouts, value help, search help and transport request popup)"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/app-system-cockpit",
+    "notes": [
+      "Install with abapGit in this order: abap2UI5, abap2UI5-addons/ui-toolkit, then this repository (branch main)",
+      "Start the start page with ?app_start=z2ui5_cl_asc_app_start - a tile per tool; or the maintenance directly with ?app_start=z2ui5_cl_asc_app_maint&table=<TABLE_NAME> (without the parameter it opens the selection first)",
+      "For several tables on one page start the view cluster: ?app_start=z2ui5_cl_asc_app_cluster&tables=<TABLE_1>,<TABLE_2>&title=<TITLE>",
+      "Every tool asks the authorization hook z2ui5_if_asc_auth; the default checks the start authorization of the matching transaction - implement the interface for the checks your system needs"
+    ]
+  },
+  "usage": "?app_start=z2ui5_cl_asc_app_start",
+  "links": [
+    {
+      "text": "abap2UI5-addons/ui-toolkit",
+      "href": "https://github.com/abap2UI5-addons/ui-toolkit"
+    }
+  ],
+  "screenshot": "",
+  "status": "unknown",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}

@@ -1,0 +1,83 @@
+{
+  "repo": "ui-toolkit",
+  "title": "ui-toolkit",
+  "tagline": "Popups, layouts and select-options for abap2UI5 apps.",
+  "summary": "ui-toolkit is the set of building blocks most abap2UI5 apps need. The popups (z2ui5_cl_utk_pop_*) confirm, choose, ask for input, upload and download files, show tables, texts, PDFs and messages, and offer value help, search help and the transport request - each reads back through check_confirmed( ), value( ) and value_string( ). The layouts (z2ui5_cl_utk_layo_*) render an internal table or a structure as a table or a simple form whose columns the user arranges and saves as a variant. The select-options (z2ui5_cl_utk_var_filter) build one select-option per field of a table or your data and save the selection as a variant. ui-toolkit is the successor of layout-management, popups and range-filter: every object has a name of its own, so it installs next to them.",
+  "useWhen": "Use before hand-building a confirm, inform, select, decide, input, file upload or download, table, message, range, value help, search help, PDF or HTML dialog, a table or form whose layout the user saves as a variant, or select-options with selection variants: each is a finished class, a popup is called with client->nav_app_call( <class>=>factory( ... ) ) and read back through check_confirmed( ), value( ) and value_string( ).",
+  "entryPoints": [
+    "z2ui5_cl_utk_layo_builder",
+    "z2ui5_cl_utk_layo_manager",
+    "z2ui5_cl_utk_layo_pop",
+    "z2ui5_cl_utk_layo_pop_sel",
+    "z2ui5_cl_utk_layo_tree",
+    "z2ui5_cl_utk_pop_attach",
+    "z2ui5_cl_utk_pop_calc",
+    "z2ui5_cl_utk_pop_chat",
+    "z2ui5_cl_utk_pop_confirm",
+    "z2ui5_cl_utk_pop_data",
+    "z2ui5_cl_utk_pop_decide",
+    "z2ui5_cl_utk_pop_demo_out",
+    "z2ui5_cl_utk_pop_dtelsrch",
+    "z2ui5_cl_utk_pop_error",
+    "z2ui5_cl_utk_pop_file_dl",
+    "z2ui5_cl_utk_pop_file_ul",
+    "z2ui5_cl_utk_pop_filter",
+    "z2ui5_cl_utk_pop_html",
+    "z2ui5_cl_utk_pop_img_edit",
+    "z2ui5_cl_utk_pop_inform",
+    "z2ui5_cl_utk_pop_input",
+    "z2ui5_cl_utk_pop_job",
+    "z2ui5_cl_utk_pop_log",
+    "z2ui5_cl_utk_pop_mail",
+    "z2ui5_cl_utk_pop_messages",
+    "z2ui5_cl_utk_pop_month",
+    "z2ui5_cl_utk_pop_msg_srch",
+    "z2ui5_cl_utk_pop_pdf",
+    "z2ui5_cl_utk_pop_popover",
+    "z2ui5_cl_utk_pop_print",
+    "z2ui5_cl_utk_pop_range",
+    "z2ui5_cl_utk_pop_select",
+    "z2ui5_cl_utk_pop_shlp",
+    "z2ui5_cl_utk_pop_show_tr",
+    "z2ui5_cl_utk_pop_table",
+    "z2ui5_cl_utk_pop_textedit",
+    "z2ui5_cl_utk_pop_val_help",
+    "z2ui5_cl_utk_pop_values",
+    "z2ui5_cl_utk_var_filter",
+    "z2ui5_if_utk_layo_auth"
+  ],
+  "dependsOn": [],
+  "features": [
+    "Popups: confirm, decide, inform, select, input, get values, file upload and download, value and search help, transport request, and more",
+    "check_confirmed( ), value( ) and value_string( ) on every popup",
+    "Tables and forms users lay out themselves, saved as layout variants",
+    "Generic mode: hide, reorder and relabel the controls of any view by id",
+    "Select-options for every field of a table, inline or as a filter popup, with selection variants",
+    "Installs next to layout-management, popups and range-filter, with names of its own"
+  ],
+  "requirements": [
+    "abap2UI5",
+    "ABAP Cloud (S/4 Public Cloud, BTP ABAP Environment), S/4 Private Cloud or On-Premise, or NetWeaver 7.50 or higher",
+    "NetWeaver 7.02 - 7.40 with the downported branch 702"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/ui-toolkit",
+    "notes": [
+      "Install abap2UI5, then this repository from the branch that fits your system",
+      "Branch main for ABAP Cloud, S/4HANA and NetWeaver 7.50 or higher; branch 702 for NetWeaver 7.02 - 7.40",
+      "Start a sample like any abap2UI5 app, e.g. ?app_start=z2ui5_cl_utk_app_smp_05"
+    ]
+  },
+  "usage": "\" a popup - and its result once it returned\nclient->nav_app_call( z2ui5_cl_utk_pop_confirm=>factory( i_question_text = `Delete the entry?` ) ).\n...\nIF client->check_on_nav_back( ).\n  IF CAST z2ui5_cl_utk_pop_confirm( client->get_app_prev( ) )->check_confirmed( ) = abap_true.\n    \" delete\n  ENDIF.\nENDIF.",
+  "links": [
+    {
+      "text": "abap2UI5",
+      "href": "https://github.com/abap2UI5/abap2UI5"
+    }
+  ],
+  "screenshot": "",
+  "status": "unknown",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}
