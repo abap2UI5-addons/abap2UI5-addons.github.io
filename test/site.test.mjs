@@ -71,6 +71,10 @@ test("the overview is the greeting and a tile per addon", () => {
   const tiles = (home.match(/<a class="tile/g) || []).length;
   assert.ok(tiles >= 20, `${tiles} tiles`);
   assert.equal((home.match(/<li data-search="/g) || []).length, tiles, "every tile can be searched");
+  // beside every tile, the GitHub mark leads straight to the repository
+  assert.equal((home.match(/<a class="repo" href="https:\/\/github\.com\/abap2UI5(-addons)?\/[^"/]+" rel="external"/g) || []).length, tiles, "every tile has its repository beside it");
+  for (const r of [...catalog.matchAll(/repo: "([^"]+)"/g)].map((m) => m[1])) assert.match(home, new RegExp(`<a class="repo" href="https://github\\.com/[^"/]+/${r}" rel="external"`), `${r}: the repository from the overview`);
+  assert.doesNotMatch(home, /<a class="repo"[^>]*target="_blank"/, "the repository opens in the same tab");
   assert.match(home, /<nav class="sites"[\s\S]*href="https:\/\/abap2ui5\.github\.io\/">Home<\/a>[\s\S]*\/<\/span>\s*<span aria-current="page">Addons &amp; Tools<\/span>/, "the breadcrumb reads Home / Addons & Tools, Addons current");
   noScript(home, "index", { search: true });
   localOnly(home, "index");
