@@ -18,7 +18,7 @@ build does not depend on them.
 | `src/data/addons.ts` | Reads the JSON at build time and holds it to the shape; a missing or empty file fails the build |
 | `src/pages/index.astro` | The overview: the heading, then the groups with a tile per addon across the full width - no menu, no search, no prose |
 | `src/pages/[repo].astro` | The addon page, one shape for all: title and tagline, the two buttons, then what it does, requirements, installation, usage, links |
-| `src/components/Tile.astro` | One tile of the overview: title, tagline, badges |
+| `src/components/Tile.astro` | One tile of the overview: title, tagline, badges - and beside it the GitHub mark, a link straight to the repository |
 | `src/components/Badges.astro` | The badge row, the same on the tile and on the addon page |
 | `src/pages/search.json.ts` | What the family's search finds of this site: one entry per addon and tool (title, tagline, the five sections, the words of its facts, the repository as an action). abap2UI5/docs fetches it at build time into the one search index the home page https://abap2ui5.github.io/ and the playground read; the shape `{ site, url, entries }` is the same on every site of the family |
 | `src/data/agents.ts` | The catalogue as an agent reads it: one record per addon in catalogue order, a projection of `catalog.ts` and the fact files and nothing else. Both endpoints below read it |
@@ -83,7 +83,9 @@ npm run check    # build + test, what CI runs
   the site: a straight arrow (→). A tile to the site of its own - every addon
   of abap2UI5-addons publishes one, a VitePress site from `site/` of its
   repository - leaves: the arrow out (↗) and `rel="external"`. Both open in
-  the same tab; the test refuses `target="_blank"` on a tile.
+  the same tab; the test refuses `target="_blank"` on a tile. The GitHub
+  mark in a tile's lower right corner is a second link, beside the tile's
+  and not inside it: straight to the repository, same tab, `rel="external"`.
 - **Every page has the same five sections**, `what`, `requirements`,
   `install`, `usage`, `links`, in that order, present even when thin. The
   test holds every page to them. Do not add a section to one page.
