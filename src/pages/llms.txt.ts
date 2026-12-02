@@ -25,7 +25,7 @@ function line(a: AgentRecord): string {
 
 export const GET: APIRoute = async ({ site }) => {
   const root = new URL(import.meta.env.BASE_URL, site).href;
-  const all = records(root);
+  const all = records();
   const ordered = [...groups.filter((g) => g.id === FIRST), ...groups.filter((g) => g.id !== FIRST)];
   const text = [
     "# abap2UI5 Addons & Tools",

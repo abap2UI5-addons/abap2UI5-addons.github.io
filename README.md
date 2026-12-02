@@ -2,8 +2,9 @@
 
 The addons of abap2UI5 at <https://abap2ui5-addons.github.io/>: an overview
 of every repository of [abap2UI5-addons](https://github.com/abap2UI5-addons)
-and one page per addon, all the same shape - what it does, what it needs,
-how it is installed, how it is used, where to read more.
+and the developer tools of abap2UI5, one tile each. A tile leads straight to
+the repository on GitHub - or, for the PDF form editor, the report converter
+and the linter's rules, to that tool in the browser.
 
 ```bash
 npm ci

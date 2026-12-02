@@ -1,8 +1,8 @@
 # AGENTS.md
 
 The addons of abap2UI5: the overview at the root of
-https://abap2ui5-addons.github.io/ and one page per addon below it, at
-`/<repo>/`. Built the way the entry page abap2UI5/abap2UI5.github.io is built
+https://abap2ui5-addons.github.io/, one tile per addon. A tile leads to the
+addon's repository on GitHub; an addon has no page here. Built the way the entry page abap2UI5/abap2UI5.github.io is built
 (Astro, no script, nothing from another origin) and in the same look, so a
 reader moves between the two sites without noticing a seam. The facts of
 every addon are committed as JSON, not fetched; only the stars and the last
@@ -13,22 +13,20 @@ build does not depend on them.
 
 | Path | Purpose |
 | --- | --- |
-| `src/data/catalog.ts` | The catalogue: every addon, in groups, in order; which addon has a site of its own |
+| `src/data/catalog.ts` | The catalogue: every addon, in groups, in order; which addon has a tool site its tile leads to instead of the repository |
 | `src/data/addons/<repo>.json` | The facts of one addon - title, tagline, summary, features, requirements, install notes, usage snippet, links, status, license - and what an agent needs of it: `useWhen`, `entryPoints`, `dependsOn` |
 | `src/data/addons.ts` | Reads the JSON at build time and holds it to the shape; a missing or empty file fails the build |
-| `src/pages/index.astro` | The overview: the heading, then the groups with a tile per addon across the full width - no menu, no search, no prose |
-| `src/pages/[repo].astro` | The addon page, one shape for all: title and tagline, the two buttons, then what it does, requirements, installation, usage, links |
-| `src/components/Tile.astro` | One tile of the overview: title, tagline, badges - and beside it the GitHub mark, a link straight to the repository |
-| `src/components/Badges.astro` | The badge row, the same on the tile and on the addon page |
-| `src/pages/search.json.ts` | What the family's search finds of this site: one entry per addon and tool (title, tagline, the five sections, the words of its facts, the repository as an action). abap2UI5/docs fetches it at build time into the one search index the home page https://abap2ui5.github.io/ and the playground read; the shape `{ site, url, entries }` is the same on every site of the family |
+| `src/pages/index.astro` | The overview: the heading, then the groups with a tile per addon across the full width - no menu, no prose |
+| `src/components/Tile.astro` | One tile of the overview: title, tagline, badges; a link to the repository on GitHub, or to the tool site |
+| `src/components/Badges.astro` | The badge row of a tile |
+| `src/pages/search.json.ts` | What the family's search finds of this site: one entry per addon and tool (title, tagline, the words of its facts), leading to the repository - or to the tool site, with the repository as an action. abap2UI5/docs fetches it at build time into the one search index the home page https://abap2ui5.github.io/ and the playground read; the shape `{ site, url, entries }` is the same on every site of the family |
 | `src/data/agents.ts` | The catalogue as an agent reads it: one record per addon in catalogue order, a projection of `catalog.ts` and the fact files and nothing else. Both endpoints below read it |
-| `src/pages/addons.json.ts` | `/addons.json`, for a program: `{ schema, url, addons }`, every record with `repo`, `org`, `github`, `site`, `group`, `title`, `tagline`, `summary`, `useWhen`, `entryPoints`, `dependsOn`, `requirements`, `install`, `usage`, `cloud`, `nw702`, `readme` |
+| `src/pages/addons.json.ts` | `/addons.json`, for a program: `{ schema, url, addons }`, every record with `repo`, `org`, `github`, `site` (the tool site, `null` for most), `group`, `title`, `tagline`, `summary`, `useWhen`, `entryPoints`, `dependsOn`, `requirements`, `install`, `usage`, `cloud`, `nw702`, `readme` |
 | `src/pages/llms.txt.ts` | `/llms.txt`, for a model, in the llms.txt convention: what an addon is and how it is installed, then a section per group with a link line per addon - when to use it, its entry points, what to install first. The overview's head names both (`rel="alternate"`) |
-| `src/pages/404.astro`, `public/moved.js` | The 404 page of the whole domain - GitHub Pages serves it for every path no project site claims - and its one script, which forwards the old addresses of renamed addons (`/office-addin/`, `/http-connector/`) and of addons merged into another (`/popups/` to `/ui-toolkit/`) to their new ones, with path, query and fragment. A rename is one line in `MOVED` |
+| `src/pages/404.astro`, `public/moved.js` | The 404 page of the whole domain - GitHub Pages serves it for every path no project site claims - and its one script, which forwards an address that is gone to the addon's repository on GitHub: the sites the addons published at `/<repo>/`, the addon pages of this site, and the names of before the renames (`/office-addin/`, `/popups/`). A rename or a new addon is one line in `MOVED`; the test holds every catalogue entry without a site of its own to it |
 | `scripts/stats.mjs` | Writes `src/data/stats.json` (stars, last push) from the GitHub API, every page of each organization (100 a page, up to five, `test/stats.test.mjs`); run by the workflow, never fails |
 | `src/layouts/Page.astro` | The document: head, the Content-Security-Policy, the top line (the wordmark, Home and Addons as tabs), the one-line foot |
-| `src/styles/global.css` | The one stylesheet; the entry page's, plus the addon page |
-| `public/shots/` | Optional: `<repo>.png` (or jpg, webp, gif) is shown on that addon's page. Empty today: the README images sit on GitHub's asset host and have to be saved here by hand |
+| `src/styles/global.css` | The one stylesheet; the entry page's, plus the badges and the namespaces page |
 | `test/site.test.mjs` | `node:test` over `dist/` |
 | `.github/workflows/pages.yml` | Build + test on every PR; deploy on main |
 | `.github/workflows/bump-deps.yaml` | The monthly dependency pull request (npm, the pinned actions, the template pin), a call of `addon-bump-deps.yaml` of the shared CI template of abap2UI5-addons ([rap-ext](https://github.com/abap2UI5-addons/rap-ext/blob/main/.github/ci/README.md), pinned by commit); the actions and the template pin move only with the `DEPS_TOKEN` secret. `pages.yml` stays this site's own |
@@ -46,11 +44,11 @@ npm run check    # build + test, what CI runs
 ## Rules
 
 - **The catalogue and the facts are two files, on purpose.** `catalog.ts`
-  places an addon (group, order, own site); `addons/<repo>.json` says what
+  places an addon (group, order, tool site); `addons/<repo>.json` says what
   it is. A new addon needs both; the test fails when one is missing.
 - **The facts come from the addon's README and say nothing it does not say.**
   Plain text, no markdown. An empty field is right when the README is silent -
-  the page then says so in one line (`requirements`, `usage`) rather than
+  it stays empty (`requirements`, `usage`) rather than
   inventing. `status` is `stable`, `experimental`, `archived` or `unknown`,
   as the README states it; `unknown` shows nothing.
 - **The agent fields are verified, not guessed.** An AI agent that builds an
@@ -73,32 +71,25 @@ npm run check    # build + test, what CI runs
   worded there. `/addons.json` keeps catalogue order. `/llms.txt` puts
   "Building blocks" first - the addons app code calls - and keeps catalogue
   order for the rest. `schema` moves when a field changes its meaning or
-  goes, not when one is added.
+  goes, not when one is added (2: `site` is the tool site or `null`, no
+  longer a page of this site).
 - **Badges say only what is true.** Stars and "Active" (a push in the last 60
   days) come from the API at build time. "Beta" is `status: experimental`;
   "ABAP Cloud" (`cloud`) and "7.02" (`nw702`) are set by hand in the JSON,
   only where the README promises them - "the downport is linted" is not a
   promise.
-- **Where a tile leads.** A tile to an addon's page here keeps the reader on
-  the site: a straight arrow (→). A tile to the site of its own - every addon
-  of abap2UI5-addons publishes one, a VitePress site from `site/` of its
-  repository - leaves: the arrow out (↗) and `rel="external"`. Both open in
-  the same tab; the test refuses `target="_blank"` on a tile. The GitHub
-  mark in a tile's lower right corner is a second link, beside the tile's
-  and not inside it: straight to the repository, same tab, `rel="external"`.
-- **Every page has the same five sections**, `what`, `requirements`,
-  `install`, `usage`, `links`, in that order, present even when thin. The
-  test holds every page to them. Do not add a section to one page.
-- **An entry with a site of its own** (`site` in the catalogue: every addon
-  of abap2UI5-addons - built from its repository's `site/`, the same shape in
-  each: Home with the five sections, the README as the Guide, the Changelog,
-  the same menu back to this overview) gets no page here: GitHub Pages serves
-  a repository's project site at `/<repo>/` in front of anything this site
-  puts there. The tile leads to that site. Its facts JSON stays: the search
-  feed reads it, and the addon site's home page was generated from it. The
-  entries without `site` - the apps of the organisation not set up yet and the
-  developer tools of the abap2UI5 organization, listed here so the overview is
-  the one place for everything around the framework - keep their page here.
+- **Where a tile leads.** To the addon's repository on GitHub: the README
+  there is the one place an addon is described, and this site builds no page
+  per addon (the test refuses one). The exception is `site` in the catalogue,
+  for an addon whose site is a tool used in the browser and not a second
+  copy of the README - today the PDF form editor (`app-pdf-forms`), the
+  report converter (the playground of `abap-cloud-gui`) and the linter's
+  rules (`linter`). Its tile leads there and `label` names it as a badge;
+  the test holds the list, so a new one is a decision. Every tile leaves the
+  site: the arrow out (↗), `rel="external"`, the same tab - the test refuses
+  `target="_blank"` on a tile.
+- **The facts JSON stays** though no page shows it: the overview's tiles and
+  search box, the family's search feed and the two agent endpoints read it.
 - **One script.** The policy is `script-src 'self'`; the one script is the
   overview's search box (`public/filter.js`, below), which narrows the tiles
   of the page. No menu of the groups; the family's search on
@@ -106,7 +97,7 @@ npm run check    # build + test, what CI runs
   `search.json`. No inline script, no `on…=` handler, no inline
   `style=""` - the test refuses them.
 - **Nothing from another origin.** No CDN, no web font service, no analytics,
-  no image from GitHub; the font, the logo and any screenshot are in `public/`.
+  no image from GitHub; the font and the logo are in `public/`.
 - **The look is the entry page's.** `global.css` starts with a copy of
   abap2UI5/abap2UI5.github.io's stylesheet; change the shared part there
   first, then here.

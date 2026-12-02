@@ -5,20 +5,13 @@
 // playground). The shape is the one every site of the family publishes:
 // { site, url, entries: [{ title, text, headings, terms, url, links }] }.
 //
-// A hit leads to the addon's page here (or to its own site), and `links`
-// offers the repository beside it - the search shows them as the actions of
-// the hit. The headings are the five sections every page has, so "install
-// sql console" can land on Installation.
+// A hit leads to the addon's repository on GitHub. For the few with a tool
+// site (`site` in the catalogue) it leads there, and `links` offers the
+// repository beside it - the search shows that as the action of the hit.
+// `headings` stays in the shape and is empty: there is no page of sections.
 import type { APIRoute } from "astro";
 import { groups, orgOf } from "../data/catalog";
 import { addon } from "../data/addons";
-
-const SECTIONS: [string, string][] = [
-  ["What it does", "what"],
-  ["Requirements", "requirements"],
-  ["Installation", "install"],
-  ["Usage", "usage"],
-];
 
 export const GET: APIRoute = async ({ site }) => {
   const root = new URL(import.meta.env.BASE_URL, site).href;
@@ -29,13 +22,13 @@ export const GET: APIRoute = async ({ site }) => {
       return {
         title: a.title,
         text: a.tagline,
-        headings: e.site ? [] : SECTIONS,
+        headings: [],
         terms: [g.title, a.repo, a.summary, ...a.features, ...a.requirements, a.cloud ? "abap cloud" : "", a.nw702 ? "7.02 downport" : ""]
           .join(" ")
           .toLowerCase(),
         code: a.repo,
-        url: e.site ?? `${root}${a.repo}/`,
-        links: [{ label: "Repository", url: github }],
+        url: e.site ?? github,
+        links: e.site ? [{ label: "Repository", url: github }] : [],
       };
     }),
   );

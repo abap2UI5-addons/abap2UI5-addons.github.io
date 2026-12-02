@@ -1,6 +1,6 @@
 ---
 /* The overview: every addon, in groups, one tile each. A tile opens the
- * addon's page on this site, or its own site where it has one. The tiles
+ * addon's repository on GitHub, or its tool site where it has one. The tiles
  * fill the width in as many columns as fit; the groups follow each other
  * with their headings, no menu. The search box under the greeting narrows
  * the tiles of this page (public/filter.js); the family's search on
@@ -28,7 +28,7 @@ const base = import.meta.env.BASE_URL;
     <section class="group" id={g.id}>
       <h2>{g.title}</h2>
       <ul class="tiles">
-        {g.entries.map((e) => <Tile addon={addon(e.repo)} href={e.site ?? `${base}${e.repo}/`} org={orgOf(e)} external={!!e.site} label={e.label} />)}
+        {g.entries.map((e) => <Tile addon={addon(e.repo)} org={orgOf(e)} site={e.site} label={e.label} />)}
       </ul>
     </section>
   ))}
