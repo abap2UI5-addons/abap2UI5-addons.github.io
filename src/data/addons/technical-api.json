@@ -1,0 +1,54 @@
+{
+  "repo": "technical-api",
+  "title": "abap-util",
+  "tagline": "Utility functions for ABAP Cloud and Standard ABAP behind one facade class.",
+  "summary": "abap-util simplifies SAP APIs to class-based methods: one facade class, no function modules to remember, and one source for ABAP Cloud, Standard ABAP and NetWeaver 7.02 - release differences are hidden behind the methods. It covers strings, JSON, XML, CSV and XLSX, RTTI, messages, logging and the application log, mail, background jobs, locks, number ranges, change documents, calendar, transports, persistence, barcodes, parallel processing, RFC, attachments, language models and more. It is not an abap2UI5 addon and does not need abap2UI5. It is meant to be consumed as a renamed copy, not as an installed dependency: this repository is the master catalog, and a project embeds a renamed copy of the classes it needs.",
+  "useWhen": "Use before writing your own wrapper around a function module or a release-dependent API - application log (bal_*), logging, mail_send, background jobs (job_*), locks (lock_*), number ranges, change documents, transports, XLSX, CSV, JSON, XML, RTTI, an HTTP client or a language model call: zabaputil_cl_util_util_context and the classes beside it have them as methods for ABAP Cloud, Standard ABAP and 7.02, meant to be embedded as a renamed copy rather than installed as a dependency.",
+  "entryPoints": [
+    "zabaputil_cl_util_util_context",
+    "zabaputil_cl_util_util_log",
+    "zabaputil_cl_util_util_xlsx",
+    "zabaputil_cl_util_util_db",
+    "zabaputil_cl_util_util_ai"
+  ],
+  "dependsOn": [],
+  "features": [
+    "Strings, validation, JSON, XML, UUID, escaping, regular expressions, hashing, Base64, CSV, ZIP and compression",
+    "XLSX workbooks written and read in plain ABAP (zabaputil_cl_util_util_xlsx) - no abap2xlsx, no XCO",
+    "Logging (zabaputil_cl_util_util_log) and the application log (bal_search, bal_read_by_handle, bal_delete_before)",
+    "Locks (lock_set, lock_set_wait, lock_read), background jobs (job_submit, job_search), mail (mail_send), number ranges, change documents, transport requests",
+    "RTTI, internal tables, range and token filters, messages, timestamps, calendar and workdays, currency and units",
+    "Outbound HTTP client, language models (zabaputil_cl_util_util_ai), parallel processing, RFC, BAPI calls",
+    "Long texts, MIME repository, spool, forms, attachments (GOS) and the Business Document Service on Standard ABAP",
+    "A key/value persistence (zabaputil_cl_util_util_db)"
+  ],
+  "requirements": [
+    "S/4HANA Public Cloud and BTP ABAP Environment (ABAP Cloud), S/4HANA Private Cloud and on-premise (ABAP Cloud, Standard ABAP), or NetWeaver AS ABAP 7.02 or higher (Standard ABAP)",
+    "Methods that need Standard ABAP (long texts, MIME repository, spool, forms, GOS, BDS, ...) raise zabaputil_cx_util_util_error on ABAP Cloud",
+    "No abap2UI5 needed"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap-util/technical-api",
+    "notes": [
+      "Install with abapGit: branch main for NetWeaver 7.50 and higher, S/4HANA and ABAP Cloud; branch 702 for NetWeaver 7.02 to 7.4x",
+      "Meant to be consumed as a renamed copy, not as an installed dependency: a project takes the classes it needs and renames them into its own namespace (zabaputil_<type>_util_ becomes <prefix>_<type>_<segment>_)",
+      "To install it under another name, run the workflow build_rename with a customer name or a registered namespace; it pushes the branch rename_<name>"
+    ]
+  },
+  "usage": "DATA(lo_log) = NEW zabaputil_cl_util_util_log( ).\nlo_log->info(    `Step 1 completed` ).\nlo_log->error(   `Step 3 failed` ).\n\n\" Search application logs\nDATA(lt_logs) = zabaputil_cl_util_util_context=>bal_search(\n    object    = `ZMY_APP`\n    date_from = lv_start_date ).\n\n\" Send an e-mail\nzabaputil_cl_util_util_context=>mail_send(\n    to      = `mail@example.com`\n    subject = `Import finished`\n    body    = `<h1>Done!</h1>`\n    html    = abap_true ).\n\n\" Internal table to Excel\nDATA(lv_xlsx) = zabaputil_cl_util_util_xlsx=>xlsx_by_itab( lt_flights ).",
+  "links": [
+    {
+      "text": "abap-util/abap-pdf",
+      "href": "https://github.com/abap-util/abap-pdf"
+    },
+    {
+      "text": "abap-util/business-api",
+      "href": "https://github.com/abap-util/business-api"
+    }
+  ],
+  "screenshot": "",
+  "status": "unknown",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}

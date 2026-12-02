@@ -16,6 +16,7 @@
 // A new rename, or a new addon without a site, is one more line.
 const ADDONS = "https://github.com/abap2UI5-addons/";
 const TOOLS = "https://github.com/abap2UI5/";
+const UTIL = "https://github.com/abap-util/";
 export const MOVED = [
   // the repositories, by their names of today
   ...["app-system-cockpit", "app-sql-console", "ui-toolkit", "rap-ext", "custom-controls", "embed-excel", "embed-teams",
@@ -23,6 +24,7 @@ export const MOVED = [
     "custom-controls-customer", "abap-agent-runtime", "config-management", "lock-manager", "app-admin-cockpit",
   ].map((r) => [`/${r}`, ADDONS + r]),
   ...["linter", "vscode-extension", "mcp-server", "app-template", "headless-frontend"].map((r) => [`/${r}`, TOOLS + r]),
+  ...["technical-api", "abap-pdf", "business-api"].map((r) => [`/${r}`, UTIL + r]),
   // and by the names they had
   ["/office-addin", ADDONS + "embed-excel"],
   ["/embed-control", ADDONS + "embed-ui5-control"],

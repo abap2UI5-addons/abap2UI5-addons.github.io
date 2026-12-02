@@ -106,6 +106,13 @@ npm run check    # build + test, what CI runs
   commits. Deployment needs Settings → Pages → Source: "GitHub Actions"
   once.
 
+**Entries of another organization.** An entry with `org` lives outside
+abap2UI5-addons: the developer tools of abap2UI5 and the group "ABAP
+utilities" of abap-util (technical-api, abap-pdf, business-api - plain ABAP
+libraries that need no abap2UI5; their entry points are `zabaputil_*`).
+`scripts/stats.mjs` reads all three organizations and `public/moved.js`
+forwards `/<repo>/` of each to its repository.
+
 **Namespaces & tables.** `/namespaces/` lists every ABAP object of every addon
 and of the abap2UI5 core and abap2UI5-ext (what left the core's `src/99`) -
 name segments, `Z2UI5_T_NN` numbers, ICF nodes, BSPs - and shows collisions. `scripts/objects.mjs` collects them from the

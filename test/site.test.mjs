@@ -165,7 +165,7 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
       assert.equal(new Set(a[key]).size, a[key].length, `${r}: ${key} names nothing twice`);
     }
     // a class or an interface of the z2ui5 namespace, in lower case
-    for (const c of a.entryPoints ?? []) assert.match(c, /^z2ui5_(cl|if)_[a-z0-9_]+$/, `${r}: entry point ${c}`);
+    for (const c of a.entryPoints ?? []) assert.match(c, /^(z2ui5|zabaputil)_(cl|if)_[a-z0-9_]+$/, `${r}: entry point ${c}`);
     const deps = a.dependsOn ?? [];
     deps.forEach((d, i) => {
       assert.match(d, /^[A-Za-z0-9][A-Za-z0-9-]*\/[A-Za-z0-9._-]+$/, `${r}: dependsOn ${d} is <org>/<repo>`);
@@ -199,7 +199,7 @@ test("addons.json: every addon once, in catalogue order, with the facts of its f
   for (const a of feed.addons) {
     assert.deepEqual(Object.keys(a), keys, `${a.repo}: the fields, in this order`);
     const f = fact(a.repo);
-    assert.match(a.org, /^abap2UI5(-addons)?$/, `${a.repo}: org`);
+    assert.match(a.org, /^(abap2UI5(-addons)?|abap-util)$/, `${a.repo}: org`);
     assert.equal(a.github, `https://github.com/${a.org}/${a.repo}`);
     assert.equal(a.readme, `https://raw.githubusercontent.com/${a.org}/${a.repo}/HEAD/README.md`);
     assert.equal(a.site, listed.find((l) => l.repo === a.repo).site ?? null, `${a.repo}: its tool site, or none`);
@@ -234,13 +234,13 @@ test("llms.txt: the convention, every addon with what to call and what to instal
   const listed = [];
   for (const r of order) {
     const a = fact(r);
-    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/abap2UI5(-addons)?/${r}/HEAD/README\\.md\\): `).test(l));
+    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/(abap2UI5(-addons)?|abap-util)/${r}/HEAD/README\\.md\\): `).test(l));
     assert.equal(mine.length, 1, `${r}: one link line`);
     listed.push(lines.indexOf(mine[0]));
     assert.ok(mine[0].includes(`[${a.title}]`) && mine[0].includes(a.useWhen), `${r}: its title and when to use it`);
     for (const c of a.entryPoints ?? []) assert.ok(mine[0].includes(`\`${c}\``), `${r}: names ${c}`);
     for (const d of a.dependsOn ?? []) assert.ok(mine[0].includes(d), `${r}: names ${d}`);
-    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/abap2UI5(-addons)?/${r}$`), `${r}: its repository`);
+    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/(abap2UI5(-addons)?|abap-util)/${r}$`), `${r}: its repository`);
   }
   const blocks = order.filter((r) => new RegExp(`id: "building-blocks"[\\s\\S]*?repo: "${r}"[\\s\\S]*?id: "embed"`).test(catalog));
   assert.ok(blocks.length >= 4, "the building blocks of the catalogue");
