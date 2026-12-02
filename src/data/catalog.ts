@@ -18,20 +18,18 @@ export type Group = { id: string; title: string; lead: string; entries: Entry[] 
 
 // Grouped by what a reader is after, not by technique: an app to install and
 // use, pieces to build an app from, the app inside another host (embed-*),
-// the app from another system (*-connector), the other ways to reach apps
+// the app from another system (connector-*), the other ways to reach apps
 // from elsewhere, what many apps in production need, and the tools a
 // developer works with.
 export const groups: Group[] = [
   {
     id: "apps",
     title: "Ready-made apps",
-    lead: "Install and open: classic transactions and tools of the SAP GUI, running in the browser.",
+    lead: "Install and open: classic transactions and tools of the SAP GUI, running in the browser, and a PDF form editor.",
     entries: [
-      { repo: "se16n", site: "https://abap2ui5-addons.github.io/se16n/" },
-      { repo: "table-maintenance", site: "https://abap2ui5-addons.github.io/table-maintenance/" },
-      { repo: "sql-console", site: "https://abap2ui5-addons.github.io/sql-console/" },
-      { repo: "table-content-loader", site: "https://abap2ui5-addons.github.io/table-content-loader/" },
-      { repo: "fork-abapToC", site: "https://abap2ui5-addons.github.io/fork-abapToC/" },
+      { repo: "app-system-cockpit", site: "https://abap2ui5-addons.github.io/app-system-cockpit/" },
+      { repo: "app-sql-console", site: "https://abap2ui5-addons.github.io/app-sql-console/" },
+      { repo: "app-pdf-forms" },
     ],
   },
   {
@@ -40,9 +38,7 @@ export const groups: Group[] = [
     lead: "Pieces to build your own apps from: the report model, selection screens, popups, user layouts and controls.",
     entries: [
       { repo: "abap-cloud-gui", site: "https://abap2ui5-addons.github.io/abap-cloud-gui/" },
-      { repo: "range-filter", site: "https://abap2ui5-addons.github.io/range-filter/" },
-      { repo: "popups", site: "https://abap2ui5-addons.github.io/popups/" },
-      { repo: "layout-management", site: "https://abap2ui5-addons.github.io/layout-management/" },
+      { repo: "ui-toolkit", site: "https://abap2ui5-addons.github.io/ui-toolkit/" },
       { repo: "rap-ext", site: "https://abap2ui5-addons.github.io/rap-ext/" },
       { repo: "custom-controls", site: "https://abap2ui5-addons.github.io/custom-controls/" },
     ],
@@ -50,9 +46,10 @@ export const groups: Group[] = [
   {
     id: "embed",
     title: "Embed",
-    lead: "Your apps inside another host: Excel, your own UI5 app or Fiori elements page, any web page, a native mobile app.",
+    lead: "Your apps inside another host: Excel, Microsoft Teams, your own UI5 app or Fiori elements page, any web page, a native mobile app.",
     entries: [
       { repo: "embed-excel", site: "https://abap2ui5-addons.github.io/embed-excel/" },
+      { repo: "embed-teams" },
       { repo: "embed-ui5-control" },
       { repo: "embed-webcomponent" },
       { repo: "embed-mobile" },
@@ -63,8 +60,8 @@ export const groups: Group[] = [
     title: "Connectors",
     lead: "Your apps from another system: one system's users run the apps of another, over RFC or HTTP.",
     entries: [
-      { repo: "rfc-connector", site: "https://abap2ui5-addons.github.io/rfc-connector/" },
-      { repo: "http-connector", site: "https://abap2ui5-addons.github.io/http-connector/" },
+      { repo: "connector-rfc", site: "https://abap2ui5-addons.github.io/connector-rfc/" },
+      { repo: "connector-http", site: "https://abap2ui5-addons.github.io/connector-http/" },
     ],
   },
   {
@@ -72,7 +69,7 @@ export const groups: Group[] = [
     title: "Integration",
     lead: "Your apps beyond the abap2UI5 page: the Fiori Launchpad, your own frontend artefacts and AI agents.",
     entries: [
-      { repo: "launchpad-kpi", site: "https://abap2ui5-addons.github.io/launchpad-kpi/" },
+      { repo: "connector-launchpad-kpi", site: "https://abap2ui5-addons.github.io/connector-launchpad-kpi/" },
       { repo: "custom-controls-customer", site: "https://abap2ui5-addons.github.io/custom-controls-customer/" },
       { repo: "abap-agent-runtime", site: "https://abap2ui5-addons.github.io/abap-agent-runtime/" },
     ],
@@ -84,7 +81,7 @@ export const groups: Group[] = [
     entries: [
       { repo: "config-management", site: "https://abap2ui5-addons.github.io/config-management/" },
       { repo: "lock-manager", site: "https://abap2ui5-addons.github.io/lock-manager/" },
-      { repo: "admin-cockpit", site: "https://abap2ui5-addons.github.io/admin-cockpit/" },
+      { repo: "app-admin-cockpit", site: "https://abap2ui5-addons.github.io/app-admin-cockpit/" },
     ],
   },
   {

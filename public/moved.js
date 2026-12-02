@@ -1,4 +1,7 @@
-// The addresses that moved when their repositories were renamed (2026-11-17).
+// The addresses that moved when their repositories were renamed (2026-11-17)
+// or renamed and merged (2026-12: the apps as app-*, the connectors as
+// connector-*, popups, range-filter and layout-management into ui-toolkit,
+// the table apps and abapToC into app-system-cockpit).
 // GitHub Pages does not redirect a project site whose repository was renamed,
 // and an addon page of this site lives at the repository's name: the old path
 // is gone, and every request under it reaches the 404 page of this site - the
@@ -11,6 +14,18 @@
 export const MOVED = [
   ["/office-addin", "/embed-excel"],
   ["/embed-control", "/embed-ui5-control"],
+  ["/http-connector", "/connector-http"],
+  ["/rfc-connector", "/connector-rfc"],
+  ["/launchpad-kpi", "/connector-launchpad-kpi"],
+  ["/admin-cockpit", "/app-admin-cockpit"],
+  ["/sql-console", "/app-sql-console"],
+  ["/popups", "/ui-toolkit"],
+  ["/range-filter", "/ui-toolkit"],
+  ["/layout-management", "/ui-toolkit"],
+  ["/se16n", "/app-system-cockpit"],
+  ["/table-maintenance", "/app-system-cockpit"],
+  ["/table-content-loader", "/app-system-cockpit"],
+  ["/fork-abapToC", "/app-system-cockpit"],
 ];
 
 // The new address of a path, or null: "/embed-control/x" moves,
