@@ -16,6 +16,7 @@
   ],
   "requirements": [
     "S/4 Private Cloud or On-Premise, or R/3 NetWeaver AS ABAP 7.50 or higher (Standard ABAP)",
+    "NetWeaver 7.02 - 7.40: the downported branch 702",
     "abap2UI5",
     "ABAP for Cloud: not yet, a CDS/SADL based OData service is on the todo list"
   ],
@@ -28,7 +29,7 @@
       "Maintain the tile at the launchpad with the same $count endpoint and your class name in the CLASS filter"
     ]
   },
-  "usage": "INTERFACE z2ui5_if_lp_kpi\n  PUBLIC.\n\n  METHODS count\n    IMPORTING\n      filter        TYPE string\n    RETURNING\n      VALUE(result) TYPE i.\n\nENDINTERFACE.",
+  "usage": "CLASS zcl_my_app DEFINITION\n  PUBLIC\n  FINAL\n  CREATE PUBLIC .\n\n  PUBLIC SECTION.\n    INTERFACES z2ui5_if_lp_kpi.\n    INTERFACES z2ui5_if_app.\n\nENDCLASS.\n\nCLASS zcl_my_app IMPLEMENTATION.\n\n  METHOD z2ui5_if_lp_kpi~count.\n    \"kpi calculation....\n    result = 10.\n  ENDMETHOD.\n\n  METHOD z2ui5_if_app~main.\n    \"abap2UI5 app logic here...\n  ENDMETHOD.\n\nENDCLASS.",
   "links": [
     {
       "text": "abap2UI5",

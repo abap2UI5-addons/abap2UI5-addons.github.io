@@ -1,45 +1,57 @@
-// The addresses that moved when their repositories were renamed (2026-11-17:
-// the embed-* addons; 2026-12: connector-*, app-* and the superseded legacy-*).
-// GitHub Pages does not redirect a project site whose repository was renamed,
-// and an addon page of this site lives at the repository's name: the old path
-// is gone, and every request under it reaches the 404 page of this site - the
-// organisation's root site answers for every path no project site claims.
-// That page loads this script, which sends the reader to the same page under
-// the new address, with the rest of the path, the query and the fragment.
-// A path that matches nothing stays on the 404 page.
+// Where an address of this domain leads that is no page any more. An addon
+// is read in its repository on GitHub: the sites the addons published at
+// /<repo>/ and the addon pages of this site are gone (2026-12), and so are
+// the addresses of before the renames (2026-11-17, and 2026-12: the apps as
+// app-*, the connectors as connector-*, popups, range-filter and
+// layout-management into ui-toolkit, the table apps and abapToC into
+// app-system-cockpit). GitHub Pages serves the 404 page of this site for
+// every path no project site claims; that page loads this script, which
+// sends the reader to the repository. The rest of the path is dropped - a
+// repository has no /guide. A path that matches nothing stays on the 404
+// page.
 //
-// A site that moves again, or a new rename, is one more line here.
+// Not here: abap-cloud-gui and app-pdf-forms, which still publish a site
+// (the report converter, the form editor).
+//
+// A new rename, or a new addon without a site, is one more line.
+const ADDONS = "https://github.com/abap2UI5-addons/";
+const TOOLS = "https://github.com/abap2UI5/";
+const UTIL = "https://github.com/abap-util/";
 export const MOVED = [
-  ["/office-addin", "/embed-excel"],
-  ["/embed-control", "/embed-ui5-control"],
-  ["/rfc-connector", "/connector-rfc"],
-  ["/http-connector", "/connector-http"],
-  ["/launchpad-kpi", "/connector-launchpad-kpi"],
-  ["/admin-cockpit", "/app-admin-cockpit"],
-  ["/sql-console", "/app-sql-console"],
-  // superseded: the repository is legacy-<name> now and its own site is gone,
-  // the page of this overview says which addon took over
-  ["/popups", "/legacy-popups"],
-  ["/layout-management", "/legacy-layout-management"],
-  ["/range-filter", "/legacy-range-filter"],
-  ["/se16n", "/legacy-se16n"],
-  ["/table-maintenance", "/legacy-table-maintenance"],
-  ["/table-content-loader", "/legacy-table-content-loader"],
-  ["/fork-abapToC", "/legacy-fork-abapToC"],
+  // the repositories, by their names of today
+  ...["app-system-cockpit", "app-sql-console", "ui-toolkit", "rap-ext", "custom-controls", "embed-excel", "embed-teams",
+    "embed-ui5-control", "embed-webcomponent", "embed-mobile", "connector-rfc", "connector-http", "connector-launchpad-kpi",
+    "custom-controls-customer", "abap-agent-runtime", "config-management", "lock-manager", "app-admin-cockpit",
+  ].map((r) => [`/${r}`, ADDONS + r]),
+  ...["linter", "vscode-extension", "mcp-server", "app-template", "headless-frontend"].map((r) => [`/${r}`, TOOLS + r]),
+  ...["technical-api", "abap-pdf", "business-api"].map((r) => [`/${r}`, UTIL + r]),
+  // and by the names they had
+  ["/office-addin", ADDONS + "embed-excel"],
+  ["/embed-control", ADDONS + "embed-ui5-control"],
+  ["/http-connector", ADDONS + "connector-http"],
+  ["/rfc-connector", ADDONS + "connector-rfc"],
+  ["/launchpad-kpi", ADDONS + "connector-launchpad-kpi"],
+  ["/admin-cockpit", ADDONS + "app-admin-cockpit"],
+  ["/sql-console", ADDONS + "app-sql-console"],
+  ["/popups", ADDONS + "ui-toolkit"],
+  ["/range-filter", ADDONS + "ui-toolkit"],
+  ["/layout-management", ADDONS + "ui-toolkit"],
+  ["/se16n", ADDONS + "app-system-cockpit"],
+  ["/table-maintenance", ADDONS + "app-system-cockpit"],
+  ["/table-content-loader", ADDONS + "app-system-cockpit"],
+  ["/fork-abapToC", ADDONS + "app-system-cockpit"],
 ];
 
-// The new address of a path, or null: "/embed-control/x" moves,
+// The repository a path leads to, or null: "/embed-control/x" moves,
 // "/embed-controls" does not.
 export function movedTo(pathname) {
   for (const [from, to] of MOVED) {
-    if (pathname === from || pathname.startsWith(from + "/")) {
-      return to + (pathname.slice(from.length) || "/");
-    }
+    if (pathname === from || pathname.startsWith(from + "/")) return to;
   }
   return null;
 }
 
 if (typeof location !== "undefined") {
   const target = movedTo(location.pathname);
-  if (target) location.replace(target + location.search + location.hash);
+  if (target) location.replace(target);
 }

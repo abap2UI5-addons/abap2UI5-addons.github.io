@@ -1,19 +1,19 @@
 ---
-/* One addon on the overview: the title, the tagline and the badges. A tile
- * to the addon's page here has a straight arrow (→); a tile to the site of
- * its own - the VitePress site every addon of abap2UI5-addons publishes -
- * leaves this site and says so with the arrow out (↗). Both open in this
- * tab. `label` adds a badge naming where it leads, for a site that is not an
- * addon site. */
+/* One addon on the overview: the title, the tagline and the badges. The tile
+ * leads to the addon's repository on GitHub - or, for the few whose site is
+ * a tool of its own (`site` in the catalogue), to that tool, and `label`
+ * names it as a badge. Either way it leaves this site: the arrow out (↗),
+ * `rel="external"`, this tab. */
 import type { Addon } from "../data/addons";
 import Badges from "./Badges.astro";
-interface Props { addon: Addon; href: string; org: string; external?: boolean; label?: string }
-const { addon, href, org, external = false, label } = Astro.props;
+interface Props { addon: Addon; org: string; site?: string; label?: string }
+const { addon, org, site, label } = Astro.props;
+const href = site ?? `https://github.com/${org}/${addon.repo}`;
 // what the overview's search box looks in (public/filter.js)
 const search = [addon.title, addon.tagline, addon.repo, addon.summary, ...(addon.features ?? [])].join(" ").toLowerCase();
 ---
 <li data-search={search}>
-  <a class={external ? "tile" : "tile inside"} href={href} rel={external ? "external" : undefined}>
+  <a class="tile" href={href} rel="external">
     <strong>{addon.title}</strong>
     <span class="text">{addon.tagline}</span>
     <Badges addon={addon} org={org} label={label} />

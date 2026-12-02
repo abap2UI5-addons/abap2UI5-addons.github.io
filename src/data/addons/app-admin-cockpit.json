@@ -16,9 +16,9 @@
     "Privacy by default: users counted under a daily SHA-256 pseudonym"
   ],
   "requirements": [
-    "ABAP Cloud or Standard ABAP 7.50 or higher, released APIs only; on NetWeaver 7.02 - 7.40 the branch 702 - pull abap2UI5 from its 702 branch as well",
+    "ABAP Cloud or Standard ABAP 7.50 or higher, released APIs only; the 7.02 downport is linted in CI",
     "UI5 1.71 or later (OpenUI5 and SAPUI5)",
-    "abap2UI5 1.147.0 or later, the first release with the monitor hook z2ui5_if_ui5_monitor",
+    "abap2UI5 1.147.0 or later (the monitor hook z2ui5_if_ui5_monitor)",
     "Optional: abap2UI5-addons/abap-agent-runtime for the Agents tab",
     "Optional: abap2UI5/headless-frontend for Reproduce",
     "Optional: abap2UI5-addons/lock-manager for its monitor on the Live tab"

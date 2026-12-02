@@ -6,7 +6,7 @@
 import { groups, orgOf } from "./catalog";
 import { addon } from "./addons";
 
-export function records(root: string) {
+export function records() {
   return groups.flatMap((g) =>
     g.entries.map((e) => {
       const a = addon(e.repo);
@@ -15,8 +15,8 @@ export function records(root: string) {
         repo: a.repo,
         org,
         github: `https://github.com/${org}/${a.repo}`,
-        // its own site, or its page here
-        site: e.site ?? `${root}${a.repo}/`,
+        // the tool it publishes in the browser, for the few that have one
+        site: e.site ?? null,
         group: g.id,
         title: a.title,
         tagline: a.tagline,

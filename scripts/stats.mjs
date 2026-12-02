@@ -1,5 +1,5 @@
 // Fetches the stars and the last push of every repository of the three
-// organizations of the catalogue from the GitHub API and writes src/data/stats.json, which the
+// organizations from the GitHub API and writes src/data/stats.json, which the
 // build reads. The pages workflow runs it before the build (and once a day,
 // so the figures stay fresh). It never fails the build: when the API cannot
 // be reached it writes an empty object and the pages show no stars.
