@@ -1,9 +1,9 @@
 {
   "repo": "app-system-cockpit",
   "title": "System Cockpit",
-  "tagline": "SAP GUI admin tools in the browser - tables, table transfer, mass transport, application log, transports of copies, jobs, change documents, number ranges, locks and business documents.",
-  "summary": "The system cockpit brings admin tools of SAP GUI into the browser, each an app of its own that can be started alone or embedded into an app of yours: display and maintain tables, the application log, transports of copies, background jobs, change documents, number ranges, lock entries and business documents (OAOR). An authorization hook decides who may use which tool; the start page shows only the tools that work on the system. For tables: choose a table and select its rows with select-options and saved selection variants, then display them (the classic SE16) or maintain them (the classic SM30): the maintenance lets you add, edit, copy and delete entries, with value helps from check tables, fixed values and search helps, and records the changes on a transport request. Both apps export the rows as XLSX, CSV or JSON; the maintenance imports such a file. The table transfer moves whole tables between systems: it exports the tables you name into one package and imports a package into the logon client, per table as insert, update or replacement. It reads the table's structure at runtime, so nothing has to be generated per table. It is for developers and admins who maintain customizing and Z tables, on ABAP Cloud as well as on Standard ABAP, including systems without SM30.",
-  "useWhen": "Install it when users need the admin tools of SAP GUI in the browser - display and maintain any table (SE16, SM30), table transfer, application log, transports of copies, jobs, change documents, number ranges and locks - instead of writing such an app; opened, not called.",
+  "tagline": "SAP GUI admin tools in the browser - tables, table transfer, mass transport, application log, transports of copies, jobs, change documents, number ranges, locks, business documents, tRFC and qRFC, IDocs, short dumps and the approval inbox.",
+  "summary": "The system cockpit brings admin tools of SAP GUI into the browser, each an app of its own that can be started alone or embedded into an app of yours: display and maintain tables, the application log, transports of copies, background jobs, change documents, number ranges, lock entries, business documents (OAOR), the tRFC and qRFC monitor (SM58, SMQ1, SMQ2), IDocs (WE02), short dumps (ST22) and the approval inbox of the workflow (SBWP). An authorization hook decides who may use which tool; the start page shows only the tools that work on the system. For tables: choose a table and select its rows with select-options and saved selection variants, then display them (the classic SE16) or maintain them (the classic SM30): the maintenance lets you add, edit, copy and delete entries, with value helps from check tables, fixed values and search helps, and records the changes on a transport request. Both apps export the rows as XLSX, CSV or JSON; the maintenance imports such a file. The table transfer moves whole tables between systems: it exports the tables you name into one package and imports a package into the logon client, per table as insert, update or replacement. It reads the table's structure at runtime, so nothing has to be generated per table. It is for developers and admins who maintain customizing and Z tables, on ABAP Cloud as well as on Standard ABAP, including systems without SM30.",
+  "useWhen": "Install it when users need the admin tools of SAP GUI in the browser instead of writing such an app - display and maintain any table (SE16, SM30), table transfer, application log, transports of copies, background jobs (z2ui5_cl_asc_app_job, on ABAP Cloud the application jobs scheduled through the job popup of ui-toolkit), change documents, number ranges, locks, a read-only interface monitor for tRFC and qRFC (z2ui5_cl_asc_app_rfc), IDocs (z2ui5_cl_asc_app_idoc) and short dumps (z2ui5_cl_asc_app_dump), and an approval inbox for the work items of SAP Business Workflow (z2ui5_cl_asc_app_inbox), the last four on Standard ABAP only; each tool is opened with ?app_start=<class>, not called.",
   "entryPoints": [],
   "dependsOn": [
     "abap2UI5-addons/ui-toolkit"
@@ -13,6 +13,9 @@
     "Application log (SLG1) with the messages of a log, or the messages of all logs condensed with their count, on ABAP Cloud too",
     "Transports of copies: create, release and import with one click (a port of abapToC)",
     "Background jobs (SM37) with their job logs, change documents, number ranges (SNRO), lock entries (SM12) and business documents (OAOR)",
+    "Background jobs on ABAP Cloud too: the application jobs scheduled through the job popup with their status, cancel and schedule",
+    "Interface monitor, read-only: tRFC and qRFC (SM58, SMQ1, SMQ2), IDocs with their status records (WE02) and short dumps (ST22) - Standard ABAP only",
+    "Approval inbox: decide, complete, reserve and forward your workflow items (z2ui5_cl_asc_app_inbox) - Standard ABAP only",
     "An authorization hook, z2ui5_if_asc_auth, with defaults by transaction",
     "Generic maintenance screen built from the table structure at runtime",
     "Edit entries in a popup with value help from check tables, fixed values and search helps",
@@ -28,7 +31,7 @@
   "requirements": [
     "abap2UI5",
     "Standard ABAP on SAP NetWeaver AS ABAP 7.50 or higher (branch main); 7.02 - 7.40: the branch 702, with abap2UI5 and ui-toolkit from their 702 branches",
-    "ABAP Cloud: yes - the tables, the table transfer, the application log and the change documents; the mass transport, transports of copies, jobs, number ranges, locks and business documents need Standard ABAP",
+    "ABAP Cloud: yes - the tables, the table transfer, the application log, the change documents and the background jobs (the application jobs scheduled through the job popup); the mass transport, transports of copies, number ranges, locks, business documents, the tRFC and qRFC monitor, IDocs, short dumps and the approval inbox need Standard ABAP",
     "abap2UI5-addons/ui-toolkit (select-options, layouts, value help, search help and transport request popup)"
   ],
   "install": {
@@ -36,6 +39,7 @@
     "notes": [
       "Install with abapGit in this order: abap2UI5, abap2UI5-addons/ui-toolkit, then this repository (branch main)",
       "Start the start page with ?app_start=z2ui5_cl_asc_app_start - a tile per tool; or the maintenance directly with ?app_start=z2ui5_cl_asc_app_maint&table=<TABLE_NAME> (without the parameter it opens the selection first)",
+      "Every tool starts alone as well, e.g. ?app_start=z2ui5_cl_asc_app_job, z2ui5_cl_asc_app_rfc, z2ui5_cl_asc_app_idoc, z2ui5_cl_asc_app_dump or z2ui5_cl_asc_app_inbox; a tool that does not run on ABAP Cloud has no tile there and says so when it is started by URL",
       "For several tables on one page start the view cluster: ?app_start=z2ui5_cl_asc_app_cluster&tables=<TABLE_1>,<TABLE_2>&title=<TITLE>",
       "Every tool asks the authorization hook z2ui5_if_asc_auth; the default checks the start authorization of the matching transaction - implement the interface for the checks your system needs"
     ]

@@ -2,8 +2,8 @@
   "repo": "ui-toolkit",
   "title": "ui-toolkit",
   "tagline": "Popups, layouts and select-options for abap2UI5 apps.",
-  "summary": "ui-toolkit is the set of building blocks most abap2UI5 apps need. The popups (z2ui5_cl_utk_pop_*) confirm, choose, ask for input, upload and download files, show tables, texts, PDFs and messages, and offer value help, search help and the transport request - each reads back through check_confirmed( ), value( ) and value_string( ). The layouts (z2ui5_cl_utk_layo_*) render an internal table or a structure as a table or a simple form whose columns the user arranges and saves as a variant. The select-options (z2ui5_cl_utk_var_filter) build one select-option per field of a table or your data and save the selection as a variant. ui-toolkit is the successor of layout-management, popups and range-filter: every object has a name of its own, so it installs next to them.",
-  "useWhen": "Use before hand-building a confirm, inform, select, decide, input, file upload or download, table, message, range, value help, search help, PDF or HTML dialog, a table or form whose layout the user saves as a variant, or select-options with selection variants: each is a finished class, a popup is called with client->nav_app_call( <class>=>factory( ... ) ) and read back through check_confirmed( ), value( ) and value_string( ).",
+  "summary": "ui-toolkit is the set of building blocks most abap2UI5 apps need. The popups (z2ui5_cl_utk_pop_*) confirm, choose, ask for input, upload and download files, import a spreadsheet (.xlsx or .csv) into an internal table, schedule a background job, show tables, texts, PDFs and messages, and offer value help, search help and the transport request - each reads back through check_confirmed( ), value( ) and value_string( ). The layouts (z2ui5_cl_utk_layo_*) render an internal table or a structure as a table or a simple form whose columns the user arranges and saves as a variant. The select-options (z2ui5_cl_utk_var_filter) build one select-option per field of a table or your data and save the selection as a variant. ui-toolkit is the successor of layout-management, popups and range-filter: every object has a name of its own, so it installs next to them.",
+  "useWhen": "Use before hand-building a confirm, inform, select, decide, input, file upload or download, spreadsheet import (an .xlsx or .csv file into an internal table with column mapping, a conversion per cell, messages per row and a preview: z2ui5_cl_utk_pop_import, your own check of a row through z2ui5_if_utk_pop_import), execute-in-background (a report as a job or, on ABAP Cloud, the application job of a job template, and the list of the jobs a user scheduled: z2ui5_cl_utk_pop_job), table, message, range, value help, search help, PDF or HTML dialog, a table or form whose layout the user saves as a variant, or select-options with selection variants: each is a finished class, a popup is called with client->nav_app_call( <class>=>factory( ... ) ) and read back through check_confirmed( ), value( ) and value_string( ).",
   "entryPoints": [
     "z2ui5_cl_utk_layo_builder",
     "z2ui5_cl_utk_layo_manager",
@@ -24,6 +24,7 @@
     "z2ui5_cl_utk_pop_filter",
     "z2ui5_cl_utk_pop_html",
     "z2ui5_cl_utk_pop_img_edit",
+    "z2ui5_cl_utk_pop_import",
     "z2ui5_cl_utk_pop_inform",
     "z2ui5_cl_utk_pop_input",
     "z2ui5_cl_utk_pop_job",
@@ -44,12 +45,15 @@
     "z2ui5_cl_utk_pop_val_help",
     "z2ui5_cl_utk_pop_values",
     "z2ui5_cl_utk_var_filter",
-    "z2ui5_if_utk_layo_auth"
+    "z2ui5_if_utk_layo_auth",
+    "z2ui5_if_utk_pop_import"
   ],
   "dependsOn": [],
   "features": [
     "Popups: confirm, decide, inform, select, input, get values, file upload and download, value and search help, transport request, and more",
     "check_confirmed( ), value( ) and value_string( ) on every popup",
+    "Import a spreadsheet into an internal table: an .xlsx or .csv file, the columns mapped to the fields by the header row and corrected by the user, every cell converted to the type of its field, a preview with the state and the messages of every row, your own check of a row through z2ui5_if_utk_pop_import, the good rows handed back (z2ui5_cl_utk_pop_import)",
+    "Execute in background: a report as a job at once or at a date and time, once or every hour, day, week or month; on ABAP Cloud the application job of a job template, once, daily or weekly. The popup remembers the jobs it scheduled per user, which is what lists them where the platform has no job list (z2ui5_cl_utk_pop_job)",
     "Tables and forms users lay out themselves, saved as layout variants",
     "Generic mode: hide, reorder and relabel the controls of any view by id",
     "Select-options for every field of a table, inline or as a filter popup, with selection variants",
