@@ -1,6 +1,6 @@
 ---
 /* The document around every page: head, a top line, the foot. The overview
- * and the addon pages share it, so they look alike.
+ * and the 404 page share it, so they look alike.
  *
  * THE POLICY. GitHub Pages sets no headers of ours, so the Content-Security-
  * Policy is a <meta>. The scripts are the search box on the overview
@@ -11,13 +11,14 @@
  *
  * THE TOP LINE. The one thing this site and the home page share: the
  * wordmark, the two as tabs with the current one marked - here Addons & Tools,
- * which is also the way back from an addon page (CONVENTION.md in
+ * which is also the way back from the 404 page (CONVENTION.md in
  * abap2UI5/abap2UI5.github.io). The same
  * line as on abap2UI5.github.io. */
 import "../styles/global.css";
 
-/* `trail`: on an addon page, the repository's name after the Addons & Tools
- * tab, so the top line says where the page sits and is the way back. */
+/* `trail`: on a page below the overview (the 404 page), its name after the
+ * Addons & Tools tab, so the top line says where the page sits and is the
+ * way back. */
 interface Props { title: string; description: string; image?: string; trail?: string; search?: boolean; moved?: boolean; feeds?: boolean }
 const { title, description, image, trail, search, moved, feeds } = Astro.props;
 const base = import.meta.env.BASE_URL;

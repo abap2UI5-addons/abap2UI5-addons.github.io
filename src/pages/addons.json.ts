@@ -14,7 +14,7 @@ import { records } from "../data/agents";
 
 export const GET: APIRoute = async ({ site }) => {
   const root = new URL(import.meta.env.BASE_URL, site).href;
-  return new Response(JSON.stringify({ schema: 1, url: root, addons: records(root) }), {
+  return new Response(JSON.stringify({ schema: 2, url: root, addons: records() }), {
     headers: { "Content-Type": "application/json; charset=utf-8" },
   });
 };
