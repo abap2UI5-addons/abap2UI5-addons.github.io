@@ -141,7 +141,8 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   assert.equal(movedTo("/embed-controls/"), null, "a path that only starts like one");
   assert.equal(movedTo("/http-connector/guide"), addons + "connector-http");
   assert.equal(movedTo("/popups/"), addons + "ui-toolkit");
-  assert.equal(movedTo("/se16n"), addons + "app-system-cockpit");
+  assert.equal(movedTo("/se16n"), addons + "app-basis-tools");
+  assert.equal(movedTo("/app-system-cockpit/"), addons + "app-basis-tools");
   // every addon of the catalogue forwards to its repository - but for the ones with a site that stays
   for (const e of listed) {
     const stays = e.site?.startsWith(`https://abap2ui5-addons.github.io/${e.repo}/`);
@@ -185,7 +186,7 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
     });
   }
   // the case the fields were made for
-  assert.deepEqual(fact("app-system-cockpit").dependsOn, ["abap2UI5-addons/ui-toolkit"]);
+  assert.deepEqual(fact("app-basis-tools").dependsOn, ["abap2UI5-addons/ui-toolkit"]);
   assert.ok(fact("ui-toolkit").entryPoints.includes("z2ui5_cl_utk_pop_confirm"));
 });
 
