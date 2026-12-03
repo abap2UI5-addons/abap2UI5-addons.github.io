@@ -38,7 +38,7 @@ export const groups: Group[] = [
     entries: [
       { repo: "abap-cloud-gui", site: "https://abap2ui5-addons.github.io/abap-cloud-gui/playground", label: "Converter" },
       { repo: "ui-toolkit" },
-      { repo: "rap-ext" },
+      { repo: "rap-runtime" },
       { repo: "custom-controls" },
     ],
   },
@@ -68,9 +68,9 @@ export const groups: Group[] = [
     title: "Integration",
     lead: "Your apps beyond the abap2UI5 page: the Fiori Launchpad, your own frontend artefacts and AI agents.",
     entries: [
-      { repo: "connector-launchpad-kpi" },
-      { repo: "custom-controls-customer" },
-      { repo: "abap-agent-runtime" },
+      { repo: "launchpad-kpi" },
+      { repo: "customer-frontend-extension" },
+      { repo: "mcp-app-endpoint" },
     ],
   },
   {
@@ -81,16 +81,6 @@ export const groups: Group[] = [
       { repo: "config-management" },
       { repo: "lock-manager" },
       { repo: "app-admin-cockpit" },
-    ],
-  },
-  {
-    id: "util",
-    title: "ABAP utilities",
-    lead: "Plain ABAP libraries of the abap-util organization, usable without abap2UI5: logging and the application log, mail, jobs, locks and xlsx behind one class, PDF forms as ABAP classes, the logistics BAPIs as classes.",
-    entries: [
-      { repo: "technical-api", org: "abap-util" },
-      { repo: "abap-pdf", org: "abap-util" },
-      { repo: "business-api", org: "abap-util" },
     ],
   },
   {

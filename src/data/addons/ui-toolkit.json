@@ -1,7 +1,7 @@
 {
   "repo": "ui-toolkit",
-  "title": "ui-toolkit",
-  "tagline": "Popups, layouts and select-options for abap2UI5 apps.",
+  "title": "UI Toolkit",
+  "tagline": "Ready-made popups, value helps, select-options and user layouts for your apps.",
   "summary": "ui-toolkit is the set of building blocks most abap2UI5 apps need. The popups (z2ui5_cl_utk_pop_*) confirm, choose, ask for input, upload and download files, import a spreadsheet (.xlsx or .csv) into an internal table, schedule a background job, show tables, texts, PDFs and messages, and offer value help, search help and the transport request - each reads back through check_confirmed( ), value( ) and value_string( ). The layouts (z2ui5_cl_utk_layo_*) render an internal table or a structure as a table or a simple form whose columns the user arranges and saves as a variant. The select-options (z2ui5_cl_utk_var_filter) build one select-option per field of a table or your data and save the selection as a variant. ui-toolkit is the successor of layout-management, popups and range-filter: every object has a name of its own, so it installs next to them.",
   "useWhen": "Use before hand-building a confirm, inform, select, decide, input, file upload or download, spreadsheet import (an .xlsx or .csv file into an internal table with column mapping, a conversion per cell, messages per row and a preview: z2ui5_cl_utk_pop_import, your own check of a row through z2ui5_if_utk_pop_import), execute-in-background (a report as a job or, on ABAP Cloud, the application job of a job template, and the list of the jobs a user scheduled: z2ui5_cl_utk_pop_job), table, message, range, value help, search help, PDF or HTML dialog, a table or form whose layout the user saves as a variant, or select-options with selection variants: each is a finished class, a popup is called with client->nav_app_call( <class>=>factory( ... ) ) and read back through check_confirmed( ), value( ) and value_string( ).",
   "entryPoints": [

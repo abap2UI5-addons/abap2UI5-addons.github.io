@@ -221,27 +221,20 @@ img { max-width: 100%; height: auto; }
 /* ---- the badges: one colour each, readable in light and dark ------------ */
 :root {
   --b-stars-bg: #fff4d6; --b-stars-fg: #8a5a00;
-  --b-beta-bg: #ffe8d9;  --b-beta-fg: #a3410b;
   --b-cloud-bg: #e3efff; --b-cloud-fg: #1f5bb5;
   --b-702-bg: #efe7ff;   --b-702-fg: #5b3ab0;
-  --b-active-bg: #e2f6ea; --b-active-fg: #17723f;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --b-stars-bg: #3a2e0d; --b-stars-fg: #f3c75a;
-    --b-beta-bg: #3d2416;  --b-beta-fg: #ffa36b;
     --b-cloud-bg: #16294a; --b-cloud-fg: #8db8ff;
     --b-702-bg: #291f45;   --b-702-fg: #b9a2ff;
-    --b-active-bg: #12301f; --b-active-fg: #6fd69a;
   }
 }
 .badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; line-height: 1.5; letter-spacing: 0; white-space: nowrap; }
 .badge.stars { background: var(--b-stars-bg); color: var(--b-stars-fg); }
-.badge.beta { background: var(--b-beta-bg); color: var(--b-beta-fg); }
 .badge.cloud { background: var(--b-cloud-bg); color: var(--b-cloud-fg); }
 .badge.nw702 { background: var(--b-702-bg); color: var(--b-702-fg); }
-.badge.active { background: var(--b-active-bg); color: var(--b-active-fg); }
-.badge.active::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
 .badge.where { background: var(--line); color: var(--muted); font-weight: 500; }
 
 .skip { position: absolute; left: 12px; top: -60px; z-index: 20; padding: 8px 14px; border-radius: 8px; background: var(--brand); color: #fff; }

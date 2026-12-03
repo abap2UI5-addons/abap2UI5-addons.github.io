@@ -1,8 +1,8 @@
 {
-  "repo": "rap-ext",
-  "title": "RAP Extension",
-  "tagline": "Fiori-elements-style apps for CDS views, generated at runtime.",
-  "summary": "rap-ext reads a CDS entity and its UI annotations, metadata extensions included, and builds a list report, worklist, tree, flexible column layout, object page, overview page, value help or action dialog from them, writing through RAP where the entity is a business object. It is for ABAP developers on a standard ABAP system who want such a UI with one line of code and can still redefine any step of it with plain abap2UI5 view code, since every floorplan is a non-final class with protected methods. It is not for plain internal tables. It passes the offline checks and was tested successfully in an SAP system by the maintainer.",
+  "repo": "rap-runtime",
+  "title": "RAP Runtime",
+  "tagline": "List reports, object pages and more from a CDS view and its annotations, built at runtime.",
+  "summary": "rap-runtime reads a CDS entity and its UI annotations, metadata extensions included, and builds a list report, worklist, tree, flexible column layout, object page, overview page, value help or action dialog from them, writing through RAP where the entity is a business object. It is for ABAP developers on a standard ABAP system who want such a UI with one line of code and can still redefine any step of it with plain abap2UI5 view code, since every floorplan is a non-final class with protected methods. It is not for plain internal tables. It passes the offline checks and was tested successfully in an SAP system by the maintainer.",
   "useWhen": "Use when the app is a list report, worklist, tree, object page, overview page or value help over a CDS view with UI annotations: one floorplan class builds it at runtime, instead of writing the views by hand - experimental, Standard ABAP 7.58 or higher.",
   "entryPoints": [
     "z2ui5_cl_rap_list_report",
@@ -33,7 +33,7 @@
     "For the RAP parts of the demo: the /DMO/ flight reference scenario"
   ],
   "install": {
-    "abapgit_url": "https://github.com/abap2UI5-addons/rap-ext",
+    "abapgit_url": "https://github.com/abap2UI5-addons/rap-runtime",
     "notes": [
       "Install with abapGit in this order: abap2UI5, then this repository (branch main)",
       "Run the demo app with ?app_start=z2ui5_cl_rap_test"

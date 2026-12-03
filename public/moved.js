@@ -4,7 +4,9 @@
 // the addresses of before the renames (2026-11-17, and 2026-12: the apps as
 // app-*, the connectors as connector-*, popups, range-filter and
 // layout-management into ui-toolkit, the table apps and abapToC into
-// app-system-cockpit, which is app-basis-tools since 2026-12-03). GitHub
+// app-system-cockpit, which is app-basis-tools since 2026-12-03; and
+// rap-ext, connector-launchpad-kpi, custom-controls-customer and
+// abap-agent-runtime, renamed 2026-12-03). GitHub
 // Pages serves the 404 page of this site for every path no project site
 // claims; that page loads this script, which sends the reader to the
 // repository. The rest of the path is dropped - a
@@ -20,9 +22,9 @@ const TOOLS = "https://github.com/abap2UI5/";
 const UTIL = "https://github.com/abap-util/";
 export const MOVED = [
   // the repositories, by their names of today
-  ...["app-basis-tools", "app-sql-console", "ui-toolkit", "rap-ext", "custom-controls", "embed-excel", "embed-teams",
-    "embed-ui5-control", "embed-webcomponent", "embed-mobile", "connector-rfc", "connector-http", "connector-launchpad-kpi",
-    "custom-controls-customer", "abap-agent-runtime", "config-management", "lock-manager", "app-admin-cockpit",
+  ...["app-basis-tools", "app-sql-console", "ui-toolkit", "rap-runtime", "custom-controls", "embed-excel", "embed-teams",
+    "embed-ui5-control", "embed-webcomponent", "embed-mobile", "connector-rfc", "connector-http", "launchpad-kpi",
+    "customer-frontend-extension", "mcp-app-endpoint", "config-management", "lock-manager", "app-admin-cockpit",
   ].map((r) => [`/${r}`, ADDONS + r]),
   ...["linter", "vscode-extension", "mcp-server", "app-template", "headless-frontend"].map((r) => [`/${r}`, TOOLS + r]),
   ...["technical-api", "abap-pdf", "business-api"].map((r) => [`/${r}`, UTIL + r]),
@@ -31,7 +33,10 @@ export const MOVED = [
   ["/embed-control", ADDONS + "embed-ui5-control"],
   ["/http-connector", ADDONS + "connector-http"],
   ["/rfc-connector", ADDONS + "connector-rfc"],
-  ["/launchpad-kpi", ADDONS + "connector-launchpad-kpi"],
+  ["/rap-ext", ADDONS + "rap-runtime"],
+  ["/connector-launchpad-kpi", ADDONS + "launchpad-kpi"],
+  ["/custom-controls-customer", ADDONS + "customer-frontend-extension"],
+  ["/abap-agent-runtime", ADDONS + "mcp-app-endpoint"],
   ["/admin-cockpit", ADDONS + "app-admin-cockpit"],
   ["/sql-console", ADDONS + "app-sql-console"],
   ["/app-system-cockpit", ADDONS + "app-basis-tools"],

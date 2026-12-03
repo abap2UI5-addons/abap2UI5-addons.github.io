@@ -29,7 +29,7 @@ build does not depend on them.
 | `src/styles/global.css` | The one stylesheet; the entry page's, plus the badges and the namespaces page |
 | `test/site.test.mjs` | `node:test` over `dist/` |
 | `.github/workflows/pages.yml` | Build + test on every PR; deploy on main |
-| `.github/workflows/bump-deps.yaml` | The monthly dependency pull request (npm, the pinned actions, the template pin), a call of `addon-bump-deps.yaml` of the shared CI template of abap2UI5-addons ([rap-ext](https://github.com/abap2UI5-addons/rap-ext/blob/main/.github/ci/README.md), pinned by commit); the actions and the template pin move only with the `DEPS_TOKEN` secret. `pages.yml` stays this site's own |
+| `.github/workflows/bump-deps.yaml` | The monthly dependency pull request (npm, the pinned actions, the template pin), a call of `addon-bump-deps.yaml` of the shared CI template of abap2UI5-addons ([rap-runtime](https://github.com/abap2UI5-addons/rap-runtime/blob/main/.github/ci/README.md), pinned by commit); the actions and the template pin move only with the `DEPS_TOKEN` secret. `pages.yml` stays this site's own |
 
 ## Commands
 
@@ -73,11 +73,12 @@ npm run check    # build + test, what CI runs
   order for the rest. `schema` moves when a field changes its meaning or
   goes, not when one is added (2: `site` is the tool site or `null`, no
   longer a page of this site).
-- **Badges say only what is true.** Stars and "Active" (a push in the last 60
-  days) come from the API at build time. "Beta" is `status: experimental`;
-  "ABAP Cloud" (`cloud`) and "7.02" (`nw702`) are set by hand in the JSON,
-  only where the README promises them - "the downport is linted" is not a
-  promise.
+- **Badges say only what is true.** "ABAP Cloud" (`cloud`) and "7.02"
+  (`nw702`) are set by hand in the JSON, only where the README promises them -
+  "the downport is linted" is not a promise. The stars come from the API at
+  build time and are always the last badge, at the right end of the row.
+  There is no "Beta" and no "Active" badge (the test refuses them); `status`
+  stays in the facts.
 - **Where a tile leads.** To the addon's repository on GitHub: the README
   there is the one place an addon is described, and this site builds no page
   per addon (the test refuses one). The exception is `site` in the catalogue,
@@ -107,11 +108,13 @@ npm run check    # build + test, what CI runs
   once.
 
 **Entries of another organization.** An entry with `org` lives outside
-abap2UI5-addons: the developer tools of abap2UI5 and the group "ABAP
-utilities" of abap-util (technical-api, abap-pdf, business-api - plain ABAP
-libraries that need no abap2UI5; their entry points are `zabaputil_*`).
-`scripts/stats.mjs` reads all three organizations and `public/moved.js`
-forwards `/<repo>/` of each to its repository.
+abap2UI5-addons: the developer tools of abap2UI5. The repositories of the
+abap-util organization (technical-api, abap-pdf, business-api - plain ABAP
+libraries that need no abap2UI5) are not listed here; the test refuses a
+tile that leads there. An addon may still name one in `dependsOn`
+(app-pdf-forms needs abap-util/abap-pdf). `scripts/stats.mjs` reads the two
+organizations; `public/moved.js` still forwards the old `/<repo>/` addresses
+of the abap-util repositories to GitHub.
 
 **Namespaces & tables.** `/namespaces/` lists every ABAP object of every addon
 and of the abap2UI5 core and abap2UI5-ext (what left the core's `src/99`) -

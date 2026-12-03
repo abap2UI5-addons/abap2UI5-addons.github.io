@@ -63,7 +63,14 @@ test("the overview is the greeting and a tile per addon", () => {
   assert.deepEqual(listed.filter((e) => e.site).map((e) => e.repo).sort(), ["abap-cloud-gui", "app-pdf-forms", "linter"], "the tool sites; every other tile leads to GitHub");
   assert.equal((home.match(/class="badge where"/g) || []).length, 3, "each of them names where it leads");
   assert.doesNotMatch(home, /<a class="tile[^"]*"[^>]*target="_blank"/, "no tile leaves in a new tab");
-  assert.ok((home.match(/class="badge beta"/g) || []).length >= 3, "the beta addons say so");
+  assert.doesNotMatch(home, /class="badge (beta|active)"/, "no Beta, no Active badge");
+  assert.doesNotMatch(home, /github\.com\/abap-util\//, "no tile of the abap-util organization");
+  // the stars, where a tile has them, are the last badge of its row
+  const rows = home.split('<span class="badges">').slice(1).map((r) => r.slice(0, r.indexOf("</a>")));
+  for (const r of rows) {
+    const at = r.indexOf('class="badge stars"');
+    if (at > -1) assert.doesNotMatch(r.slice(at + 1), /class="badge /, "the stars come last");
+  }
   assert.ok((home.match(/class="badge cloud"/g) || []).length >= 6, "the ABAP Cloud addons say so");
   assert.doesNotMatch(home, /<header|<nav class="nav"|class="intro"/, "no header, no prose");
   for (const id of [...catalog.matchAll(/id: "([^"]+)"/g)].map((m) => m[1])) {
@@ -132,7 +139,7 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   const { movedTo } = await import(path.join(DIST, "moved.js"));
   const addons = "https://github.com/abap2UI5-addons/";
   // the site an addon published, whatever page of it
-  assert.equal(movedTo("/rap-ext/"), addons + "rap-ext");
+  assert.equal(movedTo("/rap-runtime/"), addons + "rap-runtime");
   assert.equal(movedTo("/lock-manager/guide"), addons + "lock-manager");
   assert.equal(movedTo("/linter/"), "https://github.com/abap2UI5/linter");
   // the names of before the renames, and of what was merged into another addon
@@ -143,6 +150,10 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   assert.equal(movedTo("/popups/"), addons + "ui-toolkit");
   assert.equal(movedTo("/se16n"), addons + "app-basis-tools");
   assert.equal(movedTo("/app-system-cockpit/"), addons + "app-basis-tools");
+  assert.equal(movedTo("/rap-ext/"), addons + "rap-runtime");
+  assert.equal(movedTo("/connector-launchpad-kpi/"), addons + "launchpad-kpi");
+  assert.equal(movedTo("/custom-controls-customer/"), addons + "customer-frontend-extension");
+  assert.equal(movedTo("/abap-agent-runtime/"), addons + "mcp-app-endpoint");
   // every addon of the catalogue forwards to its repository - but for the ones with a site that stays
   for (const e of listed) {
     const stays = e.site?.startsWith(`https://abap2ui5-addons.github.io/${e.repo}/`);
@@ -166,7 +177,7 @@ test("the agent fields of the fact files: when to use it, what to call, what it 
       assert.equal(new Set(a[key]).size, a[key].length, `${r}: ${key} names nothing twice`);
     }
     // a class or an interface of the z2ui5 namespace, in lower case
-    for (const c of a.entryPoints ?? []) assert.match(c, /^(z2ui5|zabaputil)_(cl|if)_[a-z0-9_]+$/, `${r}: entry point ${c}`);
+    for (const c of a.entryPoints ?? []) assert.match(c, /^z2ui5_(cl|if)_[a-z0-9_]+$/, `${r}: entry point ${c}`);
     const deps = a.dependsOn ?? [];
     deps.forEach((d, i) => {
       assert.match(d, /^[A-Za-z0-9][A-Za-z0-9-]*\/[A-Za-z0-9._-]+$/, `${r}: dependsOn ${d} is <org>/<repo>`);
@@ -200,7 +211,7 @@ test("addons.json: every addon once, in catalogue order, with the facts of its f
   for (const a of feed.addons) {
     assert.deepEqual(Object.keys(a), keys, `${a.repo}: the fields, in this order`);
     const f = fact(a.repo);
-    assert.match(a.org, /^(abap2UI5(-addons)?|abap-util)$/, `${a.repo}: org`);
+    assert.match(a.org, /^abap2UI5(-addons)?$/, `${a.repo}: org`);
     assert.equal(a.github, `https://github.com/${a.org}/${a.repo}`);
     assert.equal(a.readme, `https://raw.githubusercontent.com/${a.org}/${a.repo}/HEAD/README.md`);
     assert.equal(a.site, listed.find((l) => l.repo === a.repo).site ?? null, `${a.repo}: its tool site, or none`);
@@ -235,13 +246,13 @@ test("llms.txt: the convention, every addon with what to call and what to instal
   const listed = [];
   for (const r of order) {
     const a = fact(r);
-    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/(abap2UI5(-addons)?|abap-util)/${r}/HEAD/README\\.md\\): `).test(l));
+    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/abap2UI5(-addons)?/${r}/HEAD/README\\.md\\): `).test(l));
     assert.equal(mine.length, 1, `${r}: one link line`);
     listed.push(lines.indexOf(mine[0]));
     assert.ok(mine[0].includes(`[${a.title}]`) && mine[0].includes(a.useWhen), `${r}: its title and when to use it`);
     for (const c of a.entryPoints ?? []) assert.ok(mine[0].includes(`\`${c}\``), `${r}: names ${c}`);
     for (const d of a.dependsOn ?? []) assert.ok(mine[0].includes(d), `${r}: names ${d}`);
-    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/(abap2UI5(-addons)?|abap-util)/${r}$`), `${r}: its repository`);
+    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/abap2UI5(-addons)?/${r}$`), `${r}: its repository`);
   }
   const blocks = order.filter((r) => new RegExp(`id: "building-blocks"[\\s\\S]*?repo: "${r}"[\\s\\S]*?id: "embed"`).test(catalog));
   assert.ok(blocks.length >= 4, "the building blocks of the catalogue");
