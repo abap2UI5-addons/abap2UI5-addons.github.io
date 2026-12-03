@@ -4,9 +4,10 @@
 // the addresses of before the renames (2026-11-17, and 2026-12: the apps as
 // app-*, the connectors as connector-*, popups, range-filter and
 // layout-management into ui-toolkit, the table apps and abapToC into
-// app-system-cockpit). GitHub Pages serves the 404 page of this site for
-// every path no project site claims; that page loads this script, which
-// sends the reader to the repository. The rest of the path is dropped - a
+// app-system-cockpit, which is app-basis-tools since 2026-12-03). GitHub
+// Pages serves the 404 page of this site for every path no project site
+// claims; that page loads this script, which sends the reader to the
+// repository. The rest of the path is dropped - a
 // repository has no /guide. A path that matches nothing stays on the 404
 // page.
 //
@@ -19,7 +20,7 @@ const TOOLS = "https://github.com/abap2UI5/";
 const UTIL = "https://github.com/abap-util/";
 export const MOVED = [
   // the repositories, by their names of today
-  ...["app-system-cockpit", "app-sql-console", "ui-toolkit", "rap-ext", "custom-controls", "embed-excel", "embed-teams",
+  ...["app-basis-tools", "app-sql-console", "ui-toolkit", "rap-ext", "custom-controls", "embed-excel", "embed-teams",
     "embed-ui5-control", "embed-webcomponent", "embed-mobile", "connector-rfc", "connector-http", "connector-launchpad-kpi",
     "custom-controls-customer", "abap-agent-runtime", "config-management", "lock-manager", "app-admin-cockpit",
   ].map((r) => [`/${r}`, ADDONS + r]),
@@ -33,13 +34,14 @@ export const MOVED = [
   ["/launchpad-kpi", ADDONS + "connector-launchpad-kpi"],
   ["/admin-cockpit", ADDONS + "app-admin-cockpit"],
   ["/sql-console", ADDONS + "app-sql-console"],
+  ["/app-system-cockpit", ADDONS + "app-basis-tools"],
   ["/popups", ADDONS + "ui-toolkit"],
   ["/range-filter", ADDONS + "ui-toolkit"],
   ["/layout-management", ADDONS + "ui-toolkit"],
-  ["/se16n", ADDONS + "app-system-cockpit"],
-  ["/table-maintenance", ADDONS + "app-system-cockpit"],
-  ["/table-content-loader", ADDONS + "app-system-cockpit"],
-  ["/fork-abapToC", ADDONS + "app-system-cockpit"],
+  ["/se16n", ADDONS + "app-basis-tools"],
+  ["/table-maintenance", ADDONS + "app-basis-tools"],
+  ["/table-content-loader", ADDONS + "app-basis-tools"],
+  ["/fork-abapToC", ADDONS + "app-basis-tools"],
 ];
 
 // The repository a path leads to, or null: "/embed-control/x" moves,

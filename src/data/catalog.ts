@@ -26,7 +26,7 @@ export const groups: Group[] = [
     title: "Ready-made apps",
     lead: "Install and open: classic transactions and tools of the SAP GUI, running in the browser, and a PDF form editor.",
     entries: [
-      { repo: "app-system-cockpit" },
+      { repo: "app-basis-tools" },
       { repo: "app-sql-console" },
       { repo: "app-pdf-forms", site: "https://abap2ui5-addons.github.io/app-pdf-forms/", label: "Editor" },
     ],

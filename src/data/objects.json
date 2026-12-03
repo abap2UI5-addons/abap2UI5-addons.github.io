@@ -346,7 +346,7 @@
   },
   {
    "org": "abap2UI5-addons",
-   "repo": "app-system-cockpit",
+   "repo": "app-basis-tools",
    "branch": "main",
    "objects": [
     {
