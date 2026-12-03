@@ -84,16 +84,6 @@ export const groups: Group[] = [
     ],
   },
   {
-    id: "util",
-    title: "ABAP utilities",
-    lead: "Plain ABAP libraries of the abap-util organization, usable without abap2UI5: logging and the application log, mail, jobs, locks and xlsx behind one class, PDF forms as ABAP classes, the logistics BAPIs as classes.",
-    entries: [
-      { repo: "technical-api", org: "abap-util" },
-      { repo: "abap-pdf", org: "abap-util" },
-      { repo: "business-api", org: "abap-util" },
-    ],
-  },
-  {
     id: "developer-tools",
     title: "Developer tools",
     lead: "What goes into your editor, your pipeline or your agent once you build apps for real.",
