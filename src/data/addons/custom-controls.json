@@ -1,7 +1,7 @@
 {
   "repo": "custom-controls",
   "title": "Custom Controls",
-  "tagline": "Twenty ready-to-use custom controls, one builder class each.",
+  "tagline": "Charts, barcode scanner, signature pad, editors and more, one builder class each.",
   "summary": "A library of twenty-three custom controls for abap2UI5: signature pad, Chart.js charts, barcodes, a camera scanner that reads several barcodes at once, Excel export, form validation, product tours, Font Awesome, animations, clickable image maps, Markdown, a code editor, a rich text editor, a network status display, a clock, a scan field, a gauge with a needle, a grid of boxes the user can rearrange, a zoomable floor plan with routes and markers, a page to draw a PDF form on, a screen wake lock, speech output and a heatmap. The controls ship as ABAP classes the abap2UI5 endpoint serves, so nothing in abap2UI5 or its frontend has to change. Each control is used from ABAP through a builder class with one render( ) method; properties bind, values come back into ABAP variables and events arrive in the app like for any built-in control. The overview app z2ui5_cl_cci_sample_00 lists every control with its sample.",
   "useWhen": "Use before writing a custom control or frontend JavaScript for a signature pad, a Chart.js chart, a barcode or a camera barcode scanner, a spreadsheet export, form validation, a product tour, Markdown, a code editor or a rich text editor: each control is one builder class with a render( ) method.",
   "entryPoints": [
@@ -59,8 +59,8 @@
   "usage": "z2ui5_cl_cci_rich_text=>render(\n    view   = page\n    value  = client->_bind( mv_html )\n    height = `20rem`\n    change = client->_event( `TEXT_CHANGED` ) ).",
   "links": [
     {
-      "text": "abap2UI5-addons/custom-controls-customer",
-      "href": "https://github.com/abap2UI5-addons/custom-controls-customer"
+      "text": "abap2UI5-addons/customer-frontend-extension",
+      "href": "https://github.com/abap2UI5-addons/customer-frontend-extension"
     },
     {
       "text": "abap2UI5-addons/js-libraries-obsolet (replaced)",

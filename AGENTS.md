@@ -29,7 +29,7 @@ build does not depend on them.
 | `src/styles/global.css` | The one stylesheet; the entry page's, plus the badges and the namespaces page |
 | `test/site.test.mjs` | `node:test` over `dist/` |
 | `.github/workflows/pages.yml` | Build + test on every PR; deploy on main |
-| `.github/workflows/bump-deps.yaml` | The monthly dependency pull request (npm, the pinned actions, the template pin), a call of `addon-bump-deps.yaml` of the shared CI template of abap2UI5-addons ([rap-ext](https://github.com/abap2UI5-addons/rap-ext/blob/main/.github/ci/README.md), pinned by commit); the actions and the template pin move only with the `DEPS_TOKEN` secret. `pages.yml` stays this site's own |
+| `.github/workflows/bump-deps.yaml` | The monthly dependency pull request (npm, the pinned actions, the template pin), a call of `addon-bump-deps.yaml` of the shared CI template of abap2UI5-addons ([rap-runtime](https://github.com/abap2UI5-addons/rap-runtime/blob/main/.github/ci/README.md), pinned by commit); the actions and the template pin move only with the `DEPS_TOKEN` secret. `pages.yml` stays this site's own |
 
 ## Commands
 

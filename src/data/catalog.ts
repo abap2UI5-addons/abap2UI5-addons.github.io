@@ -38,7 +38,7 @@ export const groups: Group[] = [
     entries: [
       { repo: "abap-cloud-gui", site: "https://abap2ui5-addons.github.io/abap-cloud-gui/playground", label: "Converter" },
       { repo: "ui-toolkit" },
-      { repo: "rap-ext" },
+      { repo: "rap-runtime" },
       { repo: "custom-controls" },
     ],
   },
@@ -68,9 +68,9 @@ export const groups: Group[] = [
     title: "Integration",
     lead: "Your apps beyond the abap2UI5 page: the Fiori Launchpad, your own frontend artefacts and AI agents.",
     entries: [
-      { repo: "connector-launchpad-kpi" },
-      { repo: "custom-controls-customer" },
-      { repo: "abap-agent-runtime" },
+      { repo: "launchpad-kpi" },
+      { repo: "customer-frontend-extension" },
+      { repo: "mcp-app-endpoint" },
     ],
   },
   {

@@ -1,7 +1,7 @@
 {
-  "repo": "abap-agent-runtime",
-  "title": "ABAP Agent Runtime",
-  "tagline": "An MCP endpoint in ABAP: AI agents operate your apps as the real user.",
+  "repo": "mcp-app-endpoint",
+  "title": "MCP App Endpoint",
+  "tagline": "Let AI agents operate your apps over MCP, as the real user with their authorizations.",
   "summary": "An MCP server inside the SAP system, built on the headless frontend simulator, through which AI agents such as Claude, Copilot Studio or Joule read the screen of an abap2UI5 app as structured data, fill its fields and fire its events. Every call runs as the SAP user of the HTTP request through the app's own main( ), with its validation and authority checks; no second API per app is needed. Apps opt in with the interface z2ui5_if_agent_app, events can be classified allowed, confirm or forbidden, and every call is audited. On top of the endpoint it brings a language model client, generative UI and an in-app copilot, all off by default.",
   "useWhen": "Use when AI agents have to operate an app as the SAP user through MCP, or when an app needs an in-app copilot or generative UI: opt the app in with z2ui5_if_agent_app instead of writing a second API for it.",
   "entryPoints": [
@@ -28,7 +28,7 @@
     "ABAP 7.02 downport is lint-only in CI, not run on a 7.02 system"
   ],
   "install": {
-    "abapgit_url": "https://github.com/abap2UI5-addons/abap-agent-runtime",
+    "abapgit_url": "https://github.com/abap2UI5-addons/mcp-app-endpoint",
     "notes": [
       "Install in this order with abapGit: abap2UI5, abap2UI5/headless-frontend, then this repository",
       "Pull from the branch of your platform: standard (ABAP Standard, packages 01-03 and ICF node /sap/bc/z2ui5_agent) or cloud (ABAP Cloud, packages 01, 02, 04); main holds all four packages and does not activate on one system",

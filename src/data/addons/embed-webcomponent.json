@@ -1,7 +1,7 @@
 {
   "repo": "embed-webcomponent",
   "title": "Web Component",
-  "tagline": "Run an app in any web page as the custom element <abap2ui5-app>.",
+  "tagline": "Run an app in any web page - React, Vue, Angular or plain HTML - as <abap2ui5-app>.",
   "summary": "An alternative abap2UI5 frontend built on UI5 Web Components, without the UI5 core: one ES module and one custom element, <abap2ui5-app>, that runs an unchanged abap2UI5 app class standalone or embedded in any web app - React, Vue, Angular or plain HTML - in its own shadow root and backend session. It renders the controls of the portable view profile of the abap2UI5 protocol; a control outside it shows as a visible box.",
   "useWhen": "Use when an abap2UI5 app has to run in a web page without the UI5 core - React, Vue, Angular or plain HTML - as the custom element <abap2ui5-app>; the ABAP app class stays unchanged and has to keep to the controls of the portable view profile.",
   "entryPoints": [],

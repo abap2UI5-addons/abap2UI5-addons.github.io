@@ -1,7 +1,7 @@
 {
   "repo": "embed-teams",
   "title": "Teams App",
-  "tagline": "Show an abap2UI5 app as a tab in Microsoft Teams.",
+  "tagline": "Run an app as a tab in Microsoft Teams.",
   "summary": "A Microsoft Teams app that opens an abap2UI5 app as a tab: the real abap2UI5 UI5 frontend, served by your SAP system through a host page in the BSP Z2UI5_TM. The page initializes TeamsJS, maps the Teams theme to a UI5 theme and starts the ABAP class named by the tab. The repository holds the host page, a tab configuration page, a demo app, the app package generator and the tests. It is a proof of concept: CI tests it against a stand-in for TeamsJS, nobody has run it in a real Teams tenant yet.",
   "useWhen": "Install it when an abap2UI5 app has to open as a tab in Microsoft Teams; a host page and an app package around the unchanged app, a proof of concept nobody has run in a real Teams tenant yet.",
   "entryPoints": [],

@@ -139,7 +139,7 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   const { movedTo } = await import(path.join(DIST, "moved.js"));
   const addons = "https://github.com/abap2UI5-addons/";
   // the site an addon published, whatever page of it
-  assert.equal(movedTo("/rap-ext/"), addons + "rap-ext");
+  assert.equal(movedTo("/rap-runtime/"), addons + "rap-runtime");
   assert.equal(movedTo("/lock-manager/guide"), addons + "lock-manager");
   assert.equal(movedTo("/linter/"), "https://github.com/abap2UI5/linter");
   // the names of before the renames, and of what was merged into another addon
@@ -150,6 +150,10 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   assert.equal(movedTo("/popups/"), addons + "ui-toolkit");
   assert.equal(movedTo("/se16n"), addons + "app-basis-tools");
   assert.equal(movedTo("/app-system-cockpit/"), addons + "app-basis-tools");
+  assert.equal(movedTo("/rap-ext/"), addons + "rap-runtime");
+  assert.equal(movedTo("/connector-launchpad-kpi/"), addons + "launchpad-kpi");
+  assert.equal(movedTo("/custom-controls-customer/"), addons + "customer-frontend-extension");
+  assert.equal(movedTo("/abap-agent-runtime/"), addons + "mcp-app-endpoint");
   // every addon of the catalogue forwards to its repository - but for the ones with a site that stays
   for (const e of listed) {
     const stays = e.site?.startsWith(`https://abap2ui5-addons.github.io/${e.repo}/`);
