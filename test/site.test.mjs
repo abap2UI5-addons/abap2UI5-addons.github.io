@@ -72,7 +72,7 @@ test("the overview is the greeting and a tile per addon", () => {
     if (at > -1) assert.doesNotMatch(r.slice(at + 1), /class="badge /, "the stars come last");
   }
   assert.ok((home.match(/class="badge cloud"/g) || []).length >= 6, "the ABAP Cloud addons say so");
-  assert.doesNotMatch(home, /<header|<nav class="nav"|class="intro"/, "no header, no prose");
+  assert.doesNotMatch(home, /<header(?! class="family-bar")|<nav class="nav"|class="intro"/, "no second header or introductory prose");
   for (const id of [...catalog.matchAll(/id: "([^"]+)"/g)].map((m) => m[1])) {
     assert.match(home, new RegExp(`<section class="group" id="${id}"`), `#${id} is a section`);
   }
@@ -85,7 +85,8 @@ test("the overview is the greeting and a tile per addon", () => {
   const tiles = (home.match(/<a class="tile/g) || []).length;
   assert.ok(tiles >= 20, `${tiles} tiles`);
   assert.equal((home.match(/<li data-search="/g) || []).length, tiles, "every tile can be searched");
-  assert.match(home, /<nav class="sites"[\s\S]*href="https:\/\/abap2ui5\.github\.io\/">Home<\/a>[\s\S]*\/<\/span>\s*<span aria-current="page">Addons &amp; Tools<\/span>/, "the breadcrumb reads Home / Addons & Tools, Addons current");
+  assert.match(home, /popovertarget="family-roles">Addons &amp; Tools/);
+  assert.match(home, /href="\/" target="_self" aria-current="true"/);
   noScript(home, "index", { search: true });
   localOnly(home, "index");
 });
