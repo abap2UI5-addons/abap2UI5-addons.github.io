@@ -254,7 +254,7 @@ main { flex: 1 0 auto; }
 
 
 /* ---- namespaces & tables ------------------------------------------------- */
-.ns .lead, .ns .note { max-width: 72ch; line-height: 1.55; color: var(--muted); margin: -24px 0 28px; }
+.ns .lead, .ns .note { max-width: 72ch; line-height: 1.55; color: var(--muted); margin: 12px 0 28px; }
 .ns .note { margin: 0 0 12px; }
 .ns .state { margin: 0 0 10px; padding: 10px 14px; border-radius: 8px; font-weight: 600; }
 .ns .state.ok { background: #e7f6ec; color: #17663a; }
