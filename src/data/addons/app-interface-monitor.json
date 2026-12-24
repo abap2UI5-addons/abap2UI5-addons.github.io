@@ -1,0 +1,37 @@
+{
+  "repo": "app-interface-monitor",
+  "title": "Interface Monitor",
+  "tagline": "Inspect failed messages, correct their content and retry processing.",
+  "summary": "A message store and a browser app for interfaces with an ABAP handler. The app records edits and processing attempts. Check the repository for platform-specific adapter availability.",
+  "useWhen": "Use it to log and reprocess messages from your own interface handlers.",
+  "entryPoints": [],
+  "dependsOn": [],
+  "features": [
+    "Filter messages by interface, time and business key",
+    "Inspect errors and edit failed messages",
+    "Review processing history"
+  ],
+  "requirements": [
+    "abap2UI5",
+    "ABAP Cloud or Standard ABAP 7.50+, with a separate 702 branch for older systems"
+  ],
+  "install": {
+    "abapgit_url": "https://github.com/abap2UI5-addons/app-interface-monitor",
+    "notes": [
+      "Install abap2UI5 first, then the monitor with abapGit.",
+      "Start ?app_start=z2ui5_cl_ifm_app."
+    ]
+  },
+  "usage": "?app_start=z2ui5_cl_ifm_app",
+  "links": [
+    {
+      "text": "Browser demo",
+      "href": "https://abap2ui5-addons.github.io/app-interface-monitor/"
+    }
+  ],
+  "screenshot": "",
+  "status": "experimental",
+  "license": "MIT",
+  "cloud": true,
+  "nw702": true
+}

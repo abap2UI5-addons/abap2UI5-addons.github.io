@@ -13,8 +13,7 @@
 // repository has no /guide. A path that matches nothing stays on the 404
 // page.
 //
-// Not here: abap-cloud-gui and app-pdf-forms, which still publish a site
-// (the report converter, the form editor).
+// The report converter still publishes its own site. The form editor moved.
 //
 // A new rename, or a new addon without a site, is one more line.
 const ADDONS = "https://github.com/abap2UI5-addons/";
@@ -24,10 +23,12 @@ export const MOVED = [
   // the repositories, by their names of today
   ...["app-basis-tools", "app-sql-console", "ui-toolkit", "rap-runtime", "custom-controls", "embed-excel", "embed-teams",
     "embed-ui5-control", "embed-webcomponent", "embed-mobile", "connector-rfc", "connector-http", "launchpad-kpi",
-    "customer-frontend-extension", "mcp-app-endpoint", "config-management", "lock-manager", "app-admin-cockpit",
+    "customer-frontend-extension", "mcp-app-endpoint", "config-management", "lock-manager", "app-admin-cockpit", "app-interface-monitor",
   ].map((r) => [`/${r}`, ADDONS + r]),
   ...["linter", "vscode-extension", "mcp-server", "app-template", "headless-frontend"].map((r) => [`/${r}`, TOOLS + r]),
   ...["technical-api", "abap-pdf", "business-api"].map((r) => [`/${r}`, UTIL + r]),
+  ["/app-pdf-form-editor", "https://github.com/abap-documents/app-pdf-form-editor"],
+  ["/app-pdf-forms", "https://abap-documents.github.io/app-pdf-form-editor/"],
   // and by the names they had
   ["/office-addin", ADDONS + "embed-excel"],
   ["/embed-control", ADDONS + "embed-ui5-control"],

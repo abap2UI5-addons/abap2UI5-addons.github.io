@@ -1,5 +1,5 @@
 {
-  "repo": "app-pdf-forms",
+  "repo": "app-pdf-form-editor",
   "title": "PDF Form Editor",
   "tagline": "Design PDF forms in the browser and print them from plain ABAP.",
   "summary": "A form editor for PDF documents, as an abap2UI5 app, and the engine that prints the forms, written in plain ABAP. A form is a class: its public attributes are what the form can print, and one method returns the form as XML text, written by the editor. A class goes in and a class comes out: import the source of a class or start from a sample, maintain the model in the code editor, build the form in the list or on the canvas, and export the class together with the call that prints it. The PDF is written by the ABAP engine of abap-pdf, never by the browser, and the editor is not needed to print.",
@@ -25,7 +25,7 @@
     "ABAP Cloud or Standard ABAP 7.50 or higher (branch main); NetWeaver 7.02 - 7.40 with the downported branch 702"
   ],
   "install": {
-    "abapgit_url": "https://github.com/abap2UI5-addons/app-pdf-forms",
+    "abapgit_url": "https://github.com/abap-documents/app-pdf-form-editor",
     "notes": [
       "Install with abapGit in this order: abap2UI5 from main, custom-controls, abap-pdf, then this repository",
       "Branch main on ABAP Cloud and on Standard ABAP from 7.50 on; the branch 702 on every older release down to NetWeaver 7.02",

@@ -520,8 +520,8 @@
    ]
   },
   {
-   "org": "abap2UI5-addons",
-   "repo": "app-pdf-forms",
+   "org": "abap-documents",
+   "repo": "app-pdf-form-editor",
    "branch": "main",
    "objects": [
     {

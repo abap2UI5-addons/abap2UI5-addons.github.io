@@ -8,6 +8,7 @@ import type { Addon } from "../data/addons";
 import Badges from "./Badges.astro";
 interface Props { addon: Addon; org: string; site?: string; label?: string }
 const { addon, org, site, label } = Astro.props;
+const demo = ["app-basis-tools", "app-sql-console", "app-interface-monitor", "app-admin-cockpit", "custom-controls"].includes(addon.repo);
 const href = site ?? `https://github.com/${org}/${addon.repo}`;
 // what the overview's search box looks in (public/filter.js)
 const search = [addon.title, addon.tagline, addon.repo, addon.summary, ...(addon.features ?? [])].join(" ").toLowerCase();
@@ -18,4 +19,5 @@ const search = [addon.title, addon.tagline, addon.repo, addon.summary, ...(addon
     <span class="text">{addon.tagline}</span>
     <Badges addon={addon} org={org} label={label} />
   </a>
+  {demo && <a class="demo-link" href={`https://abap2ui5-addons.github.io/${addon.repo}/`} aria-label={`Try ${addon.title} in the browser`}>Try demo ↗</a>}
 </li>
