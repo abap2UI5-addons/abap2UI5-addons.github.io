@@ -16,7 +16,7 @@ const catalog = fs.readFileSync(path.join(import.meta.dirname, "..", "src", "dat
 const listed = [...catalog.matchAll(/\{ repo: "([^"]+)"([^}]*)\}/g)].map((m) => ({ repo: m[1], org: /org: "([^"]+)"/.exec(m[2])?.[1] ?? "abap2UI5-addons", site: /site: "([^"]+)"/.exec(m[2])?.[1], label: /label: "([^"]+)"/.exec(m[2])?.[1] }));
 const githubOf = (e) => `https://github.com/${e.org}/${e.repo}`;
 const esc = (u) => u.replace(/[.\/]/g, "\\$&");
-const hosts = ["abap2ui5.github.io", "abap2ui5-addons.github.io", "github.com/abap2UI5"];
+const hosts = ["abap-documents.github.io", "abap2ui5.github.io", "abap2ui5-addons.github.io", "github.com/abap2UI5"];
 
 function noScript(html, name, { search = false } = {}) {
   // no script but the search box: public/filter.js, a module of this
@@ -60,7 +60,7 @@ test("the overview is the greeting and a tile per addon", () => {
       assert.ok(e.label, `${e.repo}: a tile that does not lead to the repository says where it leads`);
     }
   }
-  assert.deepEqual(listed.filter((e) => e.site).map((e) => e.repo).sort(), ["abap-cloud-gui", "app-pdf-forms", "linter"], "the tool sites; every other tile leads to GitHub");
+  assert.deepEqual(listed.filter((e) => e.site).map((e) => e.repo).sort(), ["abap-cloud-gui", "app-pdf-form-editor", "linter"], "the tool sites; every other tile leads to GitHub");
   assert.equal((home.match(/class="badge where"/g) || []).length, 3, "each of them names where it leads");
   assert.doesNotMatch(home, /<a class="tile[^"]*"[^>]*target="_blank"/, "no tile leaves in a new tab");
   assert.doesNotMatch(home, /class="badge (beta|active)"/, "no Beta, no Active badge");
@@ -139,6 +139,7 @@ test("the addresses that are gone land on the 404 page, which forwards them to t
   assert.match(page, /href="https:\/\/github\.com\/abap2UI5-addons\/embed-excel"/, "a link for a reader without script");
   const { movedTo } = await import(path.join(DIST, "moved.js"));
   const addons = "https://github.com/abap2UI5-addons/";
+  assert.equal(movedTo("/app-pdf-forms/"), "https://abap-documents.github.io/app-pdf-form-editor/");
   // the site an addon published, whatever page of it
   assert.equal(movedTo("/rap-runtime/"), addons + "rap-runtime");
   assert.equal(movedTo("/lock-manager/guide"), addons + "lock-manager");
@@ -212,7 +213,7 @@ test("addons.json: every addon once, in catalogue order, with the facts of its f
   for (const a of feed.addons) {
     assert.deepEqual(Object.keys(a), keys, `${a.repo}: the fields, in this order`);
     const f = fact(a.repo);
-    assert.match(a.org, /^abap2UI5(-addons)?$/, `${a.repo}: org`);
+    assert.match(a.org, /^(?:abap2UI5(?:-addons)?|abap-documents)$/, `${a.repo}: org`);
     assert.equal(a.github, `https://github.com/${a.org}/${a.repo}`);
     assert.equal(a.readme, `https://raw.githubusercontent.com/${a.org}/${a.repo}/HEAD/README.md`);
     assert.equal(a.site, listed.find((l) => l.repo === a.repo).site ?? null, `${a.repo}: its tool site, or none`);
@@ -247,13 +248,13 @@ test("llms.txt: the convention, every addon with what to call and what to instal
   const listed = [];
   for (const r of order) {
     const a = fact(r);
-    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/abap2UI5(-addons)?/${r}/HEAD/README\\.md\\): `).test(l));
+    const mine = lines.filter((l) => new RegExp(`^- \\[[^\\]]+\\]\\(https://raw\\.githubusercontent\\.com/(?:abap2UI5(?:-addons)?|abap-documents)/${r}/HEAD/README\\.md\\): `).test(l));
     assert.equal(mine.length, 1, `${r}: one link line`);
     listed.push(lines.indexOf(mine[0]));
     assert.ok(mine[0].includes(`[${a.title}]`) && mine[0].includes(a.useWhen), `${r}: its title and when to use it`);
     for (const c of a.entryPoints ?? []) assert.ok(mine[0].includes(`\`${c}\``), `${r}: names ${c}`);
     for (const d of a.dependsOn ?? []) assert.ok(mine[0].includes(d), `${r}: names ${d}`);
-    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/abap2UI5(-addons)?/${r}$`), `${r}: its repository`);
+    assert.match(mine[0], new RegExp(`Repository: https://github\\.com/(?:abap2UI5(?:-addons)?|abap-documents)/${r}$`), `${r}: its repository`);
   }
   const blocks = order.filter((r) => new RegExp(`id: "building-blocks"[\\s\\S]*?repo: "${r}"[\\s\\S]*?id: "embed"`).test(catalog));
   assert.ok(blocks.length >= 4, "the building blocks of the catalogue");
@@ -265,4 +266,12 @@ test("llms.txt: the convention, every addon with what to call and what to instal
   // the overview names both, for whoever reads the head
   assert.match(home, /<link rel="alternate" type="text\/markdown" href="\/llms\.txt"/);
   assert.match(home, /<link rel="alternate" type="application\/json" href="\/addons\.json"/);
+});
+
+test("browser demos and development status are discoverable", () => {
+  for (const repo of ["app-basis-tools", "app-sql-console", "app-admin-cockpit", "app-interface-monitor", "custom-controls"]) {
+    assert.ok(home.includes(`class="demo-link" href="https://abap2ui5-addons.github.io/${repo}/"`), repo);
+  }
+  assert.equal(fact("app-interface-monitor").status, "experimental");
+  assert.ok(home.includes('class="badge phase">Experimental'));
 });

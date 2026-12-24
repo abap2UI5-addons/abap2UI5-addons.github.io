@@ -9,6 +9,7 @@ const { addon: a, org, label } = Astro.props;
 const s = stats(org, a.repo);
 ---
 <span class="badges">
+  {a.status === "experimental" && <span class="badge phase">Experimental</span>}
   {a.cloud && <span class="badge cloud">ABAP Cloud</span>}
   {a.nw702 && <span class="badge nw702">7.02</span>}
   {label && <span class="badge where">{label}</span>}

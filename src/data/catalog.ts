@@ -28,7 +28,8 @@ export const groups: Group[] = [
     entries: [
       { repo: "app-basis-tools" },
       { repo: "app-sql-console" },
-      { repo: "app-pdf-forms", site: "https://abap2ui5-addons.github.io/app-pdf-forms/", label: "Editor" },
+      { repo: "app-interface-monitor" },
+      { repo: "app-pdf-form-editor", org: "abap-documents", site: "https://abap-documents.github.io/app-pdf-form-editor/", label: "Editor" },
     ],
   },
   {
